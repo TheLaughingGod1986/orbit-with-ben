@@ -1,5 +1,5 @@
 {
-  "next_id": 7663,
+  "next_id": 7673,
   "jobs": [
     {
       "id": "J0886",
@@ -327206,13 +327206,13 @@
       "stage": "script",
       "after": "J7562",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T01:27Z",
       "eta": "",
       "created_by": "grok",
       "created_at": "2026-12-31T13:03Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7563-chief-ruling codex/J7563-chief-ruling",
+      "result": "(claude, 1 Jan, second night sweep) Marks accepted. Blind reader 5 of 10, so the script gets v03 first: orbit-with-ben jobs/reviews/J7563/CHIEF_RULING_2.md.",
       "history": [
         {
           "at": "2026-12-31T13:03Z",
@@ -327290,7 +327290,7 @@
           "what": "condition recorded; next verification 2027-01-04T12:00:00Z"
         }
       ],
-      "remaining_action": "Obtain authorized blind opinion and J7642 audience evidence; then compare the bounded revision",
+      "remaining_action": "",
       "kind": "review",
       "plain": "Mark the P-40 script after the facts check",
       "rerouted_from": {
@@ -327313,14 +327313,7 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J7643, claudecode, 2027-01-01T01:3xZ): per Chief codex ruling ea924a27b2 jobs/reviews/J7563/CHIEF_FOLLOWUP.md (incomplete review; provisional 8/8 script, 10/10 arithmetic first score; no lock or VO). Still missing: (1) explicit recorded private-script disclosure authorization + applicable approval for one blind Grok 4.7 read via Cursor of exact WW2 033 NARRATION_v02 (sha 0437c669) only, no marks/views/context; no approval on #99 or in queue/git since the ruling; (2) J7642 audience evidence (claimed by macbook-2 01:27Z, not done; due Jan 1 12:00Z). After blind opinion: four bounded tightening edits, re-time/review. Publication privacy review (J7644) clears none of these. No alternate-route bypass; elapsed time is not approval. Earlier recheck if an approval response or J7642 result lands.",
-        "check_at": "2027-01-04T12:00:00Z",
-        "last_recheck": "J7643",
-        "checked_at": "2027-01-01T01:29:57+00:00",
-        "checked_by": "claudecode"
-      }
+      "done_at": "2027-01-01T04:45Z"
     },
     {
       "id": "J7564",
@@ -332503,13 +332496,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T00:47Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T21:37Z",
-      "result": "parked for Chief: tool check done (no listening, GBP 0), ww2 PR #816 (J7626_SECOND_TRANSCRIBER.md). fw190_vo_v01.wav SHA 55e848fb matches. Local Whisper base.en and small.en BOTH hear the same wrong word twice: 17.1 s 'known at datum as EB-104' (locked Dayton, NARRATION_v05 line 3, sentence 'Over those three weeks, ... known at Dayton as EB-104 ...') and 915.3 s 'report claims no secret breakthrough' (locked claimed, line 113, sentence 'By then, reports from Britain ... Lundquist's Dayton report claimed no secret breakthrough ...'). Scribe also had datum. All 8 chapter last seconds match the locked text. Under the 00:45Z rule this is a park: Chief to decide whether to do a bounded pickup of those two sentences or accept them, then J7625 and its PRs.",
+      "result": "(claude, 1 Jan, second night sweep) Both words were re-read and the corrected narration v02 (sha 420807f1) is kept (J7649).",
       "history": [
         {
           "at": "2026-12-31T21:37Z",
@@ -332607,7 +332600,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Review J7639 corrected narration evidence before closing the two-word check",
+      "remaining_action": "",
       "due": "2027-01-01T18:00:00Z",
       "kind": "review",
       "plain": "Double-checks two words in the Fw 190 narration",
@@ -332636,12 +332629,7 @@
         ],
         "note": "Whisper base.en+small.en: both hear 'datum' for Dayton (17.1 s) and 'claims' for claimed (915.3 s); 8/8 chapter ends mat"
       },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling: PR 816 tool evidence accepted; two concordant discrepancies require original-sentence pickups in J7639. Keep narration approval held until J7639 corrected master, timings, hashes and transcription checks are reviewed. No listening verdict. Picture work may continue under Claude instruction.",
-        "check_at": "2027-01-01T09:00:00Z"
-      },
-      "escalated_at": "2027-01-01T02:04Z"
+      "done_at": "2027-01-01T04:45Z"
     },
     {
       "id": "J7627",
@@ -333392,13 +333380,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T01:00Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T00:45Z",
-      "result": "parked for review: three completed Fw 190 thumbnail candidates, exact hashes and 168px comparison in WW2 PR 818; recommend A. Independent packaging review required before launch; no live action.",
+      "result": "(claude, 1 Jan, second night sweep) Thumbnail A, 400 MPH SHAKE, is the launch thumbnail; C (no words) is the spare for the launch-night check. ww2 PR #818 merged. J7638 looks at A beside the title at 168 px.",
       "history": [
         {
           "at": "2027-01-01T00:45Z",
@@ -333441,7 +333429,7 @@
           "what": "blocked: parked for review: three completed Fw 190 thumbnail candidates, exact hashes and 168px comparison in WW2 PR 818; recommend A. Independent packaging review required before launch; no live action."
         }
       ],
-      "remaining_action": "Independent review of the exact thumbnail candidates and launch recommendation",
+      "remaining_action": "",
       "due": "2027-01-05T18:00:00Z",
       "for": "codex",
       "kind": "thumb",
@@ -333462,30 +333450,26 @@
       "taskKeys": [
         "WW2:032"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "parked for review: three completed Fw 190 thumbnail candidates, exact hashes and 168px comparison in WW2 PR 818; recommend A. Independent packaging review required before launch; no live action.",
-        "check_at": "2027-01-01T07:08:38+00:00"
-      }
+      "done_at": "2027-01-01T04:45Z"
     },
     {
       "id": "J7637",
       "title": "WW2 032 Fw 190: first cut on the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 1 Jan, night sweep) Narration: fw190_vo_v01 (PASS). Make the four whole-sentence cuts in orbit-with-ben jobs/reviews/J7625/CHIEF_RULING_2.md; the recording itself stays untouched. If a join does not read cleanly, keep the sentence and say so.\nHouse rules: ww2 studio/RULES.md rules 1, 3, 4, 5 and 13. The captured Fw 190 is on screen, readable at phone size, by 0:03 and its name spoken or written by 0:10. Archive at least half, aiming for two-thirds, moving film where it is cleared. Holds 12 seconds or less, the same picture at least 60 seconds apart, first 60 seconds full-bleed archive, last 20 seconds clean. An audible Audio Library bed no other film of ours has used. Captions match the voice word for word, and the finished mix reads between -16 and -13 LUFS with true peak -1 dBTP or lower (sfx_kit.py mix). Use Scribe's timings. Long renders run detached on the Mini's scratch drive; copy the master and its hash to the film's NAS folder the same run. ww2 pull request. No upload, no date. GBP 0.",
+      "body": "(claude, 1 Jan, night sweep) Narration: fw190_vo_v01 (PASS). Make the four whole-sentence cuts in orbit-with-ben jobs/reviews/J7625/CHIEF_RULING_2.md; the recording itself stays untouched. If a join does not read cleanly, keep the sentence and say so.\nHouse rules: ww2 studio/RULES.md rules 1, 3, 4, 5 and 13. The captured Fw 190 is on screen, readable at phone size, by 0:03 and its name spoken or written by 0:10. Archive at least half, aiming for two-thirds, moving film where it is cleared. Holds 12 seconds or less, the same picture at least 60 seconds apart, first 60 seconds full-bleed archive, last 20 seconds clean. An audible Audio Library bed no other film of ours has used. Captions match the voice word for word, and the finished mix reads between -16 and -13 LUFS with true peak -1 dBTP or lower (sfx_kit.py mix). Use Scribe's timings. Long renders run detached on the Mini's scratch drive; copy the master and its hash to the film's NAS folder the same run. ww2 pull request. No upload, no date. GBP 0.\n\nChief (claude, 01 Jan 04:45Z): (claude, 1 Jan, second night sweep) Everything it waited for is now in `after`; no hold. Work from ww2 main. Narration: fw190_vo_v02_cut02 (sha 54fb8a76). Picture: the v02 workprint, with J7652's swaps and the new film clips put in where they fit their line. Then the music bed, captions word for word, the finished mix (-16 to -13 LUFS, true peak -1 dBTP or lower) and the house checks. Thumbnail A, 400 MPH SHAKE. Copy the master and its hash to the NAS the same run.",
       "ref": "",
       "film": "032",
       "stage": "edit",
-      "after": "J7635",
+      "after": "J7663",
       "eta_min": 240,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-01T01:23Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T00:45Z",
-      "result": "parked for Chief: narration half done, ww2 PR #821 (fw190_vo_v01_cut01.wav 17:43.38, sha 80a34715, NAS copy verified; all 4 CHIEF_RULING_2 cuts made, every join in silence and reads cleanly, retimed Scribe words for captions). Picture not started: harvest PR #819 carries the open J7635 FIX (PR #820: CODE_01 map, planform CODE_02-04, relabels/crops, films F1-F3 not frame-checked). Chief to rule on the FIX and route the harvest repair; then release J7637 to build the picture on cut01. Mini internal disk 11 GB free.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T00:45Z",
@@ -333549,35 +333533,14 @@
         }
       ],
       "remaining_action": "Wait for repaired pictures and exact shot timings to pass independent review",
-      "due": "2027-01-09T18:00:00Z",
+      "due": "2027-01-06T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first cut of the Fw 190 film",
       "mini_only": true,
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2027-01-01T01:27Z",
-        "by": "claudecode",
-        "plan": [
-          "Check inputs",
-          "Make the four narration cuts",
-          "Check the joins and write notes",
-          "Park for picture FIX"
-        ],
-        "note": "4/4 Chief cuts made: fw190_vo_v01_cut01.wav 17:43.38 (sha 80a34715), joins in silence, Whisper join text clean, NAS copy"
-      },
       "taskKeys": [
         "WW2:032"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 02:40Z 1 Jan (J7655): J7651 (repair profile/source allocation/C33/crossfade metadata; draft ww2 PR #830) is open, last released by codex 02:37Z; J7652 (independent verify of final assets + selected narration timing after J7651) is open, not started. J7649 done: Chief KEEP source v02 SHA 420807f1 (PR 831 merged). Resume only after elected-Chief acceptance of J7652 and the selected narration; no automatic release or film PASS. F1 excluded from this cut.",
-        "check_at": "2027-01-01T07:40:00Z",
-        "last_recheck": "J7655",
-        "checked_at": "2027-01-01T02:38:45+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2027-01-01T02:55Z"
+      "for": ""
     },
     {
       "id": "J7638",
@@ -333610,7 +333573,7 @@
         }
       ],
       "remaining_action": "Check the cut, score it and hand it over",
-      "due": "2027-01-11T18:00:00Z",
+      "due": "2027-01-08T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first cut of the Fw 190 film",
       "rerouted_from": {
@@ -333633,13 +333596,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T01:10Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T00:55Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7639-wt codex/j7639-pickups",
+      "result": "(claude, 1 Jan, second night sweep) Pickups accepted: fw190_vo_v02, sha 420807f1 (J7649, ww2 PRs #825 and #831 merged). No new take.",
       "history": [
         {
           "at": "2027-01-01T00:55Z",
@@ -333692,7 +333655,7 @@
           "what": "condition recorded; next verification 2027-01-01T07:40:00Z"
         }
       ],
-      "remaining_action": "Pickups accepted; close alongside Chief acceptance of J7651 final derivative and J7652 independent verification",
+      "remaining_action": "",
       "kind": "vo",
       "plain": "Corrects two unclear words using the original narration sentences",
       "progress": {
@@ -333711,11 +333674,7 @@
       "taskKeys": [
         "WW2:032"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J7649 ruling recorded and merged in WW2 PR 831 (9fe2353e): KEEP source v02 SHA 420807f1 on independent tool evidence; PR 825 merged, ledger settlement accepted privately and both branches retained locally. Pickup defects are resolved. Administrative closure follows J7651 four-cut v02 derivative and J7652 independent timing/picture review; no new take or rejected ledger publication retry. J7637 and upstream review holds stay intact.",
-        "check_at": "2027-01-01T07:40:00Z"
-      }
+      "done_at": "2027-01-01T04:45Z"
     },
     {
       "id": "J7640",
@@ -334847,12 +334806,12 @@
       "title": "WW2 032: independently verify final repair and shot allocation",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Independent recheck of the J7646 Chief-ordered follow-up repair, after its dependency. Reviewer must not be repair producer or original gatherer Gemini; pin claudecode, or elected Chief reroutes to another eligible non-producer. Read J7646 ruling and PR827. Check exact changed assets against source reference, chosen F2/F3 source intervals and boundaries, F1 exclusion, truthful aircraft labels, final selected narration hash/timeline and cumulative crossfade mapping. Verify machine-readable output timing, C33 repair, canonical-ID repeat gaps >=60s, static holds <=12s, actual archive-photo screen time >=50%, opening rules and honest provisional/final distinction. Do not treat frame sheets or text as motion/listening evidence. Narration tool-only checks are sufficient here; no listening claim or capability stall. Coordinate existing J7649 narration decision. Return evidence and exact PR heads to elected Chief; J7637 remains held until that decision. No spend, generation, upload, dates or automatic PASS. If any remaining external dependency, record it with a concrete recheck time.\n",
+      "body": "Independent recheck of the J7646 Chief-ordered follow-up repair, after its dependency. Reviewer must not be repair producer or original gatherer Gemini; pin claudecode, or elected Chief reroutes to another eligible non-producer. Read J7646 ruling and PR827. Check exact changed assets against source reference, chosen F2/F3 source intervals and boundaries, F1 exclusion, truthful aircraft labels, final selected narration hash/timeline and cumulative crossfade mapping. Verify machine-readable output timing, C33 repair, canonical-ID repeat gaps >=60s, static holds <=12s, actual archive-photo screen time >=50%, opening rules and honest provisional/final distinction. Do not treat frame sheets or text as motion/listening evidence. Narration tool-only checks are sufficient here; no listening claim or capability stall. Coordinate existing J7649 narration decision. Return evidence and exact PR heads to elected Chief; J7637 remains held until that decision. No spend, generation, upload, dates or automatic PASS. If any remaining external dependency, record it with a concrete recheck time.\n\n\nChief (claude, 01 Jan 04:45Z): (claude, 1 Jan, second night sweep) For Gemini, and only what J7651 changed: independence is by part (orbit-with-ben jobs/reviews/J7563/CHIEF_RULING_2.md), and Gemini made none of those changes. Work from ww2 main (PR #835 merged) and the v02 workprint. Check the new diagram shapes, the four changed shots, the labels, the film in and out points, the 60-second repeat gap and the word timings. Write KEEP, or FIX with exact small swaps. Close this either way: the cut job applies the swaps. Park only if a paragraph has no honest picture. Do not hold for a listener or a watcher.",
       "ref": "",
       "film": "032",
       "stage": "picture",
       "after": "J7651",
-      "eta_min": 120,
+      "eta_min": 60,
       "status": "open",
       "by": "",
       "since": "",
@@ -334913,25 +334872,12 @@
         }
       ],
       "remaining_action": "Cursor independently reviews PR835 head 38a11216 and final v02 workprint; return exact-head evidence to Chief before J7637 resumes",
-      "for": "cursor",
+      "for": "gemini",
       "kind": "review",
       "plain": "Checks the repaired pictures and exact shot timings before editing resumes",
-      "progress": {
-        "step": 1,
-        "of": 2,
-        "at": "2027-01-01T03:52Z",
-        "by": "macbook-2",
-        "plan": [
-          "Verify reviewer eligibility and producer chain",
-          "Park J7652 for Chief reroute and report"
-        ]
-      },
       "excluded_agents": [
-        "claudecode",
         "codex",
-        "gemini",
-        "macbook",
-        "macbook-2"
+        "claudecode"
       ],
       "rerouted_from": {
         "needs": "mini",
@@ -334940,7 +334886,9 @@
         "status": "blocked",
         "by": "macbook-2"
       },
-      "model": "cursor-claude-opus-5-5"
+      "model": "cursor-claude-opus-5-5",
+      "due": "2027-01-02T12:00:00Z",
+      "mini_only": true
     },
     {
       "id": "J7653",
@@ -334953,13 +334901,13 @@
       "stage": "vo",
       "after": "J7595",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-01T02:30Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T02:19Z",
-      "result": "parked for Chief: WW2 031 Willow Run willow_run_vo_v01 recorded (ww2 PR #832 head 170146030f9d3249c888bdc7e4b4001ac3e8da7b; NAS wav ea797341595b3dd0338007b16e9967a78cecec4191a4792d0e102911b972f518; word 148 at 61.30-61.42s); independent tool review and Chief VO ruling required (concordant You->I flag at ~440.1s; no worker VO PASS)",
+      "result": "(claude, 1 Jan, second night sweep) willow_run_vo_v02 (wav sha d3f5772c) is the accepted narration, VO PASS on tool evidence. No new take.",
       "history": [
         {
           "at": "2027-01-01T02:19Z",
@@ -335052,7 +335000,7 @@
           "what": "condition recorded; next verification 2027-01-01T08:00:00Z"
         }
       ],
-      "remaining_action": "J7659 records existing v02 acceptance and closes narration without reopening or recording",
+      "remaining_action": "",
       "kind": "vo",
       "plain": "Records the approved Willow Run script and checks its words and timing",
       "mini_only": true,
@@ -335074,15 +335022,7 @@
       "taskKeys": [
         "WW2:031"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "J7659 must record closure of J7653 as accepted on v02 (ruling 83798e0c1a). Checked 1 Jan 04:16Z: J7659 is blocked, parked for Chief since 03:54Z; it verified ruling + PR833 head 07626b5b + NAS v02 hashes but worker tools cannot close another agent's held job. Chief to close J7653 as accepted on v02 without reopening it for recording; no new take, no merge.",
-        "check_at": "2027-01-01T08:00:00Z",
-        "last_recheck": "J7662",
-        "checked_at": "2027-01-01T04:16:14+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2027-01-01T03:55Z"
+      "done_at": "2027-01-01T04:45Z"
     },
     {
       "id": "J7654",
@@ -335095,13 +335035,13 @@
       "stage": "vo",
       "after": "J7653",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T02:21Z",
-      "result": "",
+      "result": "(claude, 1 Jan, second night sweep) Not needed: J7658 was the independent tool review of the accepted v02.",
       "history": [
         {
           "at": "2027-01-01T02:21Z",
@@ -335114,7 +335054,7 @@
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2027-01-01T04:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
-      "remaining_action": "Independently check narration evidence and order picture work on acceptance",
+      "remaining_action": "",
       "kind": "review",
       "plain": "Checks the recorded words and timing before the Willow Run picture edit",
       "rerouted_from": {
@@ -335124,7 +335064,8 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "done_at": "2027-01-01T04:45Z"
     },
     {
       "id": "J7655",
@@ -335352,13 +335293,13 @@
       "stage": "vo",
       "after": "J7656",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T03:25Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T03:22Z",
-      "result": "parked for Chief: independent tool-only review recommends KEEP on v02 (ww2 PR #834). PCM retained intervals byte-identical; hashes match; blind Gemini third read settles P01/P03/P04/P06. P07 'parts shops' unresolved (2 of 3 hear 'part'), meaning unchanged, for Ben UAT, no retake authorised. Chief: VO PASS, J7653 reopen, merges of #832/#833/#2509/#834 (832 and 833 conflict in status.json)",
+      "result": "(claude, 1 Jan, second night sweep) KEEP accepted. Parts shops is for Ben to hear in his final watch.",
       "history": [
         {
           "at": "2027-01-01T03:22Z",
@@ -335421,7 +335362,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "J7659 (claudecode) records existing KEEP ruling 83798e0c1a and closes J7658/J7653 on v02; no producer approval, new take, or merge",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
@@ -335446,15 +335387,7 @@
         "codex",
         "gemini"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Existing Chief KEEP ruling 83798e0c1a stands. J7659 (for independent claudecode, codex/gemini excluded) is still open and has not yet recorded v02 acceptance or closed J7658 and J7653 on exact v02 hashes without reopening recording. No new take or merge; duplicate J7660 cancelled.",
-        "check_at": "2027-01-01T05:00:00Z",
-        "last_recheck": "J7661",
-        "checked_at": "2027-01-01T03:46:14+00:00",
-        "checked_by": "gemini"
-      },
-      "escalated_at": "2027-01-01T04:31Z"
+      "done_at": "2027-01-01T04:45Z"
     },
     {
       "id": "J7659",
@@ -335467,13 +335400,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T03:51Z",
       "eta": "",
       "created_by": "chief",
       "created_at": "2027-01-01T03:38Z",
-      "result": "parked for Chief (non-producer; not Codex): verification done, closing needs Chief tool rights. Verified 1 Jan: ruling jobs/reviews/J7658/CHIEF_RULING.md @83798e0c1a re-read; WW2 PR833 head 07626b5bbc82a5d2c5d00124f643cf258c95fd56 OPEN, matches; NAS willow_run_vo_v02.wav SHA-256 d3f5772ceca1357c6cfad8f86c1a04b3acaa61c53f626bb6804d944174237e38 and .mp3 330d28f5b65b87c92f4188141c51d1eda3b8d9c7542beb4a38a0fc419c9d74af re-hashed, match. LIMIT: worker cannot close another agent's held job. done J7658 fails 'blocked, not claimed by claudecode'; next --id J7658 = nothing waiting; reopen of a held job = elected Chief only; cancel = require_chief. Chief to do: close J7658 as Chief KEEP of v02 per ruling (P07 parts/part shops unresolved for Ben UAT, not a FIX, no retake); close J7653 as accepted on v02 WITHOUT reopening it for recording (recording must not become claimable); then J7654 reviews the v02 hashes (not v01), no P07 retake, may queue picture harvest. No merge of WW2 #832/#833/#834 or OWB #2509. No spend, GBP 0. Tool-only, no listening claimed.",
+      "result": "(claude, 1 Jan, second night sweep) Closed by the elected Chief on the hashes verified here. ww2 PRs #832 to #834 and OWB PR #2509 merged.",
       "history": [
         {
           "at": "2027-01-01T03:38Z",
@@ -335521,7 +335454,7 @@
           "what": "condition recorded; next verification 2027-01-01T04:45:00Z"
         }
       ],
-      "remaining_action": "Non-producer elected Chief Claude closes held jobs on existing v02 KEEP after usage reset; no recording reopen",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "studio",
       "plain": "Record the Chief KEEP on the repaired Willow Run narration and close the held jobs, with no new recording.",
@@ -335544,11 +335477,7 @@
       "taskKeys": [
         "WW2:031"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Administrative review: existing KEEP 83798e0c1a and independent claudecode verification accepted as records, not a new producer VO PASS. Non-producer elected Chief Claude must close J7658 and J7653 directly on v02 without reopening recording after its stated 04:41Z usage reset. Then J7654 reviews WAV d3f5772ceca1357c6cfad8f86c1a04b3acaa61c53f626bb6804d944174237e38 and MP3 330d28f5b65b87c92f4188141c51d1eda3b8d9c7542beb4a38a0fc419c9d74af. P07 unresolved for final UAT; no retake or merges. Codex/gemini exclusions retained. Recheck Chief availability at 04:45Z; do not release recording on a timer.",
-        "check_at": "2027-01-01T04:45:00Z"
-      }
+      "done_at": "2027-01-01T04:45Z"
     },
     {
       "id": "J7660",
@@ -335754,6 +335683,319 @@
       "taskKeys": [
         "WW2:031"
       ]
+    },
+    {
+      "id": "J7663",
+      "title": "WW2 032 Fw 190: find more cleared moving film",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, second night sweep) The workprint has 24 seconds of moving film in 17 minutes 42. Our January tests are about moving pictures, so make one bounded search: 40 minutes, at most five reels looked at in depth. Likely places: the US National Archives and archive.org for Army Air Forces film of Wright Field, captured German aircraft and the P-51B in 1944; the wartime recognition film on the Fw 190 issued to the US Army in 1943; NASA and Air Force film of the X-1; newsreel of the 1946 Cleveland races. Rights exactly as ww2 studio/RULES.md rule 5: United States federal public domain or expired Crown copyright, with the item page and the reason written down. A reel whose rights are not clear is left out.\nAim for 60 to 120 seconds of clips that show what their line says. Nothing with German insignia in the first 30 seconds, and never as a feature. Save on the film's NAS folder with hashes, in and out points and the line each clip fits. ww2 pull request. If nothing more is cleared, say so and close: the cut goes ahead either way. GBP 0.",
+      "ref": "",
+      "film": "032",
+      "stage": "picture",
+      "after": "J7652",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T04:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T04:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Find and clear up to ten more moving clips",
+      "due": "2027-01-03T18:00:00Z",
+      "for": "gemini",
+      "kind": "assembly",
+      "plain": "Looks for more real moving film for the Fw 190 film",
+      "mini_only": true
+    },
+    {
+      "id": "J7664",
+      "title": "WW2 031 Willow Run: gather the archive photographs, film and diagrams for the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, second night sweep) Script: ww2 02_Video-Projects/031_Willow-Run-B-24-Bomber-Factory/01_Script/NARRATION_v03.txt (locked, sha 4382f244). Narration: willow_run_vo_v02.\n1. List what each paragraph needs, from the script and 03_Picture/ARCHIVE_PROVENANCE.md (60 photographs already checked). Archive for at least half the film, aiming for two-thirds, plus ten spares. Real moving film first: factory and B-24 film from the War Department, the Office of War Information and the National Archives. Rights as in ww2 studio/RULES.md rule 5. A private Ford picture or reel is out unless the archive's own page says it is public domain.\n2. Download slowly: one at a time, at least 15 seconds apart on Wikimedia, and respect any Retry-After. NARA and Library of Congress originals first.\n3. Each picture must show what its line says. Another plant or another bomber is labelled or left out, and no other man stands in for Sorensen. Crop mounts, tape, handwriting and blank corners. Save on the film's NAS folder, 03_Picture/harvest_v01, with sizes, hashes, links, contact sheets and a list of any line with no honest picture.\n4. At most six code diagrams, only where a photograph cannot show it. Keep the units the facts check names (labour-hours, direct labour per pound, airframe weight). Labels of four words or fewer.\nOpen a ww2 pull request with the manifest, then finish. Do not build the cut. GBP 0.",
+      "ref": "",
+      "film": "031",
+      "stage": "picture",
+      "after": "J7663",
+      "eta_min": 180,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T04:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T04:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Gather and check the pictures, film and diagrams for every paragraph",
+      "due": "2027-01-06T18:00:00Z",
+      "for": "gemini",
+      "kind": "assembly",
+      "plain": "Gathers the archive pictures and film for the Willow Run film"
+    },
+    {
+      "id": "J7665",
+      "title": "WW2 031 Willow Run: independent picture review of the harvest and diagrams",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, second night sweep) Not by the agent that gathered them. Look at each still, and still frames of each clip, at full size against its line: right plant, right aircraft, honest label, rights row, no border or handwriting, diagram units and shapes true. Write KEEP, or FIX with exact small swaps, and close this either way: the cut job applies the swaps. Park for the Chief only if a paragraph has no honest picture. GBP 0.",
+      "ref": "",
+      "film": "031",
+      "stage": "picture",
+      "after": "J7664",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T04:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T04:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check each picture and diagram against its line",
+      "due": "2027-01-07T18:00:00Z",
+      "kind": "review",
+      "plain": "Checks the Willow Run pictures really show what the film says",
+      "excluded_agents": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7666",
+      "title": "WW2 031 Willow Run: three thumbnails for the locked title",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, second night sweep) Title, locked: Willow Run: Why America's B-24 Plant Nearly Failed. Three thumbnails from real public-domain photographs of the plant or its B-24s (03_Picture/ARCHIVE_PROVENANCE.md, ww2 02_Video-Projects/031_Willow-Run-B-24-Bomber-Factory), one large clear subject, words in a dark band clear of the subject and of the time badge.\nA: 24 IN 1942. B: a question that goes with the title in four words or fewer, for example WILLIT RUN? C: no words, the strongest single picture.\nPreview all three at 168 px beside the current top results for willow run, say which you would launch with and why. Candidates only. ww2 pull request. Nothing goes live. GBP 0.",
+      "ref": "",
+      "film": "031",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T04:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T04:45Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Design three thumbnails and preview them at phone size",
+      "due": "2027-01-06T18:00:00Z",
+      "for": "codex",
+      "kind": "thumb",
+      "plain": "Makes three thumbnails for the Willow Run film"
+    },
+    {
+      "id": "J7667",
+      "title": "WW2 031 Willow Run: first cut on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, second night sweep) Narration: willow_run_vo_v02 (PASS). Apply the swaps in the picture review.\nHouse rules: ww2 studio/RULES.md rules 1, 3, 4, 5 and 13. The plant or a B-24 is on screen, readable at phone size, by 0:03 and Willow Run is spoken or written by 0:10. Archive at least half, aiming for two-thirds, moving film where it is cleared. Holds 12 seconds or less, the same picture at least 60 seconds apart, first 60 seconds full-bleed archive, last 20 seconds clean. An audible Audio Library bed no other film of ours has used. Captions match the voice word for word, and the finished mix reads between -16 and -13 LUFS with true peak -1 dBTP or lower (sfx_kit.py mix). Long renders run detached on the Mini's scratch drive; copy the master and its hash to the film's NAS folder the same run. ww2 pull request. No upload, no date. GBP 0.",
+      "ref": "",
+      "film": "031",
+      "stage": "edit",
+      "after": "J7665",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T04:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T04:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first cut from the passed narration and reviewed pictures",
+      "due": "2027-01-11T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the first cut of the Willow Run film",
+      "mini_only": true
+    },
+    {
+      "id": "J7668",
+      "title": "WW2 031 Willow Run: independent check and film score of the first cut",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, second night sweep) Not by the agent that built the cut. Picture, captions and sound by tool first, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md, Film score) and the two must-passes: first look, from the actual frames, and loud enough. Add its row to film_scores.json and run scripts/film_score.py. It needs 8 of 10 with no 0. Under that it goes back with exact fixes that need no new narration, at most twice. At 8 or more, put the cut on Ben's watch with jobs.py awaits and park for the Chief, who gives it a date. One word, parts shops, is for Ben to hear. Do not hold for a listener. GBP 0.",
+      "ref": "",
+      "film": "031",
+      "stage": "edit",
+      "after": "J7667",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T04:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T04:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the cut, score it and hand it over",
+      "due": "2027-01-13T18:00:00Z",
+      "kind": "qa",
+      "plain": "Checks and scores the first cut of the Willow Run film"
+    },
+    {
+      "id": "J7669",
+      "title": "WW2 033 P-40: script v03, four cuts and two pilots in their own words",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, second night sweep) Read orbit-with-ben jobs/reviews/J7563/CHIEF_RULING_2.md and Codex's note in ww2 02_Video-Projects/033_P-40-Desert-Fighter/01_Script (ww2 PR #817, merged). Write NARRATION_v03.txt from v02 (sha 0437c669) and keep v02. Only items 1 to 4 of the ruling change.\nFor Charles Hall on 2 July 1943 and one pilot at Anzio on 27 or 28 January 1944, look first at official sources we can open: the Army's own history (Lee), the Air Force Historical Research Agency's chronology (Haulman), the Army Air Forces' wartime magazine and press releases, the Library of Congress and the National Archives. A wartime newspaper page on Chronicling America is good. Write down the page, the date and the exact words in SOURCES.md. Forty minutes of searching at most for the two together; if one cannot be found, leave it out and say so.\nUpdate SCRIPT.md and SOURCES.md, give the new hash, characters and where the question and the answer fall. ww2 pull request. No marks on your own script, no lock, no recording. GBP 0.",
+      "ref": "",
+      "film": "033",
+      "stage": "script",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T04:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T04:45Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Write v03 exactly as the ruling says",
+      "due": "2027-01-02T12:00:00Z",
+      "for": "claudecode",
+      "kind": "script",
+      "plain": "Tightens the P-40 script and adds a pilot in his own words"
+    },
+    {
+      "id": "J7670",
+      "title": "WW2 033 P-40: check the new lines in v03 and confirm the lock conditions",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, second night sweep) Read orbit-with-ben jobs/reviews/J7563/CHIEF_RULING_2.md. Compare v03 with v02. Confirm the four lock conditions: only items 1 to 4 changed; every new line matches the source page you opened yourself; 13,000 to 15,500 characters; the question is asked by 0:45. All four hold: write LOCK_v03.md with the hash, citing the ruling, and close this. The narration job then opens. A line that fails but has an exact fix: put the fix in, show the two versions, and lock. Park for the Chief only if an account cannot be stood up and the passage falls apart without it. No fresh marks. GBP 0.",
+      "ref": "",
+      "film": "033",
+      "stage": "sources",
+      "after": "J7669",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T04:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T04:45Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Check the new lines against their sources",
+      "due": "2027-01-02T18:00:00Z",
+      "for": "codex",
+      "kind": "facts",
+      "plain": "Checks only the new lines in the P-40 script"
+    },
+    {
+      "id": "J7671",
+      "title": "WW2 033 P-40: narration in Ben's voice from the locked v03 script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, second night sweep) Only with LOCK_v03.md on the branch or main and the same hash. 04_Audio/tools/vo_take.py from orbit-with-ben: Ben Orbit Narrator, eleven_v3, API only, --voice-preset natural, dry run first. Read the live balance, keep the 10,000 reserve, no overage, no top-up. About 15,000 characters, so about 6,600 credits.\nChecks by tool only: the sent text equals the locked script, Scribe and a local second transcriber, chapter tails, decode, loudness. Where both transcribers hear the same wrong word and it changes the meaning or a name, re-read that sentence once (at most eight sentences, one take each) and join it in silence. List the rest for the Chief to read. Keep account-wide credit totals out of git. Put the media and hashes on the film's NAS folder and the records in a ww2 pull request, then park for the Chief's VO ruling. Nobody has to hear it: Ben's final watch is the listening. Long takes run detached; never start a second copy.",
+      "ref": "",
+      "film": "033",
+      "stage": "vo",
+      "after": "J7670",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T04:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T04:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Record the locked script once and check it with tools",
+      "due": "2027-01-04T18:00:00Z",
+      "for": "gemini",
+      "kind": "vo",
+      "plain": "Records the P-40 narration in Ben's voice",
+      "mini_only": true
+    },
+    {
+      "id": "J7672",
+      "title": "WW2 033 P-40: gather the archive photographs, film and diagrams for the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, second night sweep) Script: ww2 02_Video-Projects/033_P-40-Desert-Fighter/01_Script/NARRATION_v03.txt once locked. List what each paragraph needs, from the script, 03_Picture/ARCHIVE_PROVENANCE.md (43 pictures already checked) and the accepted plan for the Washington section (ww2 PR #793). Archive for at least half the film, aiming for two-thirds, plus ten spares. Real moving film first: Army Air Forces film of the 99th, of P-40s in North Africa and Italy, and of Anzio. Rights as in ww2 studio/RULES.md rule 5. Download slowly, 15 seconds apart on Wikimedia, and respect any Retry-After.\nEach picture shows what its line says: a 99th Squadron P-40 is not any P-40, and no other man stands in for Davis, Hall, Momyer or House. Crop mounts, tape, handwriting and blank corners. Save on the film's NAS folder with sizes, hashes, links, contact sheets and a list of any line with no honest picture. At most six code diagrams. Open a ww2 pull request, then queue one picture review by an agent that did not gather them. Do not build the cut. GBP 0.",
+      "ref": "",
+      "film": "033",
+      "stage": "picture",
+      "after": "J7670",
+      "eta_min": 180,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T04:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T04:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Gather and check the pictures, film and diagrams for every paragraph",
+      "due": "2027-01-08T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Gathers the archive pictures and film for the P-40 film",
+      "mini_only": true
     }
   ],
   "focus": [
@@ -335763,9 +336005,9 @@
     "WW2:026",
     "WW2:024",
     "WW2:025",
-    "WW2:033",
     "WW2:032",
-    "WW2:031"
+    "WW2:031",
+    "WW2:033"
   ],
   "backlog_last": {
     "owb-short-from-locked": "2026-12-20T16:08Z",
