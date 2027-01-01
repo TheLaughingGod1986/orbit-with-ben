@@ -307,10 +307,10 @@
     },
     {
       "id": "WW2:025",
-      "cut": "v08",
+      "cut": "v09",
       "seconds": 749,
-      "markedAt": "2026-12-31",
-      "markedBy": "gemini (macbook-2)",
+      "markedAt": "2027-01-01",
+      "markedBy": "gemini (macbook-2, J7486 v08 full check); gemini (mini, J7683 v09 tools and still frames)",
       "knewResult": false,
       "measured": {
         "storyStarts": 0,
@@ -334,8 +334,8 @@
         "question": "'So what had just torn the tail off Britain's new fighter?' (0:48) is directly answered at 9:18 (558 s, 74.5% of 748.7 s: cracked elevator mass-balance bracket -> violent flutter -> 'tore the tail clean off the aircraft', 3.5 s shy of 75%; 'Killy's mods' wrap-up finishes at 9:31 / 76.3%)",
         "people": "Pilot Officer Will Kilpatrick anchors the opening break-up and survival (0:00-3:41), Langley debrief (3:41-3:53), return to 193 Sqn / 'Killy's mods' / Farnborough family note (6:54-7:55), Normandy/Mortain/Falaise/DSO (10:12-11:48), and closing family quote (11:48-12:04)",
         "payoff": "Four concrete planted-and-paid-off threads: the loose harness, the riveted alloy ring ('Killy's mods'), Seth-Smith's August 1942 crash at Thorpe, and Kilpatrick returning to a Typhoon believing the fault was fixed",
-        "pictures": "Longest single shot is now 11.5 s (s19 CH 9824, down from 12.0 s in v07; 81.36% archive across 92 shots). Opening 0:00-1:25.17 completely rebuilt in v08 (13 shots, 5.25-7.00 s before 1:10 and 7.50-7.67 s to 1:25.17, smooth 1.000->1.044/1.045 push-in with zero jitter, zero consecutive parked look-alikes, smiling R.P. Beamont removed and replaced by crisp Q1_KILPATRICK/Q2_TNA_RECORD dossier cards, and TR 1091 Kilpatrick source bar preserved cleanly); frames 2044-17968 (1:25.17-12:28.71, 15,925 frames) proved 100% packet- and decoded-framemd5-identical to v07",
-        "firstLook": "J7486 (gemini macbook-2, independent of v08 builder gemini on mini), hawker_typhoon_cut_v08.mp4 c59a57b5: frame 0 read at 1920x1080, 360x202 and 168x94 phone size and watched in motion (0:00-1:40) shows full-bleed banking Hawker Typhoon (CH 11578) pushing in smoothly above bright clouds with crisp gold 'Hawker Typhoon' on screen from 0:00.0 and spoken at 0:06.8-0:08.1"
+        "pictures": "Longest single shot stays 11.5 s (s19 CH 9824; 81.36% archive across 92 shots; zero repeats under 60 s, zero adjacent non-archive shots). In v09 (J7682 / ww2 PR #850, built by claudecode), 36/36 unchanged shots (6,965 frames) proved 100% decoded-framemd5-identical to v08; only 54 archive label shots (outside-label MAE 0.004-0.122), Shot 4 (D1 'Kilpatrick's fall' building in 3 word-cued steps at 18.750 / 22.042 / 23.500 s, 66.4 s before S14 D1 at 1:25.17), and Shot 21 (Q1_KILPATRICK quote card moved to 2:38.54-2:48.79) changed. label_check.py PASS (53 labels); all 22 'Production Typhoon context' labels removed, 'Sqn' expanded to 'Squadron', and all 29 unique archive shots visually checked true to picture and IWM provenance",
+        "firstLook": "J7683 (gemini mini, independent of v09 builder claudecode), hawker_typhoon_cut_v09.mp4 ec1fef19: frame 0 checked at 1920x1080 and 168x94 phone size shows full-bleed banking Hawker Typhoon (CH 11578) above clouds with crisp gold 'Hawker Typhoon' title on screen from 0:00.0, plain label 'Typhoon, 486 Squadron', and narration spoken at 0:06.8-0:08.1 (audio/captions packet-identical to v08)"
       },
       "fixes": [],
       "packaging": {
@@ -355,7 +355,7 @@
         "by": "gemini (macbook, J7101 cold read on NARRATION_v04)",
         "at": "2026-12-26"
       },
-      "note": "Independent audiovisual QA and film score on cut v08 (hawker_typhoon_cut_v08.mp4, sha256 c59a57b5, J7485 / ww2 PR #770) by gemini (macbook-2) in jobs/reviews/J7486/REVIEW.md. Watched & heard 0:00-1:40 directly (13 rebuilt opening shots + D1 tail join: clearly stronger than v07, each picture pulls to the next, smooth push-in, zero parked look-alikes, Beamont gone, crisp Q1/Q2 cards and TR 1091 bar) and listened directly to 100% of the new unique Thin Places (Jesse Gallagher) ambient bed across 00:00-12:28.7 including clean 3 s voice-only cold open, all five chapter joins, and smooth 2 s end decay (-14.42 LUFS / -1.42 dBTP; Le Mesnil-Tovay at 10:41 carried unchanged for Ben's watch). Proved 15,925/15,925 frames from 1:25.17 onward packet- and framemd5-identical to v07, captions byte-identical (380/380 packets, SRT sha256 match), and voice identical to v07 (cold-open corr 1.000000; 74/74 10-s windows min corr 0.97774 / median 0.99519 at 0-sample lag). Film score 9/10 ready (no 0s; First Look PASS 0 s / 0 s; First score 9/10; second opinion 8/10). Placed on Ben's watch page via jobs.py awaits (card WW2:025, due Fri 15 Jan 2027 18:00 London, airs Tue 19 Jan 2027 17:00 London) per Chief's word in J7486, with live watch stream playback verified (ww2-j7486-v08-b0c46af5e022334b9171, HTTP 302 -> 206, ffprobe 1280x720 h264 + 48 kHz AAC 748.71 s)."
+      "note": "Independent tools-and-still-frames check of cut v09 (hawker_typhoon_cut_v09.mp4, sha256 ec1fef19, built by claudecode in J7682 / ww2 PR #850) against v08 (c59a57b5, OK'd by Ben 2026-12-31) by gemini (mini) in jobs/reviews/J7683/REVIEW.md. Tool-only and still-frames check (no audio listening or moving-video review in this session; Ben's watch covers playback). Proved audio stream a:0 (15b73af7) and subtitle stream s:0 (d71592c0) 100% packet-identical to v08; loudness PASS at -14.4 LUFS / -1.4 dBTP (sfx_kit.py mix); 36/36 unchanged shots (6,965 frames) 100% decoded-framemd5-identical to v08 with 0 unexpected diffs across all 17,969 frames; only 54 plain-label archive shots, Shot 4 (D1 3-step build at 18.750 / 22.042 / 23.500 s), and Shot 21 (Q1_KILPATRICK quote card at 2:38.54-2:48.79) changed. label_check.py PASS (53 labels) and all 29 unique archive shots visually verified true to their photos and IWM captions. Film score carries over at 9/10 ready (no 0s, First Look PASS 0 s / 0 s, loudness -14.4 LUFS PASS, First score 9/10, second opinion 8/10). Placed on Ben's watch page via jobs.py awaits (card WW2:025, --prev WW2-025, due Sun 10 Jan 2027 18:00 London, airs Tue 19 Jan 2027 17:00 London; noting he only needs the first 3.5 minutes)."
     },
     {
       "id": "WW2:024",
