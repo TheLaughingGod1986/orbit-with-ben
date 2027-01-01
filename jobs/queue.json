@@ -343958,13 +343958,13 @@
       "stage": "script",
       "after": "J7755",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2027-01-01T21:18Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "parked for Chief: hand back for Mini claudecode (writer independence). J7754 (WW2 036 C-47 script v01, PR #873 d47b3a53) was written by Gemini (gemini-argon) on macbook-2 after MacBook claude CLI auth expired, and J7755 (PR #879 858dbb4d, NARRATION_v02.txt) was also checked/rewritten by Gemini. Per brief ('Not the writer; if you wrote it, hand this back for claudecode'), Gemini on macbook-2 cannot self-mark. Parked rather than rerouted open because claudecode is in MACBOOK_CLIS while MacBook claude auth is expired, so an open reroute would loop back to Gemini on the MacBook. Reopen for Mini claudecode with mini_only or excluded_agents [gemini, macbook, macbook-2]. Same MacBook Gemini fallback hit J7751/J7763/J7760 (heads-up for J7762, J7753, J7765). GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -343995,11 +343995,16 @@
           "at": "2027-01-01T21:28Z",
           "by": "codex",
           "what": "excluded agents: codex, gemini, macbook, macbook-2"
+        },
+        {
+          "at": "2027-01-01T21:28Z",
+          "by": "codex",
+          "what": "rerouted to claudecode on mini-claude-opus-5-5: Chief ruling: accept independence hold; Gemini authored v01 and v02; Codex operated J7755. Independent Mini claudecode marks exact v02 at 858dbb4d in WW2 PR 879 stacked on 873. Return first score, script mark, departure line, character count and exact fixes to Chief. No script lock or VO approval. Writer and MacBook exclusions recorded; J7755 prerequisite retained. GBP 0."
         }
       ],
       "remaining_action": "Mini claudecode independently marks v02 at 858dbb4d (PR 879), then returns marks and exact fixes to Chief before script lock.",
       "due": "2027-01-07T12:00:00Z",
-      "for": "gemini",
+      "for": "claudecode",
       "kind": "review",
       "plain": "Marks the script about the D-Day transport pilots before it is recorded",
       "progress": {
@@ -344016,7 +344021,15 @@
         "gemini",
         "macbook",
         "macbook-2"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "gemini",
+        "model": "",
+        "status": "blocked",
+        "by": "macbook-2"
+      },
+      "model": "mini-claude-opus-5-5"
     },
     {
       "id": "J7757",
