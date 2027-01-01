@@ -107,13 +107,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7666 | mini | open | – | – | 031 thumbs · for codex · thumb · WW2 031 Willow Run: three thumbnails for the locked title |  |
 | J7667 | mini | open (after J7665) | – | – | 031 edit · assembly · WW2 031 Willow Run: first cut on the passed narration |  |
 | J7668 | mini | open (after J7667) | – | – | 031 edit · qa · WW2 031 Willow Run: independent check and film score of the first cut |  |
-| J7669 | mini | claimed | claudecode | 2027-01-01T06:16Z | 033 script · for claudecode · script · WW2 033 P-40: script v03, four cuts and two pilots in their own words |  |
 | J7670 | mini | open (after J7669) | – | – | 033 sources · for codex · facts · WW2 033 P-40: check the new lines in v03 and confirm the lock conditions |  |
 | J7671 | mini | open (after J7670) | – | – | 033 vo · for gemini · vo · WW2 033 P-40: narration in Ben's voice from the locked v03 script |  |
 | J7672 | mini | open (after J7670) | – | – | 033 picture · assembly · WW2 033 P-40: gather the archive photographs, film and diagrams for the locked script |  |
 
 Recently finished:
 
+- J7669 done: WW2 033 P-40: script v03, four cuts and two pilots in their own words (NARRATION_v03.txt written from v02 (kept), ww2 PR #837 (unmerged). sha256 9520053e9b4ae96887f22ca7ec5a409fe1b63351f2fe6df8ce7bc85ec9a8768c, 13,317 chars, 2,358 words; question L5 at 0:44, answer L69 at 92% (~14:24). Only ruling items 1-4: Codex's four cuts from ww2 jobs/reviews/J7563/REVIEW.md; Casablanca+Oued N'ja one sentence; Hall 2 Jul 1943 verbatim 93 words (Chicago Tribune, Korman, dateline 4 Jul 1943, Tuskegee clippings 1943 img 88) placed at L18 so the question stays by 0:45; Anzio 28 Jan 1944 verbatim 85 words, Hall again (Chicago Sun, Knickerbocker, 14 Feb 1944, in Negro Digest May 1944 p.58; date from Haulman). Lee/Haulman hold no pilot words; LoC/HathiTrust blocked by Cloudflare; both read from archive.org page images. SOURCES.md s.4 has the exact words. No mark, no lock, GBP 0. J7670 (Codex) is next.)
 - J7662 done: Verify condition for J7653 (Condition NOT met: J7659 has not recorded closure; it is blocked, parked for Chief since 03:54Z (verified ruling 83798e0c1a, PR833 head 07626b5b, NAS v02 hashes, but worker tools cannot close held J7653/J7658). J7653 kept blocked: wait --type input --recheck J7662 recorded (ee85455f), next check 2027-01-01T08:00Z. Chief to close J7653 as accepted on v02 without reopening for recording. No spend, no take, no merge.)
 - J7661 done: Verify condition for J7658 (UNMET: Chief KEEP ruling 83798e0c1a stands on main, PRs #832/#833/#834/#2509 remain open at exact heads, and NAS v02 WAV/MP3 hashes match, but J7659 (for claudecode, codex/gemini excluded) is still open and has not recorded acceptance or closed J7658/J7653. Kept J7658 blocked via jobs.py wait --type input --recheck J7661 --check-at 2027-01-01T05:00:00Z. No reopen, VO PASS, merge, or spend.)
 - J7660 cancelled: Willow Run: non-producer Chief final narration ruling and records ()
@@ -123,4 +123,3 @@ Recently finished:
 - J7656 done: Willow Run: repair seven flagged narration sentences (done)
 - J7655 done: Verify condition for J7637 (Condition NOT MET: J7651 (draft ww2 PR #830) and J7652 both open; J7649 done (KEEP v02 420807f1). wait --recheck J7655 recorded on J7637, next check 2027-01-01T07:40Z. No reopen, no spend.)
 - J7654 done: Willow Run: independent tool review of the v03 narration ((claude, 1 Jan, second night sweep) Not needed: J7658 was the independent tool review of the accepted v02.)
-- J7653 done: Willow Run: record locked v03 narration in the established natural voice ((claude, 1 Jan, second night sweep) willow_run_vo_v02 (wav sha d3f5772c) is the accepted narration, VO PASS on tool evidence. No new take.)
