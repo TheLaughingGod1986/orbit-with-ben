@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7724 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: launch-morning rival check |  |
 | J7725 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: launch readback, pinned comment and Facebook link |  |
 | J7726 | mini | blocked | – | – | 031 upload · studio · WW2 031 Willow Run: 48-hour Studio read |  |
-| J7729 | any | claimed | claudecode | 2027-01-01T15:32Z | 036 sources · facts · WW2 036 C-47 Skytrain on D-Day: check the true story, sources and photographs |  |
+| J7729 | any | blocked | claudecode | – | 036 sources · facts · WW2 036 C-47 Skytrain on D-Day: check the true story, sources and photographs |  |
 | J7730 | any | blocked | gemini | – | 037 sources · facts · WW2 037 M18 Hellcat at Arracourt: check the true story, sources and photographs |  |
 | J7731 | any | claimed | macbook-2 | 2027-01-01T15:44Z | 038 sources · facts · WW2 038 B-17 tail gunner: check the true story, sources and photographs |  |
 | J7732 | any | open | – | – | 039 sources · facts · WW2 039 U-505 and the boarding party: check the true story, sources and photographs |  |
