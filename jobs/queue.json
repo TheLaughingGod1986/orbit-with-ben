@@ -336465,9 +336465,14 @@
           "at": "2027-01-01T08:10Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-01T08:12Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Located first cut v01 (sha 11caf1db, 1277.88 s, -15.5 LUFS / -1.4 dBTP PASS) and PR #846/#839/#845 records"
         }
       ],
-      "remaining_action": "Inspecting WW2 031 cut, scripts, and QA tooling",
+      "remaining_action": "Running tool checks on picture, captions, sound, and decode",
       "due": "2027-01-13T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first cut of the Willow Run film",
@@ -336480,9 +336485,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-01T08:10Z",
+        "at": "2027-01-01T08:12Z",
         "by": "gemini",
         "plan": [
           "Inspect 031 cut and tools",
@@ -336490,7 +336495,8 @@
           "Inspect frames and check five film criteria",
           "Record film score and verify pass mark",
           "Hand off (Ben watch/Chief or fixes) and report"
-        ]
+        ],
+        "note": "Located first cut v01 (sha 11caf1db, 1277.88 s, -15.5 LUFS / -1.4 dBTP PASS) and PR #846/#839/#845 records"
       },
       "excluded_agents": [
         "claudecode",
