@@ -335072,20 +335072,32 @@
           "at": "2027-01-01T03:04Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T03:04Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Record seven exact sentence pickups and verify the repaired narration",
+      "remaining_action": "Check locked narration, voice settings and live allowance",
       "kind": "vo",
       "plain": "Repairs seven flagged sentences while preserving the rest of the narration",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T03:04Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check locked inputs and credits",
+          "Record seven pickups",
+          "Stitch and verify narration",
+          "Commit records and hand off review"
+        ]
+      },
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7657",
