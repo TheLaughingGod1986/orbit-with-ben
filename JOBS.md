@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7585 | mini | blocked | macbook | – | 136 upload · facts · HOS 136: 12 January 48-hour pre-air lane check | J7581 |
 | J7587 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T075 post-public start confirmation (PZO2oYYhAcE) | J7586 |
 | J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T075 14-day thumbnail test result readback (PZO2oYYhAcE) | J7586 |
-| J7600 | mini | claimed | codex | 2027-01-01T10:36Z | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
+| J7600 | mini | blocked | codex | – | 013 upload · studio · WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json |  |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7638 | mini | open (after J7637) | – | – | 032 edit · for cursor · qa · `cursor-claude-opus-5-5` · WW2 032 Fw 190: independent check and film score of the first cut |  |
 | J7668 | mini | open (after J7667) | – | – | 031 edit · for cursor · qa · `cursor-claude-opus-5-5` · WW2 031 Willow Run: independent check and film score of the first cut |  |

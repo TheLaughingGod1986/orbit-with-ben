@@ -330407,13 +330407,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2027-01-01T08:36Z",
-      "eta": "2027-01-01T10:36Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-31T17:24Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7600-wt codex/J7600-studio-import",
       "history": [
         {
           "at": "2026-12-31T17:24Z",
@@ -330464,6 +330464,11 @@
           "at": "2027-01-01T08:41Z",
           "by": "codex",
           "what": "step 3 of 3 done: Import complete and committed e4b4119591; 24 tests and preservation checks pass. Git push refused by automatic approval review; publication handoff required."
+        },
+        {
+          "at": "2027-01-01T08:41Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7600-wt codex/J7600-studio-import"
         }
       ],
       "remaining_action": "Publish completed branch through the Claude Code privacy-review handoff, then Chief checks the PR",
@@ -330483,7 +330488,12 @@
       },
       "taskKeys": [
         "WW2:013"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7600-wt codex/J7600-studio-import",
+        "check_at": "2027-01-01T14:41:27+00:00"
+      }
     },
     {
       "id": "J7601",
