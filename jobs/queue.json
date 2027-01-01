@@ -334769,16 +334769,21 @@
           "at": "2027-01-01T02:31Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J7653 for WW2:031 Willow Run locked v03 natural narration"
+        },
+        {
+          "at": "2027-01-01T02:34Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified locked NARRATION_v03.txt SHA-256, live ElevenLabs subscription sufficiency (no overage), free elevenlabs lock, and exact byte-for-byte 10-chapter wrapper"
         }
       ],
-      "remaining_action": "Verify locked v03 script hash, writer locks, and live ElevenLabs subscription balance",
+      "remaining_action": "Run vo_take.py --dry-run on verified chaptered NARRATION_v03_API_CHAPTERS.md",
       "kind": "vo",
       "plain": "Records the approved Willow Run script and checks its words and timing",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2027-01-01T02:31Z",
+        "at": "2027-01-01T02:34Z",
         "by": "gemini",
         "plan": [
           "Verify locked script and live credits",
@@ -334788,7 +334793,7 @@
           "Commit sanitized records in clean worktree",
           "Open PR and post handoff report"
         ],
-        "note": "Claimed J7653 for WW2:031 Willow Run locked v03 natural narration"
+        "note": "Verified locked NARRATION_v03.txt SHA-256, live ElevenLabs subscription sufficiency (no overage), free elevenlabs lock, "
       },
       "taskKeys": [
         "WW2:031"
