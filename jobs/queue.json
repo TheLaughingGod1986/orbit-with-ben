@@ -343958,13 +343958,13 @@
       "stage": "script",
       "after": "J7755",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2027-01-01T21:18Z",
-      "eta": "2027-01-01T22:03Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "",
+      "result": "parked for Chief: hand back for Mini claudecode (writer independence). J7754 (WW2 036 C-47 script v01, PR #873 d47b3a53) was written by Gemini (gemini-argon) on macbook-2 after MacBook claude CLI auth expired, and J7755 (PR #879 858dbb4d, NARRATION_v02.txt) was also checked/rewritten by Gemini. Per brief ('Not the writer; if you wrote it, hand this back for claudecode'), Gemini on macbook-2 cannot self-mark. Parked rather than rerouted open because claudecode is in MACBOOK_CLIS while MacBook claude auth is expired, so an open reroute would loop back to Gemini on the MacBook. Reopen for Mini claudecode with mini_only or excluded_agents [gemini, macbook, macbook-2]. Same MacBook Gemini fallback hit J7751/J7763/J7760 (heads-up for J7762, J7753, J7765). GBP 0.",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -343980,6 +343980,11 @@
           "at": "2027-01-01T21:22Z",
           "by": "macbook-2",
           "what": "step 1 of 1 done"
+        },
+        {
+          "at": "2027-01-01T21:22Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: hand back for Mini claudecode (writer independence). J7754 (WW2 036 C-47 script v01, PR #873 d47b3a53) was written by Gemini (gemini-argon) on macbook-2 after MacBook claude CLI auth expired, and J7755 (PR #879 858dbb4d, NARRATION_v02.txt) was also checked/rewritten by Gemini. Per brief ('Not the writer; if you wrote it, hand this back for claudecode'), Gemini on macbook-2 cannot self-mark. Parked rather than rerouted open because claudecode is in MACBOOK_CLIS while MacBook claude auth is expired, so an open reroute would loop back to Gemini on the MacBook. Reopen for Mini claudecode with mini_only or excluded_agents [gemini, macbook, macbook-2]. Same MacBook Gemini fallback hit J7751/J7763/J7760 (heads-up for J7762, J7753, J7765). GBP 0."
         }
       ],
       "remaining_action": "Park J7756 for Chief to route to Mini claudecode (writer independence)",
