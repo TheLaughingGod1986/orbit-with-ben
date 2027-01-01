@@ -347210,13 +347210,13 @@
       "stage": "script",
       "after": "J7791",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2027-01-01T23:32Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T23:10Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j7792-ruling codex/j7792-ruling",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T23:10Z",
@@ -347262,35 +347262,20 @@
           "at": "2027-01-01T23:39Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2027-01-02T03:00:00Z"
+        },
+        {
+          "at": "2027-01-01T23:47Z",
+          "by": "codex",
+          "what": "reopened: Publication hold verified satisfied: GitHub PR 2540 MERGED at ef5eaf8d9915b493c66c47fd26f670495d3c33d1, exact head 3a088122e9 reviewed in J7800. Reopen only to close completed FIX disposition, not to lock script. J7794 audience hold unchanged."
         }
       ],
       "remaining_action": "Publish committed ruling through Claude Code, then Chief checks deliverable",
       "due": "2027-01-05T12:00:00Z",
       "kind": "chief",
       "plain": "Checks the revised U-505 script and evidence before allowing recording",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2027-01-01T23:36Z",
-        "by": "codex",
-        "plan": [
-          "Read ruling and exact revised evidence",
-          "Decide lock prerequisites",
-          "Record disposition and linked next work"
-        ],
-        "note": "Completed FIX ruling and linked J7796/J7797/J7798; committed 3a088122e9 in isolated worktree. Push rejected by automatic"
-      },
       "taskKeys": [
         "WW2:039"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Not met at 2027-01-01T23:39Z: commit 3a088122e9 (codex/j7792-ruling) is not on origin and has no PR; publish job J7800 is still open for claudecode. Recheck after J7800 pushes and parks the PR for Chief merge.",
-        "check_at": "2027-01-02T03:00:00Z",
-        "last_recheck": "J7799",
-        "checked_at": "2027-01-01T23:39:05+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J7793",
