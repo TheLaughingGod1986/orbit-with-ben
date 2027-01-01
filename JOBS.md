@@ -117,7 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7759 | mini | blocked | gemini | – | 037 script · for gemini · review · WW2 037 M18 Hellcat: first score and script mark, before recording |  |
 | J7762 | mini | blocked | gemini | – | 039 script · for gemini · review · WW2 039 U-505: first score and script mark, before recording |  |
 | J7767 | mini | open (after J7702) | – | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
-| J7777 | mini | open (after J7776) | – | – | 035 script · for codex · review · WW2 035: independent facts and script gates on revised Texas |  |
+| J7777 | mini | claimed | codex | 2027-01-02T00:30Z | 035 script · for codex · review · WW2 035: independent facts and script gates on revised Texas |  |
 | J7780 | cloud | open | – | – | 036 topic · WW2 036 C-47: vidIQ country read for 'c-47 skytrain' (usMonthly/topMarkets) |  |
 | J7782 | mini | blocked | macbook-2 | – | 038 script · review · WW2 038 B-17 tail gunner: fresh second-opinion script mark of v03, before lock |  |
 | J7783 | mini | claimed | claudecode | 2027-01-02T00:55Z | 034 script · script · WW2 034: implement Chief script fixes and close recording prerequisites |  |
