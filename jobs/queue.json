@@ -333510,9 +333510,14 @@
           "at": "2027-01-01T01:37Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2027-01-01T07:40:00Z"
+        },
+        {
+          "at": "2027-01-01T02:11Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T07:40:00Z"
         }
       ],
-      "remaining_action": "Build the picture after J7645 repairs and J7646 independent verification are accepted",
+      "remaining_action": "Wait for repaired pictures and exact shot timings to pass independent review",
       "due": "2027-01-09T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first cut of the Fw 190 film",
@@ -333534,12 +333539,9 @@
         "WW2:032"
       ],
       "hold": {
-        "type": "input",
-        "condition": "Unmet at 01:37Z 1 Jan: J7645 (repair F1-F9 of J7635 FIX, PR 820) and J7646 (independent recheck of repairs, F10 film intervals, PR821 narration hash/timings) are both still open and unclaimed; no repair PR in ww2 (latest #822 is J7640). Resume only after J7646 accepted recheck; no finished-cut PASS. Existing narration is partial tool-only evidence.",
-        "check_at": "2027-01-01T07:40:00Z",
-        "last_recheck": "J7647",
-        "checked_at": "2027-01-01T01:37:32+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "Chief J7646 FIX upheld: J7651 repairs profile/source allocation/C33/crossfade metadata; J7652 independently verifies exact assets and final selected narration timing after J7651. J7649 owns v02 narration assessment. Resume only after elected-Chief acceptance of J7652 and selected narration; no automatic release or film PASS. F1 excluded from this cut.",
+        "check_at": "2027-01-01T07:40:00Z"
       }
     },
     {
