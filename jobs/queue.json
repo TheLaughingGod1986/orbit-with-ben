@@ -324832,13 +324832,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2027-01-01T08:27Z",
-      "eta": "2027-01-01T08:57Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T10:34Z",
-      "result": "",
+      "result": "Chief ruling FIX: PR 2514 already merged (913e0c8f87), corrected hand totals verified and 139 tests passed, but all four saved wave components have pending continuation. Manual final wave writes bypass topic_wave.write_scores coverage guard. Retain observations and Willow Run inclusion/phrase fix; J7684 restores prior absent wave fields and labels observations as bounded; J7685 completes configured-search coverage after J7253 within 3000-unit guard. J7540 remains held until both follow-ups are reviewed; no film approval or new search.",
       "history": [
         {
           "at": "2026-12-31T10:34Z",
@@ -324944,6 +324944,11 @@
           "at": "2027-01-01T08:27Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T08:28Z",
+          "by": "codex",
+          "what": "blocked: Chief ruling FIX: PR 2514 already merged (913e0c8f87), corrected hand totals verified and 139 tests passed, but all four saved wave components have pending continuation. Manual final wave writes bypass topic_wave.write_scores coverage guard. Retain observations and Willow Run inclusion/phrase fix; J7684 restores prior absent wave fields and labels observations as bounded; J7685 completes configured-search coverage after J7253 within 3000-unit guard. J7540 remains held until both follow-ups are reviewed; no film approval or new search."
         }
       ],
       "remaining_action": "Chief: review and merge PR #2514",
@@ -324968,6 +324973,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Chief ruling FIX: PR 2514 already merged (913e0c8f87), corrected hand totals verified and 139 tests passed, but all four saved wave components have pending continuation. Manual final wave writes bypass topic_wave.write_scores coverage guard. Retain observations and Willow Run inclusion/phrase fix; J7684 restores prior absent wave fields and labels observations as bounded; J7685 completes configured-search coverage after J7253 within 3000-unit guard. J7540 remains held until both follow-ups are reviewed; no film approval or new search.",
+        "check_at": "2027-01-01T14:28:46+00:00"
       }
     },
     {
