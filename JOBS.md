@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7640 | mini | open | – | – | 031 script · for claudecode · review · `mini-claude-opus-5-5` · Willow Run: apply seven exact cuts and compare before script lock |  |
 | J7641 | mini | open | – | – | for claudecode · assembly · Publish J7639 via Claude Code after privacy review (333516e826) |  |
 | J7642 | mini | claimed | macbook-2 | 2027-01-01T03:27Z | 033 topic · facts · WW2 033 P-40: establish audience qualification |  |
+| J7643 | mini | open | – | – | review · Verify condition for J7563 |  |
 
 Recently finished:
 
