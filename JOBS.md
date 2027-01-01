@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7649 | mini | open (after J7641) | – | – | 032 vo · for codex · review · `gpt-6-astra` · WW2 032: sanitize pickup receipts and independently assess v02 evidence |  |
 | J7651 | mini | open | – | – | 032 picture · assembly · WW2 032: repair remaining picture allocation and timing defects |  |
 | J7652 | mini | open (after J7651) | – | – | 032 picture · for claudecode · review · WW2 032: independently verify final repair and shot allocation |  |
-| J7653 | mini | open (after J7595) | – | – | 031 vo · vo · Willow Run: record locked v03 narration in the established natural voice |  |
+| J7653 | mini | claimed | gemini | 2027-01-01T04:30Z | 031 vo · vo · Willow Run: record locked v03 narration in the established natural voice |  |
 | J7654 | mini | open (after J7653) | – | – | 031 vo · review · Willow Run: independent tool review of the v03 narration |  |
 
 Recently finished:
