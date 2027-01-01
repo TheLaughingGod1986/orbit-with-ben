@@ -339385,9 +339385,14 @@
           "at": "2027-01-01T09:51Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T09:51Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Build three P-40 thumbnail candidates",
+      "remaining_action": "Inspect approved photographs and build three thumbnail candidates",
       "due": "2027-01-06T18:00:00Z",
       "for": "codex",
       "kind": "thumb",
@@ -339397,9 +339402,15 @@
         "of": 3,
         "at": "2027-01-01T09:51Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect approved photographs",
+          "Build three candidates",
+          "Review and submit PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:033"
+      ]
     },
     {
       "id": "J7701",
