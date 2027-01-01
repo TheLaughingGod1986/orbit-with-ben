@@ -254726,10 +254726,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "macbook-2",
-      "since": "2027-01-01T00:11Z",
-      "eta": "2027-01-01T02:11Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-22T22:40Z",
       "result": "",
@@ -254763,6 +254763,11 @@
           "at": "2027-01-01T00:11Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T00:12Z",
+          "by": "macbook-2",
+          "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2027-01-01T02:12:01Z, so the next run uses the next agent in the chain"
         }
       ],
       "remaining_action": "Read the first six hours of the Darwin film",
