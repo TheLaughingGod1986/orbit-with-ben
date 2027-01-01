@@ -340167,13 +340167,13 @@
       "stage": "edit",
       "after": "J7701",
       "eta_min": 50,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2027-01-01T19:56Z",
-      "eta": "2027-01-01T20:46Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T09:46Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7702-wt codex/J7702-v03",
       "history": [
         {
           "at": "2027-01-01T09:46Z",
@@ -340259,6 +340259,11 @@
           "at": "2027-01-01T20:02Z",
           "by": "codex",
           "what": "step 3 of 3 done: Finished v03 eafac44f on NAS, commit d8984e71 on codex/J7702-v03. Decode, frame count, loudness, packet preservation, still checks and repository privacy checks complete. Automatic review rejected push; using standing publication handoff."
+        },
+        {
+          "at": "2027-01-01T20:02Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7702-wt codex/J7702-v03"
         }
       ],
       "remaining_action": "Claude Code publishes the finished repair branch; J7767 independently checks v03",
@@ -340290,6 +340295,11 @@
           "Verify and hand over v03"
         ],
         "note": "Finished v03 eafac44f on NAS, commit d8984e71 on codex/J7702-v03. Decode, frame count, loudness, packet preservation, st"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7702-wt codex/J7702-v03",
+        "check_at": "2027-01-02T02:02:44+00:00"
       }
     },
     {
