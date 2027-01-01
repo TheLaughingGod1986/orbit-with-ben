@@ -339611,18 +339611,23 @@
           "at": "2027-01-01T10:59Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: Run 3 (10:59Z): resumed; writing repeat/hold check on PLAN_v02 (J7668 rule metrics)"
+        },
+        {
+          "at": "2027-01-01T11:02Z",
+          "by": "claudecode",
+          "what": "step 5 of 6 done: Repeat/hold PASS (max hold 11.60 s, min repeat gap 62.08 s, archive 92.96%, same as v01); tail fade to black/-53 dB; MUSIC_LIBRARY rows; PR #855 ab832aca CI pass"
         }
       ],
-      "remaining_action": "Run the repeat and hold checks on cut v02, add to PR #855, then done",
+      "remaining_action": "Mark done and report",
       "due": "2027-01-05T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes the framing, two pictures and the ending of the Willow Run film",
       "mini_only": true,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2027-01-01T10:59Z",
+        "at": "2027-01-01T11:02Z",
         "by": "claudecode",
         "plan": [
           "v02 kit: plan + renderer fixes",
@@ -339632,7 +339637,7 @@
           "Checks: label, sfx_kit, decode, repeat/hold",
           "NAS copy, ww2 PR, done"
         ],
-        "note": "Run 3 (10:59Z): resumed; writing repeat/hold check on PLAN_v02 (J7668 rule metrics)"
+        "note": "Repeat/hold PASS (max hold 11.60 s, min repeat gap 62.08 s, archive 92.96%, same as v01); tail fade to black/-53 dB; MUS"
       },
       "taskKeys": [
         "WW2:031"
