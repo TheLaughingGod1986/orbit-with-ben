@@ -338510,21 +338510,35 @@
           "at": "2027-01-01T09:19Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T09:19Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Upload and verify the approved label repair, then transfer the existing private release slot",
+      "remaining_action": "Inspect current Studio listing for hOJWYgeuKvY, confirm FOH identity, Ben edits, and gates",
       "due": "2027-01-04T18:00:00Z",
       "kind": "studio",
       "plain": "Uploads the corrected fighter film privately and carries its scheduled release across safely",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2027-01-01T09:19Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect Studio & verify gates",
+          "Upload v10 private & verify HD/hash",
+          "Configure Studio metadata, captions, end screen, card, playlist",
+          "Clear old schedule & schedule new v10 slot",
+          "Sync OWB/WW2 records & downstream queue jobs",
+          "Post thread record & final verification"
+        ]
+      },
+      "taskKeys": [
+        "WW2:024"
+      ]
     },
     {
       "id": "J7688",
