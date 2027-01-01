@@ -337934,9 +337934,14 @@
           "at": "2027-01-01T09:04Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Resolved ASR boundaries 7/53/70 (0 unmatched) and applied all coverage fixes (65.46% archive, 0 consecutive diagrams, 0 first-60s gaps)"
+        },
+        {
+          "at": "2027-01-01T09:05Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Replaced redundant spare P20 with A3 (US Navy 80-G-223444), rebuilt SPARES_J7672_v02.json and final_spares_v02_{1,2}.jpg, visually inspected both sheets"
         }
       ],
-      "remaining_action": "Replacing spare P20 with A3, updating SPARES_J7672_v02.json and final spare sheets, and inspecting visually",
+      "remaining_action": "Updating handover and status.json, running full verification checks, pushing PR #842, and handing back to Chief",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the P-40 archive pictures, diagrams, spares and remaining gaps",
@@ -337953,9 +337958,9 @@
       },
       "model": "gemini-argon",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2027-01-01T09:04Z",
+        "at": "2027-01-01T09:05Z",
         "by": "gemini",
         "plan": [
           "Set up PR 842 worktree & inspect tools",
@@ -337964,7 +337969,7 @@
           "Replace spare P20 & rebuild spare sheet",
           "Verify all checks, push PR 842 & hand to Chief"
         ],
-        "note": "Resolved ASR boundaries 7/53/70 (0 unmatched) and applied all coverage fixes (65.46% archive, 0 consecutive diagrams, 0 "
+        "note": "Replaced redundant spare P20 with A3 (US Navy 80-G-223444), rebuilt SPARES_J7672_v02.json and final_spares_v02_{1,2}.jpg"
       }
     },
     {
