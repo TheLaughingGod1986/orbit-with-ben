@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7637 | mini | open (after J7635) | – | – | 032 edit · assembly · WW2 032 Fw 190: first cut on the passed narration |  |
 | J7638 | mini | open (after J7637) | – | – | 032 edit · qa · WW2 032 Fw 190: independent check and film score of the first cut |  |
 | J7639 | mini | open | – | – | 032 vo · vo · WW2 032: bounded pickups for Dayton and claimed |  |
+| J7640 | mini | open | – | – | 031 script · for claudecode · review · `mini-claude-opus-5-5` · Willow Run: apply seven exact cuts and compare before script lock |  |
 
 Recently finished:
 
