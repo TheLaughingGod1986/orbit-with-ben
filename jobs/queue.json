@@ -337625,10 +337625,10 @@
       "stage": "picture",
       "after": "J7672",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T08:03Z",
+      "eta": "2027-01-01T10:03Z",
       "created_by": "codex",
       "created_at": "2027-01-01T08:01Z",
       "result": "",
@@ -337637,13 +337637,26 @@
           "at": "2027-01-01T08:01Z",
           "by": "codex",
           "what": "added for gemini"
+        },
+        {
+          "at": "2027-01-01T08:03Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Inspect the submitted archive candidates and return exact KEEP or FIX findings",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the P-40 archive pictures, diagrams, spares and remaining gaps",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T08:03Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
