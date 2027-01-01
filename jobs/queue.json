@@ -340269,9 +340269,14 @@
           "at": "2027-01-01T20:03Z",
           "by": "relay",
           "what": "condition verification queued: J7768"
+        },
+        {
+          "at": "2027-01-01T20:06Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-01T21:10:00Z"
         }
       ],
-      "remaining_action": "Claude Code publishes the finished repair branch; J7767 independently checks v03",
+      "remaining_action": "Claude Code publishes the finished repair branch via J7769; then close J7702 so J7767 checks v03",
       "due": "2027-01-02T18:00:00Z",
       "kind": "qa",
       "plain": "Repairs two small marks in the P-40 film's drawings",
@@ -340303,9 +340308,11 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7702-wt codex/J7702-v03",
-        "check_at": "2027-01-01T21:03:18+00:00",
-        "recheck_task": "J7768"
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7702-wt codex/J7702-v03 (commit d8984e7174 not on origin and no PR yet; J7769 open for claudecode)",
+        "check_at": "2027-01-01T21:10:00Z",
+        "last_recheck": "J7768",
+        "checked_at": "2027-01-01T20:06:34+00:00",
+        "checked_by": "gemini"
       }
     },
     {
