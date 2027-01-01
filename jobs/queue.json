@@ -342051,9 +342051,14 @@
           "at": "2027-01-01T14:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T14:51Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J7734; starting initial Studio/API/records inspection"
         }
       ],
-      "remaining_action": "Move the Fw 190 to 14 January and Willow Run to 21 January, both 17:00 London, and read both back",
+      "remaining_action": "Reading Studio, Data API and WW2 records for 032 and 031",
       "due": "2027-01-02T12:00:00Z",
       "kind": "studio",
       "plain": "Moves two finished war films to earlier Thursdays, now that we release three a week",
@@ -342061,12 +342066,23 @@
       "urgent": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2027-01-01T14:51Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Studio, API and current records",
+          "Verify 14 Jan and 21 Jan slots free",
+          "Move 032 Fw 190 to 14 Jan 17:00Z",
+          "Move 031 Willow Run to 21 Jan 17:00Z",
+          "Hard-reload Studio and API read-back",
+          "Commit WW2 PR and post thread line"
+        ],
+        "note": "Claimed J7734; starting initial Studio/API/records inspection"
+      },
+      "taskKeys": [
+        "WW2:031",
+        "WW2:032"
+      ]
     },
     {
       "id": "J7735",
