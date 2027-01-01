@@ -347257,6 +347257,11 @@
           "at": "2027-01-01T23:37Z",
           "by": "relay",
           "what": "condition verification queued: J7799"
+        },
+        {
+          "at": "2027-01-01T23:39Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-02T03:00:00Z"
         }
       ],
       "remaining_action": "Publish committed ruling through Claude Code, then Chief checks deliverable",
@@ -347279,10 +347284,12 @@
         "WW2:039"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j7792-ruling codex/j7792-ruling",
-        "check_at": "2027-01-02T00:37:17+00:00",
-        "recheck_task": "J7799"
+        "type": "input",
+        "condition": "Not met at 2027-01-01T23:39Z: commit 3a088122e9 (codex/j7792-ruling) is not on origin and has no PR; publish job J7800 is still open for claudecode. Recheck after J7800 pushes and parks the PR for Chief merge.",
+        "check_at": "2027-01-02T03:00:00Z",
+        "last_recheck": "J7799",
+        "checked_at": "2027-01-01T23:39:05+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
