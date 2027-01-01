@@ -336421,9 +336421,14 @@
           "at": "2027-01-01T05:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T05:51Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J7671; LOCK_v03.md present on main (PR #841)"
         }
       ],
-      "remaining_action": "Record the locked script once and check it with tools",
+      "remaining_action": "Verifying LOCK_v03 hash, ElevenLabs balance, and dry-run plan",
       "due": "2027-01-04T18:00:00Z",
       "for": "gemini",
       "kind": "vo",
@@ -336431,12 +336436,22 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T05:50Z",
+        "of": 6,
+        "at": "2027-01-01T05:51Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify lock and balance",
+          "Record v03 narration",
+          "Run dual-ASR and audio checks",
+          "Repair confirmed errors if any",
+          "Save media and hashes to NAS",
+          "Open WW2 PR and park for Chief"
+        ],
+        "note": "Claimed J7671; LOCK_v03.md present on main (PR #841)"
+      },
+      "taskKeys": [
+        "WW2:033"
+      ]
     },
     {
       "id": "J7672",
