@@ -334402,13 +334402,13 @@
       "stage": "script",
       "after": "J7640",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T02:21Z",
-      "eta": "2027-01-01T04:21Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T01:43Z",
-      "result": "",
+      "result": "Chief codex KEEP with bounded record corrections; exact v03 LOCKED. Reviewed WW2 PR823 d0ca81c2d18f70c5b5e38c264f4fa27872965d03 merged 552975b3; OWB PR2507 36921273ecd10fba726a8a4185092cb4183002b4 merged 31fc5fc7. Chief lock/corrections PR829 bc3fb0e187cb3edee3f30e9e4301ede205bc61f7 merged 6aea9b05b74764e21ddfb2fdddf9d193a9f7a4a0. SHA 4382f244 unchanged, 16827 chars/2799 words/183 lines; 53 actual photo cues, 23 sourced beats. Corrected newline explanation and removed stale elapsed gaps; opening subject/name and background >=1:00 remain measured delivery requirements. Existing 10/10 and 6/8 no-zero marks retained. J7595 closed after lock and J7653 narration order after J7595; independent review J7654 after J7653. 66 scorecard tests, repository/privacy checks and required WW2 CI pass; scoped data-only no-CI exception for PR2507 recorded. No spend, media generation, VO/film PASS or live changes.",
       "history": [
         {
           "at": "2027-01-01T01:43Z",
@@ -334449,6 +334449,11 @@
           "at": "2027-01-01T02:21Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T02:22Z",
+          "by": "codex",
+          "what": "done: Chief codex KEEP with bounded record corrections; exact v03 LOCKED. Reviewed WW2 PR823 d0ca81c2d18f70c5b5e38c264f4fa27872965d03 merged 552975b3; OWB PR2507 36921273ecd10fba726a8a4185092cb4183002b4 merged 31fc5fc7. Chief lock/corrections PR829 bc3fb0e187cb3edee3f30e9e4301ede205bc61f7 merged 6aea9b05b74764e21ddfb2fdddf9d193a9f7a4a0. SHA 4382f244 unchanged, 16827 chars/2799 words/183 lines; 53 actual photo cues, 23 sourced beats. Corrected newline explanation and removed stale elapsed gaps; opening subject/name and background >=1:00 remain measured delivery requirements. Existing 10/10 and 6/8 no-zero marks retained. J7595 closed after lock and J7653 narration order after J7595; independent review J7654 after J7653. 66 scorecard tests, repository/privacy checks and required WW2 CI pass; scoped data-only no-CI exception for PR2507 recorded. No spend, media generation, VO/film PASS or live changes."
         }
       ],
       "remaining_action": "Chief checks PRs and records v03 lock",
@@ -334479,7 +334484,8 @@
         "model": "mini-claude-opus-5-5",
         "status": "blocked",
         "by": "claudecode"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/829"
     },
     {
       "id": "J7649",
