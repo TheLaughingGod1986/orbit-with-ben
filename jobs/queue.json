@@ -343985,9 +343985,19 @@
           "at": "2027-01-01T21:22Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: hand back for Mini claudecode (writer independence). J7754 (WW2 036 C-47 script v01, PR #873 d47b3a53) was written by Gemini (gemini-argon) on macbook-2 after MacBook claude CLI auth expired, and J7755 (PR #879 858dbb4d, NARRATION_v02.txt) was also checked/rewritten by Gemini. Per brief ('Not the writer; if you wrote it, hand this back for claudecode'), Gemini on macbook-2 cannot self-mark. Parked rather than rerouted open because claudecode is in MACBOOK_CLIS while MacBook claude auth is expired, so an open reroute would loop back to Gemini on the MacBook. Reopen for Mini claudecode with mini_only or excluded_agents [gemini, macbook, macbook-2]. Same MacBook Gemini fallback hit J7751/J7763/J7760 (heads-up for J7762, J7753, J7765). GBP 0."
+        },
+        {
+          "at": "2027-01-01T21:28Z",
+          "by": "codex",
+          "what": "remaining action: Mini claudecode independently marks v02 at 858dbb4d (PR 879), then returns marks and exact fixes to Chief before script lock."
+        },
+        {
+          "at": "2027-01-01T21:28Z",
+          "by": "codex",
+          "what": "excluded agents: codex, gemini, macbook, macbook-2"
         }
       ],
-      "remaining_action": "Park J7756 for Chief to route to Mini claudecode (writer independence)",
+      "remaining_action": "Mini claudecode independently marks v02 at 858dbb4d (PR 879), then returns marks and exact fixes to Chief before script lock.",
       "due": "2027-01-07T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -344000,7 +344010,13 @@
         "plan": [
           "Check script authorship and hand back for claudecode"
         ]
-      }
+      },
+      "excluded_agents": [
+        "codex",
+        "gemini",
+        "macbook",
+        "macbook-2"
+      ]
     },
     {
       "id": "J7757",
