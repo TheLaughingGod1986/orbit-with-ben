@@ -344765,24 +344765,30 @@
           "at": "2027-01-01T22:48Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-01T22:49Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified writer independence: macbook-2 wrote v01 (J7760, PR #878); codex applied Gemini facts audit to produce NARRATION_v02.txt (J7761, PR #883 at a4eebcc9)."
         }
       ],
-      "remaining_action": "Locate newest WW2 039 script and verify writer independence",
+      "remaining_action": "Read NARRATION_v02.txt, facts audit, SCRIPT.md, and compute exact counts/timings",
       "due": "2027-01-10T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Marks the script about the men who boarded a sinking U-boat before it is recorded",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-01T22:48Z",
+        "at": "2027-01-01T22:49Z",
         "by": "gemini",
         "plan": [
           "Locate latest script and check writer",
           "Read script and score packaging (Score 1)",
           "Stranger-read and mark script (Score 2)",
           "Write review report and park for Chief"
-        ]
+        ],
+        "note": "Verified writer independence: macbook-2 wrote v01 (J7760, PR #878); codex applied Gemini facts audit to produce NARRATIO"
       },
       "taskKeys": [
         "WW2:039"
