@@ -1,5 +1,5 @@
 {
-  "next_id": 7771,
+  "next_id": 7772,
   "jobs": [
     {
       "id": "J0886",
@@ -340274,6 +340274,11 @@
           "at": "2027-01-01T20:06Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2027-01-01T21:10:00Z"
+        },
+        {
+          "at": "2027-01-01T21:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J7771"
         }
       ],
       "remaining_action": "Claude Code publishes the finished repair branch via J7769; then close J7702 so J7767 checks v03",
@@ -340309,10 +340314,11 @@
       "hold": {
         "type": "dependency",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7702-wt codex/J7702-v03 (commit d8984e7174 not on origin and no PR yet; J7769 open for claudecode)",
-        "check_at": "2027-01-01T21:10:00Z",
+        "check_at": "2027-01-01T22:10:46+00:00",
         "last_recheck": "J7768",
         "checked_at": "2027-01-01T20:06:34+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J7771"
       }
     },
     {
@@ -344864,6 +344870,37 @@
       "taskKeys": [
         "WW2:040"
       ]
+    },
+    {
+      "id": "J7771",
+      "title": "Verify condition for J7702",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7702: publish via Claude Code: /Volumes/MiniWork/scratch/J7702-wt codex/J7702-v03 (commit d8984e7174 not on origin and no PR yet; J7769 open for claudecode). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7702 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-01T21:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T21:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Claude Code publishes the finished repair branch via J7769; then close J7702 so J7767 checks v03",
+      "kind": "review",
+      "recheck_of": "J7702",
+      "due": "2027-01-01T22:10:46+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
