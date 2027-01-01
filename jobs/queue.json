@@ -1,5 +1,5 @@
 {
-  "next_id": 7648,
+  "next_id": 7649,
   "jobs": [
     {
       "id": "J0886",
@@ -334123,6 +334123,38 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7648",
+      "title": "Willow Run: align picture plan and records to accepted v03 before lock",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief codex J7640 review, 1 January 2027: exact F1-F7 comparison accepted. Preserve NARRATION_v03.txt SHA256 4382f24408b28b28b3747d344ab5325b7e80c2d6ef38a076b00e5752845e235f, 16827 raw characters / 2799 whitespace words; no spoken edits or new facts. WW2 PR 822 head 915e6e44b3c61f7b0703f135655fa45c7a9fcaa2 and OWB PR 2506 head e1d2066a99372794166e4264cde51eaca070e9f3 are accepted evidence.\n\nAlign WW2 031 SCRIPT.md and production records to v03: current-file pointer/hash/counts, beat 2.1 and 6.4 summaries after cuts, timing/word landmarks recomputed from v03, earlier facts/quote acceptance and minimum independent score references. Preserve original versions and rulings. Correct COMPARE_v02_v03_J7640.md: 183 splitlines (the file has a terminal blank line), 54 distinct picture IDs; P06 and P94 are paragraph references, not photos. All 54 map to existing archive rows 1-60. Plan the subject name Willow Run / B-24 visibly by 0:10 and subject image by 0:03: F1 removed the old early spoken B-24, so do not inherit the stale v02 0:08 claim. This is a plan requirement, not a claimed finished-frame pass. Use existing sourced pictures/diagrams only; verify each surviving beat has its appropriate source or planned diagram, and remove stale timings rather than pretending estimates are measured.\n\nKeep the approved 50-character title Willow Run: Why America's B-24 Plant Nearly Failed and three-word thumbnail idea 24 IN 1942. Update the old working title in the score ledger with this existing Chief decision, preserving raw numbers and score history. Keep the independent 10/10 first score and 6/8 no-zero script mark; no new assessment or fact-check cycle for these exact seven edits. Do not add a new Sorensen beat. No VO, spend, generation, upload, or script lock in this follow-up. Deliver exact PR heads and comparison to elected Chief; J7595 stays held until this record alignment is checked, the script lock is recorded and a narration job is ordered with that dependency. GBP 0.\n",
+      "ref": "",
+      "film": "031",
+      "stage": "script",
+      "after": "J7640",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T01:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T01:43Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Align the plan and opening labels to the accepted script, then hand back for lock",
+      "for": "claudecode",
+      "kind": "review",
+      "model": "mini-claude-opus-5-5",
+      "plain": "Updates the Willow Run picture plan and records to match the agreed script edits",
+      "mini_only": true
     }
   ],
   "focus": [
