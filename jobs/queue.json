@@ -335880,21 +335880,35 @@
           "at": "2027-01-01T05:16Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T05:17Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Gather and check the pictures, film and diagrams for every paragraph",
+      "remaining_action": "Reading locked script, fact-check units and 032 harvest schema to plan paragraph-by-paragraph needs",
       "due": "2027-01-06T18:00:00Z",
       "for": "gemini",
       "kind": "assembly",
       "plain": "Gathers the archive pictures and film for the Willow Run film",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T05:16Z",
+        "of": 6,
+        "at": "2027-01-01T05:17Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Map script paragraphs to visual needs",
+          "Search NARA/LOC/OWI moving film and extra archive stills",
+          "Download film and photos sequentially to NAS harvest_v01",
+          "Crop, hash, verify and build contact sheets",
+          "Render up to 6 code diagrams and visually inspect all outputs",
+          "Write manifests, gaps report and open ww2 PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7665",
