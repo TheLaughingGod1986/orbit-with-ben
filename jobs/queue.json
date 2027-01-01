@@ -332776,15 +332776,20 @@
           "at": "2027-01-01T00:20Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Verified bJkyjRru668 /edit untouched (Public, Not MFK, Altered Yes, Paid Promotion No, T066 experimentId 1 STARTED, desc sha256 e3e1b46f, Save disabled) and HOS channel:audit PASS (93 videos, 0 errors). No Studio write/pin toggle needed."
+        },
+        {
+          "at": "2027-01-01T00:22Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Opened OWB PR #2505 (c89ddccc6d, 99/99 tests OK) with launch_check.py note (preserving historical 6h reading) and jobs/evidence/J7630/ receipts; posted HOS desk (#8268944685) and OWB thread (#8268944494)."
         }
       ],
-      "remaining_action": "Recording launch_check.py note and readback evidence in a clean OWB worktree PR and posting HOS desk report",
+      "remaining_action": "Closing J7630 after opening OWB PR #2505 and posting HOS desk and thread reports",
       "kind": "studio",
       "plain": "Verify the Darwin question is pinned and fix it if needed",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2027-01-01T00:20Z",
+        "at": "2027-01-01T00:22Z",
         "by": "gemini",
         "plan": [
           "Review prior evidence and CDP session",
@@ -332792,7 +332797,7 @@
           "Pin only if unpinned and save readback evidence",
           "Record launch_check note PR and report"
         ],
-        "note": "Verified bJkyjRru668 /edit untouched (Public, Not MFK, Altered Yes, Paid Promotion No, T066 experimentId 1 STARTED, desc"
+        "note": "Opened OWB PR #2505 (c89ddccc6d, 99/99 tests OK) with launch_check.py note (preserving historical 6h reading) and jobs/e"
       },
       "taskKeys": [
         "HOS:013"
