@@ -125,6 +125,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7776 | mini | claimed | macbook | 2027-01-01T23:05Z | 035 script · for gemini · script · `gemini-argon` · WW2 035: tighten USS Texas after blind reader FIX |  |
 | J7777 | mini | open (after J7776) | – | – | 035 script · for claudecode · review · WW2 035: independent facts and script gates on revised Texas |  |
 | J7778 | mini | open | – | – | 036 script · for claudecode · script · `mini-claude-opus-5-5` · WW2 036 C-47: tighten cockpit story and reconcile audience evidence |  |
+| J7779 | mini | open | – | – | review · Verify condition for J7756 |  |
 
 Recently finished:
 
