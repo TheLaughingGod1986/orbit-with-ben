@@ -346038,13 +346038,13 @@
       "stage": "script",
       "after": "J7776",
       "eta_min": 90,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-01T22:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T22:02Z",
-      "result": "parked for Chief: WW2 035 NARRATION_v04 (ww2 PR 882 783fba72, sha 9826b666) independent check by claudecode/claude-opus-5-5 (non-writer). FIX: 6 wording-only lines F1-F6 with exact words (L5 bridge-only controls; L155 drop 'fresh officer relieved Spear'/'new watch officer' - 16-20 signature not in scan; L75 drop 'bridge phones' vs L143 telephone; L83 chief recorder wording; L37 grammar; L95 timing). 8/8 quotes exact vs scans. First score 10/10 (topic 6/6), script mark 7/8 (people 1). Fresh blind 7/10 (v03 6/10). 2336 words, 13738 chars, Q done 0:42@140, answer 84.5%. Evidence for J7753: OWB PR #2534 jobs/reviews/J7753/J7777/REVIEW.md + BLIND_OUTPUT.md. Chief: lock v04+F1-F6 (R1-R5 optional), fix SOURCES S4 header. No VO/merge/spend.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T22:02Z",
@@ -346080,10 +346080,15 @@
           "at": "2027-01-01T22:28Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: WW2 035 NARRATION_v04 (ww2 PR 882 783fba72, sha 9826b666) independent check by claudecode/claude-opus-5-5 (non-writer). FIX: 6 wording-only lines F1-F6 with exact words (L5 bridge-only controls; L155 drop 'fresh officer relieved Spear'/'new watch officer' - 16-20 signature not in scan; L75 drop 'bridge phones' vs L143 telephone; L83 chief recorder wording; L37 grammar; L95 timing). 8/8 quotes exact vs scans. First score 10/10 (topic 6/6), script mark 7/8 (people 1). Fresh blind 7/10 (v03 6/10). 2336 words, 13738 chars, Q done 0:42@140, answer 84.5%. Evidence for J7753: OWB PR #2534 jobs/reviews/J7753/J7777/REVIEW.md + BLIND_OUTPUT.md. Chief: lock v04+F1-F6 (R1-R5 optional), fix SOURCES S4 header. No VO/merge/spend."
+        },
+        {
+          "at": "2027-01-01T23:00Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief takes completed review for queue closure under recorded FIX ruling 8293051670; no worker evidence rerun. Follow-up J7786."
         }
       ],
       "remaining_action": "Parked for Chief exact-version lock",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "review",
       "plain": "Independently checks the revised USS Texas facts and story before recording",
       "mini_only": true,
@@ -346108,7 +346113,14 @@
       },
       "taskKeys": [
         "WW2:035"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J7778",
