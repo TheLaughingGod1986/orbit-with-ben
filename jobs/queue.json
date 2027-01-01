@@ -344771,13 +344771,13 @@
       "stage": "script",
       "after": "J7761",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2027-01-01T22:47Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "parked for Chief: OWB PR #2536 (2f4e98776e, jobs/reviews/J7762/REVIEW.md) delivers non-writer first score 9/10 PASS (topic 6/6, title 2/2, thumb idea 1/2; fix T1 at thumbnail build -> 10/10) and script mark 7/8 no 0 PASS (opening 2, question 2, people 1, payoff 2) on WW2 039 NARRATION_v02.txt (ww2 PR #883 a4eebcc9, SHA 617cc4a6, 2,962 words, 17,225 newline-stripped / 17,375 strip chars, ~19:45 @150 wpm, script_score 5/6). Leave line L035 (4:30); five exact zero-new-facts fixes F1-F5 across 12 verified lines (projected v03 2,871 words, 16,698 newline-stripped chars, script_score 6/6). Chief to rule on PR #2536 and fixes, arrange fresh second-opinion reader (not macbook/codex/gemini), and lock. GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -344818,6 +344818,11 @@
           "at": "2027-01-01T22:54Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: OWB PR #2536 (2f4e98776e, jobs/reviews/J7762/REVIEW.md) delivers non-writer first score 9/10 PASS (topic 6/6, title 2/2, thumb idea 1/2; fix T1 at thumbnail build -> 10/10) and script mark 7/8 no 0 PASS (opening 2, question 2, people 1, payoff 2) on WW2 039 NARRATION_v02.txt (ww2 PR #883 a4eebcc9, SHA 617cc4a6, 2,962 words, 17,225 newline-stripped / 17,375 strip chars, ~19:45 @150 wpm, script_score 5/6). Leave line L035 (4:30); five exact zero-new-facts fixes F1-F5 across 12 verified lines (projected v03 2,871 words, 16,698 newline-stripped chars, script_score 6/6). Chief to rule on PR #2536 and fixes, arrange fresh second-opinion reader (not macbook/codex/gemini), and lock. GBP 0."
+        },
+        {
+          "at": "2027-01-01T23:11Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Parked for Chief ruling on PR #2536, fixes T1 and F1-F5, fresh second-opinion reader, and script lock",
@@ -344825,19 +344830,6 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Marks the script about the men who boarded a sinking U-boat before it is recorded",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2027-01-01T22:54Z",
-        "by": "gemini",
-        "plan": [
-          "Locate latest script and check writer",
-          "Read script and score packaging (Score 1)",
-          "Stranger-read and mark script (Score 2)",
-          "Write review report and park for Chief"
-        ],
-        "note": "Published OWB PR #2536 (2f4e98776e, jobs/reviews/J7762/REVIEW.md) and removed clean worktree."
-      },
       "taskKeys": [
         "WW2:039"
       ]
