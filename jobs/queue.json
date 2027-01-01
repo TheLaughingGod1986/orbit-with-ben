@@ -336519,13 +336519,13 @@
       "stage": "vo",
       "after": "J7670",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T07:07Z",
-      "eta": "2027-01-01T09:07Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
-      "result": "",
+      "result": "VO PASS on corrected p40_vo_v03 WAV df599c4a39a50b13475fc7c2bbdc9b4fdbd95b7c218b2cbd5c5dce54e616de69. Independent Chief review sweep check: seven authorised 300 ms quiet cuts only, retained opening PCM and later v02 PCM including gap and P01 identical, duration 954.080s, question onset 44.70s Scribe / 44.60s Whisper small.en, decode clean, WAV -19.9 LUFS / -3.4 dBTP. WW2 PR 843 merged as 488283e025; Orbit ledger PR 2510 merged as b2e3738297. Ruling jobs/reviews/J7671/CHIEF_RULING_v03_2027-01-01.md (7e3395c695). Administrative close only: no new TTS, upload, schedule or date. Tool-only; Ben listens at finished-cut watch.",
       "history": [
         {
           "at": "2027-01-01T04:45Z",
@@ -336701,6 +336701,11 @@
           "at": "2027-01-01T07:07Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T07:08Z",
+          "by": "codex",
+          "what": "done: VO PASS on corrected p40_vo_v03 WAV df599c4a39a50b13475fc7c2bbdc9b4fdbd95b7c218b2cbd5c5dce54e616de69. Independent Chief review sweep check: seven authorised 300 ms quiet cuts only, retained opening PCM and later v02 PCM including gap and P01 identical, duration 954.080s, question onset 44.70s Scribe / 44.60s Whisper small.en, decode clean, WAV -19.9 LUFS / -3.4 dBTP. WW2 PR 843 merged as 488283e025; Orbit ledger PR 2510 merged as b2e3738297. Ruling jobs/reviews/J7671/CHIEF_RULING_v03_2027-01-01.md (7e3395c695). Administrative close only: no new TTS, upload, schedule or date. Tool-only; Ben listens at finished-cut watch."
         }
       ],
       "remaining_action": "Independent Chief VO ruling on exact v03 and disposition of WW2 PR 843 plus OWB ledger PR 2510.",
@@ -336726,7 +336731,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "7e3395c695"
     },
     {
       "id": "J7672",
