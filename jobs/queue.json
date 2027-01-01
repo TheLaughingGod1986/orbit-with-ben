@@ -337929,9 +337929,14 @@
           "at": "2027-01-01T09:00Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Rebuilt MAP-A and MAP-E to maps_v02 using Natural Earth 50m land with padded non-colliding pointer anchors; visually inspected at high res and updated GRAPHICS_J7672.json"
+        },
+        {
+          "at": "2027-01-01T09:04Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Resolved ASR boundaries 7/53/70 (0 unmatched) and applied all coverage fixes (65.46% archive, 0 consecutive diagrams, 0 first-60s gaps)"
         }
       ],
-      "remaining_action": "Resolving ASR flags 7/53/70 and applying all Chief FIX coverage plan repairs",
+      "remaining_action": "Replacing spare P20 with A3, updating SPARES_J7672_v02.json and final spare sheets, and inspecting visually",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the P-40 archive pictures, diagrams, spares and remaining gaps",
@@ -337948,9 +337953,9 @@
       },
       "model": "gemini-argon",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2027-01-01T09:00Z",
+        "at": "2027-01-01T09:04Z",
         "by": "gemini",
         "plan": [
           "Set up PR 842 worktree & inspect tools",
@@ -337959,7 +337964,7 @@
           "Replace spare P20 & rebuild spare sheet",
           "Verify all checks, push PR 842 & hand to Chief"
         ],
-        "note": "Rebuilt MAP-A and MAP-E to maps_v02 using Natural Earth 50m land with padded non-colliding pointer anchors; visually ins"
+        "note": "Resolved ASR boundaries 7/53/70 (0 unmatched) and applied all coverage fixes (65.46% archive, 0 consecutive diagrams, 0 "
       }
     },
     {
