@@ -342759,20 +342759,31 @@
           "at": "2027-01-01T16:15Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T16:16Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Packaging panel (codex): WW2 036 C-47 night-story package",
+      "remaining_action": "Review the exact C-47 package independently",
       "for": "codex",
       "kind": "review",
       "plain": "Independently checks whether the C-47 cover and title promise the same story",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2027-01-01T16:15Z",
+        "at": "2027-01-01T16:16Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read package and rules",
+          "Review phone thumbnail and copy",
+          "Commit critique and open PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:036"
+      ]
     },
     {
       "id": "J7742",
