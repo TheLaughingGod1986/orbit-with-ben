@@ -334874,9 +334874,14 @@
           "at": "2027-01-01T04:46Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T04:47Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Cursor independently reviews PR835 head 38a11216 and final v02 workprint; return exact-head evidence to Chief before J7637 resumes",
+      "remaining_action": "Reading PR #835 changes, J7651 progress/handoff docs, and locating v02 workprint and NAS assets",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the repaired pictures and exact shot timings before editing resumes",
@@ -334896,12 +334901,20 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T04:46Z",
+        "of": 5,
+        "at": "2027-01-01T04:47Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR 835 and J7651 artifacts",
+          "Inspect new diagram shapes and four changed shots",
+          "Verify labels and F2/F3 film boundaries",
+          "Audit word timings, holds, repeat gaps and archive share",
+          "Commit review report and close J7652"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7653",
