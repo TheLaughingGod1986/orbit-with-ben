@@ -343911,21 +343911,34 @@
           "at": "2027-01-01T19:56Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T19:56Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7766; starting Alaimo interview verification"
         }
       ],
-      "remaining_action": "Read the interview in an ordinary browser and copy his own words about 17 May 1943",
+      "remaining_action": "Reading WW2 040 SOURCES.md and checking Alaimo interview page",
       "due": "2027-01-03T18:00:00Z",
       "kind": "facts",
       "plain": "Reads one Army interview to decide whether the B-26 film can be made",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T19:56Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read SOURCES.md and Alaimo interview",
+          "Extract quotes and assess GO/DROP",
+          "Check alternate B-26 PD interviews",
+          "Update SOURCES.md, open ww2 PR, park for Chief"
+        ],
+        "note": "Claimed J7766; starting Alaimo interview verification"
+      },
+      "taskKeys": [
+        "WW2:040"
+      ]
     },
     {
       "id": "J7767",
