@@ -343648,23 +343648,29 @@
           "at": "2027-01-01T21:07Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-01T21:09Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Gemini completed 101/101 paragraph checks and 33 exact corrections. Verified all logged replacements match v02 with no extra changes; pr_checks privacy scan clean. Published 4304ec81 to WW2 PR 872."
         }
       ],
-      "remaining_action": "Verify the USS Texas script against its sources through Gemini",
+      "remaining_action": "Facts review delivered; script lock remains separate",
       "due": "2027-01-05T12:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks every fact in the script about the battleship hit off Cherbourg",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2027-01-01T21:07Z",
+        "at": "2027-01-01T21:09Z",
         "by": "codex",
         "plan": [
           "Read script and ruling",
           "Gemini source verification",
           "Review findings and record outcome"
-        ]
+        ],
+        "note": "Gemini completed 101/101 paragraph checks and 33 exact corrections. Verified all logged replacements match v02 with no e"
       },
       "taskKeys": [
         "WW2:035"
