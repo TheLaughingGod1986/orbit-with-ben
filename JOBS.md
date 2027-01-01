@@ -114,7 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7736 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J7749 | mini | open (after J7748) | – | – | 034 script · for codex · facts · WW2 034 TBF Avenger: independent facts check of the script |  |
 | J7750 | mini | open (after J7749) | – | – | 034 script · for gemini · review · WW2 034 TBF Avenger: first score and script mark, before recording |  |
-| J7752 | mini | claimed | codex | 2027-01-01T21:07Z | 035 script · for codex · facts · WW2 035 USS Texas: independent facts check of the script |  |
+| J7752 | mini | open (after J7751) | – | – | 035 script · for codex · facts · WW2 035 USS Texas: independent facts check of the script |  |
 | J7753 | mini | open (after J7752) | – | – | 035 script · for gemini · review · WW2 035 USS Texas: first score and script mark, before recording |  |
 | J7755 | mini | open (after J7754) | – | – | 036 script · for codex · facts · WW2 036 C-47: independent facts check of the script |  |
 | J7756 | mini | open (after J7755) | – | – | 036 script · for gemini · review · WW2 036 C-47: first score and script mark, before recording |  |

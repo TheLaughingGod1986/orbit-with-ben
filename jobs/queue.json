@@ -343581,10 +343581,10 @@
       "stage": "script",
       "after": "J7751",
       "eta_min": 50,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2027-01-01T20:17Z",
-      "eta": "2027-01-01T21:07Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
       "result": "",
@@ -343613,6 +343613,11 @@
           "at": "2027-01-01T20:23Z",
           "by": "codex",
           "what": "step 1 of 3 done: Gemini source review remains active in tmux J7752-gemini. Worktree /Volumes/MiniWork/scratch/J7752-facts on codex/J7752-facts from PR 872 c7abf684. Log /Users/benjaminoats/_desk/logs/J7752-gemini.log; completion /Users/benjaminoats/_desk/logs/J7752-gemini.done. No findings returned yet; no factual approval."
+        },
+        {
+          "at": "2027-01-01T20:23Z",
+          "by": "codex",
+          "what": "released: Independent Gemini facts check is RUNNING detached; do not start a second copy. tmux session J7752-gemini; log /Users/benjaminoats/_desk/logs/J7752-gemini.log; completion /Users/benjaminoats/_desk/logs/J7752-gemini.done. Missing done marker means still running. Read exit code and log once present. Continue in /Volumes/MiniWork/scratch/J7752-facts branch codex/J7752-facts, based on owner-authored ww2 PR 872 head c7abf684b7c74bca7af25ec6a0c2b9f1f3c2c427. Gemini instructed to write film 035 01_Script/GEMINI_FACTS_J7752.md and NARRATION_v02.txt for exact wording fixes only, with exhaustive source-backed claim table and old/new lines. Next: verify complete claim coverage and exact applied replacements without rewriting Gemini findings; run pr_checks and counts, commit only named review files, publish in same PR as corrections, close J7752 and report. No factual verdict, script lock or approval yet. Inputs unchanged. Source prompt /Users/benjaminoats/_desk/J7752-prompt.txt. Disk offload already running; do not duplicate."
         }
       ],
       "remaining_action": "Wait for the running Gemini source check, then verify coverage and submit the findings",
