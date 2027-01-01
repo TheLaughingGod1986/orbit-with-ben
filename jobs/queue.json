@@ -345502,21 +345502,35 @@
           "at": "2027-01-01T22:06Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T22:07Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7774; checking PR 874 head 9a1e738d"
         }
       ],
-      "remaining_action": "Verify the rewritten narration and corrected source register before its script mark",
+      "remaining_action": "Reading PR 874 NARRATION_v02.txt, CLAIMS_CHECK_v01.md, SCRIPT.md and SOURCES.md",
       "due": "2027-01-07T12:00:00Z",
       "for": "gemini",
       "kind": "facts",
       "plain": "Checks the corrected Hellcat story against the original records",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T22:06Z",
+        "of": 5,
+        "at": "2027-01-01T22:07Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR 874 v02 narration, v01 check and SOURCES",
+          "Verify original source pages and locators",
+          "Audit every paragraph, quote, date, name and causal claim",
+          "Write CLAIMS_CHECK_v02.md in clean worktree and push to PR 874",
+          "Post report and update J7774 status"
+        ],
+        "note": "Claimed J7774; checking PR 874 head 9a1e738d"
+      },
+      "taskKeys": [
+        "WW2:037"
+      ]
     },
     {
       "id": "J7775",
