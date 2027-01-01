@@ -338504,13 +338504,13 @@
       "stage": "upload",
       "after": "J7681",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-01T09:19Z",
-      "eta": "2027-01-01T11:19Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T09:03Z",
-      "result": "",
+      "result": "Delivered approved WW2:024 P-39 v10 (SHA-256 06c84fccd0978783621ca930446b2a99c6fe3884a317acc01305d4a2decf7f8a, 127,227,010 B) as new Private upload ROEENxIo3ZE (HD processed, PT13M19S, en-GB captions serving, launch thumb b372805f, PLPPi-oWEDYtA pos 17, AI=Yes, Not MFK, 0 claims, end screen 778-798s, 09:56 card -> 9YeKm3e2xto). Cleared old v09 hOJWYgeuKvY schedule (Private publishAt=null, views=0, untouched/never deleted) and scheduled ROEENxIo3ZE Private for 2027-01-16T17:00:00Z (sole holder across 23 FOH uploads; live API + Studio reload verified). Synced watch copy (iCloud + R2 ww2-024-v10-740a4224fee363f47aa0), WW2 PR #851 (009f6425, CI PASS), OWB PR #2519 (abcfe8b1ee, film_scores cut v10), and studio_thread #8278294646. Remaining Chief-only cleanup queued in J7696: merge WW2 #851 + OWB #2519 and update J7503-J7506/J7531 ID refs to ROEENxIo3ZE preserving holds. GBP 0.",
       "history": [
         {
           "at": "2027-01-01T09:03Z",
@@ -338571,6 +338571,11 @@
           "at": "2027-01-01T09:49Z",
           "by": "gemini",
           "what": "step 6 of 6 done: Live Data API re-verified for ROEENxIo3ZE (Private 2027-01-16T17:00:00Z) and hOJWYgeuKvY (Private null) across all 23 FOH uploads; posted transition record #8278294646 on studio_thread"
+        },
+        {
+          "at": "2027-01-01T09:49Z",
+          "by": "gemini",
+          "what": "done: Delivered approved WW2:024 P-39 v10 (SHA-256 06c84fccd0978783621ca930446b2a99c6fe3884a317acc01305d4a2decf7f8a, 127,227,010 B) as new Private upload ROEENxIo3ZE (HD processed, PT13M19S, en-GB captions serving, launch thumb b372805f, PLPPi-oWEDYtA pos 17, AI=Yes, Not MFK, 0 claims, end screen 778-798s, 09:56 card -> 9YeKm3e2xto). Cleared old v09 hOJWYgeuKvY schedule (Private publishAt=null, views=0, untouched/never deleted) and scheduled ROEENxIo3ZE Private for 2027-01-16T17:00:00Z (sole holder across 23 FOH uploads; live API + Studio reload verified). Synced watch copy (iCloud + R2 ww2-024-v10-740a4224fee363f47aa0), WW2 PR #851 (009f6425, CI PASS), OWB PR #2519 (abcfe8b1ee, film_scores cut v10), and studio_thread #8278294646. Remaining Chief-only cleanup queued in J7696: merge WW2 #851 + OWB #2519 and update J7503-J7506/J7531 ID refs to ROEENxIo3ZE preserving holds. GBP 0."
         }
       ],
       "remaining_action": "Done: studio_thread record #8278294646 posted and closing J7687",
@@ -338595,7 +338600,8 @@
       },
       "taskKeys": [
         "WW2:024"
-      ]
+      ],
+      "done_ref": "WW2#851;OWB#2519;thread#8278294646;J7696"
     },
     {
       "id": "J7688",
