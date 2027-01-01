@@ -343499,9 +343499,14 @@
           "at": "2027-01-01T22:20Z",
           "by": "codex",
           "what": "step 1 of 3 done: Resuming existing step 1; prior Gemini retries produced no findings. Inspecting exact permissions and retained worktree."
+        },
+        {
+          "at": "2027-01-01T22:22Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Gemini started with draft and fresh S1/S2/S5/S6 source text inline, command access denied. S3/S4 failed direct reads and are explicitly unverified. tmux J7749-inline; log and done files in _desk/logs."
         }
       ],
-      "remaining_action": "Complete Gemini source verification with narrowly scoped command permissions",
+      "remaining_action": "Read Gemini findings and verify complete paragraph coverage",
       "due": "2027-01-04T12:00:00Z",
       "for": "codex",
       "kind": "facts",
@@ -343509,14 +343514,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2027-01-01T22:20Z",
+        "at": "2027-01-01T22:22Z",
         "by": "codex",
         "plan": [
           "Inspect script and ruling",
           "Gemini source verification",
           "Review and publish findings"
         ],
-        "note": "Resuming existing step 1; prior Gemini retries produced no findings. Inspecting exact permissions and retained worktree."
+        "note": "Gemini started with draft and fresh S1/S2/S5/S6 source text inline, command access denied. S3/S4 failed direct reads and"
       },
       "taskKeys": [
         "WW2:034"
