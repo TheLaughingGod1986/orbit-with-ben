@@ -344138,24 +344138,29 @@
           "at": "2027-01-01T21:23Z",
           "by": "codex",
           "what": "step 1 of 3 done: Existing Gemini run exited 0. Report covers 75 paragraphs and 24 quotations; story-level defects found, so narration v02 was not written. Existing scratch offload is running."
+        },
+        {
+          "at": "2027-01-01T21:24Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Validated narration SHA-256 against reviewed PR head; all 75 paragraphs and 24 quotes covered, 43 OK / 30 FLAG / 2 CUT, every flagged/cut paragraph has OLD and NEW wording. Structural rewrite route applies, not automatic wording-only fixes."
         }
       ],
-      "remaining_action": "Validate the completed Gemini findings and publish the stop verdict to PR 874",
+      "remaining_action": "Commit and publish the complete Gemini stop report and blocked script state to PR 874",
       "due": "2027-01-07T12:00:00Z",
       "for": "codex",
       "kind": "facts",
       "plain": "Checks every fact in the script about the M18 Hellcat crew",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2027-01-01T21:23Z",
+        "at": "2027-01-01T21:24Z",
         "by": "codex",
         "plan": [
           "Check script sources with Gemini",
           "Validate findings and exact fixes",
           "Commit findings and report"
         ],
-        "note": "Existing Gemini run exited 0. Report covers 75 paragraphs and 24 quotations; story-level defects found, so narration v02"
+        "note": "Validated narration SHA-256 against reviewed PR head; all 75 paragraphs and 24 quotes covered, 43 OK / 30 FLAG / 2 CUT, "
       },
       "taskKeys": [
         "WW2:037"
