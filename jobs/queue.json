@@ -332826,13 +332826,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T00:20Z",
-      "eta": "2027-01-01T02:20Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T00:16Z",
-      "result": "",
+      "result": "Verified unmet condition: J7626 still blocked without independent listening evidence. J7625 capability hold preserved via --recheck J7631, requiring audio_input, next check 2027-01-01 01:16:55 UTC. No VO PASS, recording, spend or merge.",
       "history": [
         {
           "at": "2027-01-01T00:16Z",
@@ -332863,6 +332863,11 @@
           "at": "2027-01-01T00:22Z",
           "by": "codex",
           "what": "step 2 of 2 done: Parent capability hold preserved with audio_input requirement; retry remains 01:16:55 UTC. No listening verdict, VO approval or new recording."
+        },
+        {
+          "at": "2027-01-01T00:22Z",
+          "by": "codex",
+          "what": "done: Verified unmet condition: J7626 still blocked without independent listening evidence. J7625 capability hold preserved via --recheck J7631, requiring audio_input, next check 2027-01-01 01:16:55 UTC. No VO PASS, recording, spend or merge."
         }
       ],
       "remaining_action": "Verification complete: independent listening prerequisite remains unmet",
