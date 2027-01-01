@@ -2793,7 +2793,7 @@
         "conditions": "AGENTS.md finished-test exception met; reloaded Studio page confirmed prior test FINISHED and no hand edits; exact J5217-PASSed v02 hash verified; thumbnail-only Round 1, 2 arms, live A and title unchanged; Round 2 title waits for Round 1 result."
       },
       "evidence": "jobs/reviews/J5228/REPORT.md",
-      "note": "J5228 armed 2026-12-09T00:51:11Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A TOO EARLY? sha256 a25ab957...1e24adc vs J5217-PASSed v02 B BORN TOO EARLY sha256 046e4b80...0634f87; reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T039 exp 2 preserved in jobs/reviews/J5228/; 14-day readback queued as J5229 for 2026-12-23; F-jImX5h7ws T054 untouched). | J5229 readback (2026-12-23T02:39:46Z, CDP 9223, read-only): experimentId=3 FINISHED (COMPLETED, 2026-12-09T00:51:11Z to 2026-12-23T00:52:53Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null on both arms; vidIQ badge 4 views during test period), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / A TOO EARLY? retained, 'Now visible to all viewers'; live maxresdefault.jpg 165,566 B sha256 a25ab957...4adc = arm A). Third straight NOT_ENOUGH_DATA on this video: parked for Chief per J5217 §4 (direct single-thumbnail swap vs. no change); Round 2 title test stays parked. No new test armed. Evidence: jobs/reviews/J5229/REPORT.md.",
+      "note": "J5228 armed 2026-12-09T00:51:11Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A TOO EARLY? sha256 a25ab957...1e24adc vs J5217-PASSed v02 B BORN TOO EARLY sha256 046e4b80...0634f87; reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T039 exp 2 preserved in jobs/reviews/J5228/; 14-day readback queued as J5229 for 2026-12-23; F-jImX5h7ws T054 untouched). | J5229 readback (2026-12-23T02:39:46Z, CDP 9223, read-only): experimentId=3 FINISHED (COMPLETED, 2026-12-09T00:51:11Z to 2026-12-23T00:52:53Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null on both arms; vidIQ badge 4 views during test period), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / A TOO EARLY? retained, 'Now visible to all viewers'; live maxresdefault.jpg 165,566 B sha256 a25ab957...4adc = arm A). Third straight NOT_ENOUGH_DATA on this video: parked for Chief per J5217 §4 (direct single-thumbnail swap vs. no change); Round 2 title test stays parked. No new test armed. Evidence: jobs/reviews/J5229/REPORT.md. | J6805 7d read (2027-01-01T12:03:39Z, read-only): reloaded Studio confirms exp 3 FINISHED / ARM_2 B live (sha256 6282751e...), title/listing unchanged, no hand edits or new test. Post 23-29 Dec PT: 0 impr, CTR null, 0 views (vs Pre 15-21 Dec PT: 0 impr, CTR null, 3 views; 22 Dec PT excluded). Inconclusive/inadequate sample (0 post impr); parked for elected Chief on Round 2 title vs keep. Evidence: jobs/reviews/J6805/REPORT.md.",
       "finished_report_nas": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/004_JWST-Discoveries-That-Change-Everything/08_Thumbnails/repackage_2026-12/J4885_v02/studio_finished_reports/J5229/",
       "editorial_selection": {
         "selected": "b",
@@ -2805,7 +2805,25 @@
         "b_sha256": "046e4b803fa72663eff14cb37bd41c83cd938fd5378786a3a3880534e0634f87",
         "job": "J6804",
         "authority": "jobs/reviews/J5229/CHIEF_DECISION.md",
-        "evidence": "jobs/reviews/J6804/SELECTION.json"
+        "evidence": "jobs/reviews/J6804/SELECTION.json",
+        "post_selection_7d_read": {
+          "job": "J6805",
+          "read_utc": "2027-01-01T12:03:39Z",
+          "pre_window_pt": "2026-12-15..2026-12-21",
+          "change_day_pt_excluded": "2026-12-22",
+          "post_window_pt": "2026-12-23..2026-12-29",
+          "pre_impressions": 0,
+          "pre_ctr_pct": null,
+          "pre_views": 3,
+          "post_impressions": 0,
+          "post_ctr_pct": null,
+          "post_views": 0,
+          "sample_status": "inadequate_inconclusive_zero_post_impressions",
+          "not_a_win": true,
+          "evidence": "jobs/reviews/J6805/READBACK.json",
+          "report": "jobs/reviews/J6805/REPORT.md",
+          "nas_evidence": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/004_JWST-Discoveries-That-Change-Everything/08_Thumbnails/repackage_2026-12/J4885_v02/studio_finished_reports/J6805/"
+        }
       }
     },
     {
@@ -2872,7 +2890,7 @@
         "conditions": "AGENTS.md finished-test exception met; reloaded Studio page confirmed prior test FINISHED and no hand edits; exact J5217-PASSed v02 hash verified; thumbnail-only Round 1, 2 arms, live A and title unchanged; Round 2 title waits for Round 1 result."
       },
       "evidence": "jobs/reviews/J5228/REPORT.md",
-      "note": "J5228 armed 2026-12-09T00:52:06Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A THE LAST LIGHT sha256 d86457f3...1a6bcef vs J5217-PASSed v02 B 10 TRILLION YEARS sha256 840b6d0d...5dc37a6; reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T037 exp 2 preserved in jobs/reviews/J5228/; 14-day readback queued as J5229 for 2026-12-23; F-jImX5h7ws T054 untouched). | J5229 readback (2026-12-23T02:40:03Z, CDP 9223, read-only): experimentId=3 FINISHED (COMPLETED, 2026-12-09T00:52:06Z to 2026-12-23T01:28:24Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null on both arms), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / A THE LAST LIGHT retained, 'Now visible to all viewers'; live maxresdefault.jpg 143,414 B sha256 d86457f3...bcef = arm A). Third straight NOT_ENOUGH_DATA on this video: parked for Chief per J5217 §4 (direct single-thumbnail swap vs. no change); Round 2 title test stays parked. No new test armed. Evidence: jobs/reviews/J5229/REPORT.md.",
+      "note": "J5228 armed 2026-12-09T00:52:06Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A THE LAST LIGHT sha256 d86457f3...1a6bcef vs J5217-PASSed v02 B 10 TRILLION YEARS sha256 840b6d0d...5dc37a6; reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T037 exp 2 preserved in jobs/reviews/J5228/; 14-day readback queued as J5229 for 2026-12-23; F-jImX5h7ws T054 untouched). | J5229 readback (2026-12-23T02:40:03Z, CDP 9223, read-only): experimentId=3 FINISHED (COMPLETED, 2026-12-09T00:52:06Z to 2026-12-23T01:28:24Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null on both arms), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / A THE LAST LIGHT retained, 'Now visible to all viewers'; live maxresdefault.jpg 143,414 B sha256 d86457f3...bcef = arm A). Third straight NOT_ENOUGH_DATA on this video: parked for Chief per J5217 §4 (direct single-thumbnail swap vs. no change); Round 2 title test stays parked. No new test armed. Evidence: jobs/reviews/J5229/REPORT.md. | J6805 7d read (2027-01-01T12:03:39Z, read-only): reloaded Studio confirms exp 3 FINISHED / ARM_2 B live (sha256 5d29903c...), title/listing unchanged, no hand edits or new test. Post 23-29 Dec PT: 0 impr, CTR null, 0 views (vs Pre 15-21 Dec PT: 0 impr, CTR null, 0 views; 22 Dec PT excluded). Inconclusive/inadequate sample (0 post impr); parked for elected Chief on Round 2 title vs keep. Evidence: jobs/reviews/J6805/REPORT.md.",
       "finished_report_nas": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/005_The-Last-Star-In-The-Universe/08_Thumbnails/repackage_2026-12/J4885_v02/studio_finished_reports/J5229/",
       "editorial_selection": {
         "selected": "b",
@@ -2884,7 +2902,25 @@
         "b_sha256": "840b6d0d3089e68b30fdf916a980ccdb4e7c5976ab8fd81cc3ddfbc115dc37a6",
         "job": "J6804",
         "authority": "jobs/reviews/J5229/CHIEF_DECISION.md",
-        "evidence": "jobs/reviews/J6804/SELECTION.json"
+        "evidence": "jobs/reviews/J6804/SELECTION.json",
+        "post_selection_7d_read": {
+          "job": "J6805",
+          "read_utc": "2027-01-01T12:03:39Z",
+          "pre_window_pt": "2026-12-15..2026-12-21",
+          "change_day_pt_excluded": "2026-12-22",
+          "post_window_pt": "2026-12-23..2026-12-29",
+          "pre_impressions": 0,
+          "pre_ctr_pct": null,
+          "pre_views": 0,
+          "post_impressions": 0,
+          "post_ctr_pct": null,
+          "post_views": 0,
+          "sample_status": "inadequate_inconclusive_zero_post_impressions",
+          "not_a_win": true,
+          "evidence": "jobs/reviews/J6805/READBACK.json",
+          "report": "jobs/reviews/J6805/REPORT.md",
+          "nas_evidence": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/005_The-Last-Star-In-The-Universe/08_Thumbnails/repackage_2026-12/J4885_v02/studio_finished_reports/J6805/"
+        }
       }
     },
     {
@@ -2951,7 +2987,7 @@
         "conditions": "AGENTS.md finished-test exception met; reloaded Studio page confirmed prior test FINISHED and no hand edits; exact J5217-PASSed v02 hash verified; thumbnail-only Round 1, 2 arms, live A and title unchanged; Round 2 title waits for Round 1 result."
       },
       "evidence": "jobs/reviews/J5228/REPORT.md",
-      "note": "J5228 armed 2026-12-09T00:52:58Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A CRUSHED FLAT sha256 557d2e88...f2510aa vs J5217-PASSed v02 B 1 SUN, 20 KM sha256 1f4d1e4a...bd83513; reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T025 exp 2 preserved in jobs/reviews/J5228/; 14-day readback queued as J5229 for 2026-12-23; F-jImX5h7ws T054 untouched). | J5229 readback (2026-12-23T02:40:20Z, CDP 9223, read-only): experimentId=3 FINISHED (COMPLETED, 2026-12-09T00:52:58Z to 2026-12-23T01:11:57Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null on both arms), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / A CRUSHED FLAT retained, 'Now visible to all viewers'; live maxresdefault.jpg 145,839 B sha256 557d2e88...10aa = arm A). Third straight NOT_ENOUGH_DATA on this video: parked for Chief per J5217 §4 (direct single-thumbnail swap vs. no change); Round 2 title test stays parked. No new test armed. Evidence: jobs/reviews/J5229/REPORT.md.",
+      "note": "J5228 armed 2026-12-09T00:52:58Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A CRUSHED FLAT sha256 557d2e88...f2510aa vs J5217-PASSed v02 B 1 SUN, 20 KM sha256 1f4d1e4a...bd83513; reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T025 exp 2 preserved in jobs/reviews/J5228/; 14-day readback queued as J5229 for 2026-12-23; F-jImX5h7ws T054 untouched). | J5229 readback (2026-12-23T02:40:20Z, CDP 9223, read-only): experimentId=3 FINISHED (COMPLETED, 2026-12-09T00:52:58Z to 2026-12-23T01:11:57Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null on both arms), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / A CRUSHED FLAT retained, 'Now visible to all viewers'; live maxresdefault.jpg 145,839 B sha256 557d2e88...10aa = arm A). Third straight NOT_ENOUGH_DATA on this video: parked for Chief per J5217 §4 (direct single-thumbnail swap vs. no change); Round 2 title test stays parked. No new test armed. Evidence: jobs/reviews/J5229/REPORT.md. | J6805 7d read (2027-01-01T12:03:39Z, read-only): reloaded Studio confirms exp 3 FINISHED / ARM_2 B live (sha256 04c710ae...), title/listing unchanged, no hand edits or new test. Post 23-29 Dec PT: 0 impr, CTR null, 0 views (vs Pre 15-21 Dec PT: 3 impr, CTR 0.0%, 0 views; 22 Dec PT excluded). Inconclusive/inadequate sample (0 post impr); parked for elected Chief on Round 2 title vs keep. Evidence: jobs/reviews/J6805/REPORT.md.",
       "finished_report_nas": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/007_What-Happens-To-Your-Body-Near-A-Neutron-Star/08_Thumbnails/repackage_2026-12/J4885_v02/studio_finished_reports/J5229/",
       "editorial_selection": {
         "selected": "b",
@@ -2963,7 +2999,25 @@
         "b_sha256": "1f4d1e4afd1c910a9c708af807c0f9b5fc821a77810a2941308f6562ebd83513",
         "job": "J6804",
         "authority": "jobs/reviews/J5229/CHIEF_DECISION.md",
-        "evidence": "jobs/reviews/J6804/SELECTION.json"
+        "evidence": "jobs/reviews/J6804/SELECTION.json",
+        "post_selection_7d_read": {
+          "job": "J6805",
+          "read_utc": "2027-01-01T12:03:39Z",
+          "pre_window_pt": "2026-12-15..2026-12-21",
+          "change_day_pt_excluded": "2026-12-22",
+          "post_window_pt": "2026-12-23..2026-12-29",
+          "pre_impressions": 3,
+          "pre_ctr_pct": 0,
+          "pre_views": 0,
+          "post_impressions": 0,
+          "post_ctr_pct": null,
+          "post_views": 0,
+          "sample_status": "inadequate_inconclusive_zero_post_impressions",
+          "not_a_win": true,
+          "evidence": "jobs/reviews/J6805/READBACK.json",
+          "report": "jobs/reviews/J6805/REPORT.md",
+          "nas_evidence": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/007_What-Happens-To-Your-Body-Near-A-Neutron-Star/08_Thumbnails/repackage_2026-12/J4885_v02/studio_finished_reports/J6805/"
+        }
       }
     },
     {
