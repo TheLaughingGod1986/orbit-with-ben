@@ -333424,21 +333424,33 @@
           "at": "2027-01-01T01:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T01:23Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Build the first cut from the passed narration and reviewed pictures",
+      "remaining_action": "Checking the harvest and review state",
       "due": "2027-01-09T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first cut of the Fw 190 film",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T01:23Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check inputs",
+          "Make the four narration cuts",
+          "Check the joins and write notes",
+          "Park for picture FIX"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7638",
