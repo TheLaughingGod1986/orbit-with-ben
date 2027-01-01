@@ -334837,16 +334837,21 @@
           "at": "2027-01-01T02:39Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Heartbeat: 7 of 10 chapters synthesized (ch00-ch06 done, ch07 in progress; ch00 ~60.6s before 0.7s gap)"
+        },
+        {
+          "at": "2027-01-01T02:44Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Recorded willow_run_vo_v01 (1282.06s, -19.5 LUFS, Scribe 95.61%, 7395 settled credits, billing event vo:7d74d3f500ea4dceb138a76ab3032b32)"
         }
       ],
-      "remaining_action": "Record WW2:031 willow_run_vo_v01 via vo_take.py (ch07-ch09 + concat + Scribe remaining)",
+      "remaining_action": "Verify Scribe diff, run independent local faster-whisper, check word-148 timing, decode, loudness, and hashes",
       "kind": "vo",
       "plain": "Records the approved Willow Run script and checks its words and timing",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2027-01-01T02:39Z",
+        "at": "2027-01-01T02:44Z",
         "by": "gemini",
         "plan": [
           "Verify locked script and live credits",
@@ -334856,7 +334861,7 @@
           "Commit sanitized records in clean worktree",
           "Open PR and post handoff report"
         ],
-        "note": "Heartbeat: 7 of 10 chapters synthesized (ch00-ch06 done, ch07 in progress; ch00 ~60.6s before 0.7s gap)"
+        "note": "Recorded willow_run_vo_v01 (1282.06s, -19.5 LUFS, Scribe 95.61%, 7395 settled credits, billing event vo:7d74d3f500ea4dce"
       },
       "taskKeys": [
         "WW2:031"
