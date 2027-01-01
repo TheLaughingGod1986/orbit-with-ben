@@ -343417,10 +343417,10 @@
       "stage": "script",
       "after": "J7748",
       "eta_min": 50,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2027-01-01T21:50Z",
-      "eta": "2027-01-01T22:40Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
       "result": "",
@@ -343484,6 +343484,11 @@
           "at": "2027-01-01T21:51Z",
           "by": "codex",
           "what": "step 1 of 3 done: Recovered prior worktree and checked retry completion: exit 0 but explicit no-output command-permission denial; no tmux reviewer remains. No facts findings or approval."
+        },
+        {
+          "at": "2027-01-01T21:52Z",
+          "by": "codex",
+          "what": "released: Gemini retry finished without findings: log explicitly reports headless command permission auto-denied despite exit 0. No tmux reviewer remains. Existing worktree /Volumes/MiniWork/scratch/j7749-facts branch codex/j7749-facts retained. Needs narrowly scoped Gemini command permission configuration; do not treat exit 0 as completed review. No PASS."
         }
       ],
       "remaining_action": "Complete Gemini source verification with narrowly scoped command permissions",
