@@ -333776,13 +333776,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T02:05Z",
-      "eta": "2027-01-01T02:35Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T01:19Z",
-      "result": "",
+      "result": "Chief FIX at PR 825 comment 8270725626: do not merge ca6cc82eec; pickup TAKE receipts contain account-wide credit counters. J7649 assigned claudecode for privacy cleanup, independent v02 tool review and companion-ledger verification, then exact heads to Chief. J7639 remains held on J7649 and Chief ruling; check 2027-01-01T06:00Z. No VO PASS or live changes.",
       "history": [
         {
           "at": "2027-01-01T01:19Z",
@@ -333823,6 +333823,11 @@
           "at": "2027-01-01T02:05Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T02:05Z",
+          "by": "codex",
+          "what": "done: Chief FIX at PR 825 comment 8270725626: do not merge ca6cc82eec; pickup TAKE receipts contain account-wide credit counters. J7649 assigned claudecode for privacy cleanup, independent v02 tool review and companion-ledger verification, then exact heads to Chief. J7639 remains held on J7649 and Chief ruling; check 2027-01-01T06:00Z. No VO PASS or live changes."
         }
       ],
       "remaining_action": "Park the PR for the Chief",
@@ -333847,7 +333852,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/825#issuecomment-8270725626"
     },
     {
       "id": "J7642",
