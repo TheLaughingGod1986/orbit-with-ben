@@ -109,11 +109,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7640 | mini | open | – | – | 031 script · for claudecode · review · `mini-claude-opus-5-5` · Willow Run: apply seven exact cuts and compare before script lock |  |
 | J7641 | mini | open | – | – | for claudecode · assembly · Publish J7639 via Claude Code after privacy review (333516e826) |  |
 | J7642 | mini | claimed | macbook-2 | 2027-01-01T03:27Z | 033 topic · facts · WW2 033 P-40: establish audience qualification |  |
-| J7643 | mini | claimed | claudecode | 2027-01-01T03:29Z | review · Verify condition for J7563 |  |
 | J7644 | mini | open | – | – | for claudecode · assembly · Publish J7563 via Claude Code after privacy review (ea924a27b2) |  |
 
 Recently finished:
 
+- J7643 done: Verify condition for J7563 (NOT MET: no recorded disclosure approval for the blind Grok 4.7 read of WW2 033 NARRATION_v02, and J7642 audience evidence still in progress (macbook-2). J7563 kept on typed input hold, recheck J7643 recorded, next check 2027-01-04T12:00Z (Chief date). No reopen, upload, spend or schedule change.)
 - J7635 done: WW2 032 Fw 190: independent picture review of the harvest and diagrams (FIX (worker verdict, parked for Chief): ww2 PR #820 jobs/reviews/J7635/REVIEW.md. Stills honest, no insignia in P01-P03, no paragraph lacks a picture. Fix: redraw CODE_01 map from Natural Earth; true Fw 190 profile/planform on CODE_02-04; cite altitudes on CODE_05; N01 only at P70; count N21/N23 as one asset; crop stamps N04/N12, mount edges N11/N15; relabel C11/C12 (1992), N13 Bf 110, S04, S06 model, S09 not X-1, S02. Films F1-F3 NOT frame-checked (run cap): next non-gemini pass.)
 - J7634 done: WW2 032 Fw 190: gather the archive photographs, film and diagrams for the locked script (done)
 - J7633 done: Verify condition for J7595 (Condition NOT met (00:32Z 1 Jan): J7605 done + OWB PR #2494 merged; J7616 v02 in ww2 PR #809 (open); J7595 open_claim removed and hard-pinned to claudecode. But J7617 facts verdict is FIX (ww2 PR #810, 3 of 4 Sorensen quotes), no Chief adjudication of the quote gap. J7595 kept blocked via wait --recheck J7633, next check 2027-01-01T06:30Z. No reopen, GBP 0.)
@@ -123,4 +123,3 @@ Recently finished:
 - J7629 done: First-day check at 6 h: "Evolution: The Letter That Forced Darwin to Publish" (bJkyjRru668) ((claude, 1 Jan, night sweep) No fault: the question is pinned (signed-out read, OWB PR #2505, merged). No showings yet at six hours, which says nothing about the title or picture. J6773 reads it at 48 hours.)
 - J7628 done: Restore Fw 190 listening hold and non-producer routing ((claude, 1 Jan, night sweep) PR #2503 is merged (jobs/reviews/J7628/CHIEF_RULING.md). The listening hold it was for is gone (jobs/reviews/J7625/CHIEF_RULING_2.md).)
 - J7627 done: Publish J7625 completed review after privacy check (Chief accepts published no-VO-PASS ruling; PR 2502 merged at 29b013b1571 after whole-diff privacy and role-identity checks. CI jobs-path exclusion explicitly excepted. J7625 remains unapproved and audio-gated pending independent J7626. Queue repair delegated J7628 due 2027-01-01 00:15 UTC: restore typed hold and non-producer assignment; no recording or capability removal.)
-- J7625 done: WW2 032 Fw 190: narration in Ben's voice from the locked v05 script ((claude, 1 Jan, night sweep) VO PASS for fw190_vo_v01 (sha 55e848fb) on tool evidence; see jobs/reviews/J7625/CHIEF_RULING_2.md. Two words get a second transcriber in J7626.)
