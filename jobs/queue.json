@@ -338374,6 +338374,11 @@
           "at": "2027-01-01T10:20Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Opened OWB PR #2520 (film_scores.json updated to v09 9/10 ready + jobs/reviews/J7683/REVIEW.md, 21/21 tests pass); staged v09 to iCloud WW2 UAT (sha256 ec1fef19)"
+        },
+        {
+          "at": "2027-01-01T10:20Z",
+          "by": "gemini",
+          "what": "waits on Ben: Watch the first three and a half minutes of Hawker Typhoon cut v09 (12:29, 9/10 ready — you only need 0:00 to 3:30; narration, music and captions are unchanged from v08). OK means the Chief swaps the Tuesday 19 January 17:00 upload to v09. (by 2027-01-10 18:00 London)"
         }
       ],
       "remaining_action": "Arming Ben's watch via jobs.py awaits and verifying watch card, then posting report",
@@ -338410,7 +338415,24 @@
       },
       "taskKeys": [
         "WW2:025"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch the first three and a half minutes of Hawker Typhoon cut v09 (12:29, 9/10 ready — you only need 0:00 to 3:30; narration, music and captions are unchanged from v08). OK means the Chief swaps the Tuesday 19 January 17:00 upload to v09.",
+        "file": "WW2 UAT/025_Hawker-Typhoon-Tail-Failures/hawker_typhoon_cut_v09.mp4",
+        "version": "v09",
+        "due": "2027-01-10T18:00Z",
+        "airs": "2027-01-19T17:00Z",
+        "ifNot": "Cut v08 (already OK'd and scheduled for Tue 19 Jan 17:00) goes out instead.",
+        "card": "WW2:025",
+        "type": "long",
+        "prev": [
+          "WW2-025"
+        ],
+        "fixed": [
+          "plain labels",
+          "the drawing of the fall now comes as the tail breaks off; the quotation moved to where the voice says it"
+        ]
+      }
     },
     {
       "id": "J7684",
