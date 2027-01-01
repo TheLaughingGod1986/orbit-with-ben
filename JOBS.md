@@ -82,7 +82,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7512 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: post and pin viewer question after Public |  |
 | J7513 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 post-public start confirmation |  |
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
-| J7529 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7529 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7531 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: fresh rival check, then set it for Saturday 9 January |  |
 | J7540 | mini | blocked | codex | – | for codex · review · `mini-claude-opus-5-5` · FOH February round: 90-day popular-video counts for five subjects |  |
 | J7571 | mini | blocked | codex | – | 137 upload · studio · HOS 137 public launch: post and pin approved question |  |
@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7685 | mini | open (after J7253) | – | – | facts · J7540: complete February subject wave coverage after launch check |  |
 | J7686 | mini | open | – | – | for claudecode · assembly · Publish J7600 via Claude Code after privacy review (e4b4119591) |  |
 | J7687 | mini | open (after J7681) | – | – | 024 upload · studio · WW2 024 P-39: deliver approved v10 private replacement |  |
+| J7688 | mini | open | – | – | review · Verify condition for J7343 |  |
 
 Recently finished:
 
