@@ -343883,9 +343883,14 @@
           "at": "2027-01-01T21:14Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T21:15Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Await Gemini source verification of PR 873 script",
+      "remaining_action": "Check C-47 script sources independently through Gemini",
       "due": "2027-01-06T12:00:00Z",
       "for": "codex",
       "kind": "facts",
@@ -343893,14 +343898,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2027-01-01T20:32Z",
+        "at": "2027-01-01T21:15Z",
         "by": "codex",
         "plan": [
-          "Check sources with Gemini",
-          "Validate findings and exact fixes",
-          "Commit and report"
-        ],
-        "note": "Exact input d47b3a53 isolated in /Users/benjaminoats/_desk/J7755. Gemini auto-mode process active; no findings returned "
+          "Inspect script and rulings",
+          "Gemini independent source check",
+          "Validate and submit findings"
+        ]
       },
       "taskKeys": [
         "WW2:036"
