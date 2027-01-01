@@ -88,6 +88,18 @@ class RaiseAndHold(unittest.TestCase):
                 # jobs.py passes no Chief identity for an ordinary worker claim.
                 self.assertTrue(workflow.claimable(review, data["jobs"], AT, "codex", ""))
 
+    def test_a_film_job_assigned_to_a_paced_worker_still_starts(self):
+        # J7702: a repair for one film, assigned to Codex while Codex was ahead of its weekly pace. Nobody else may
+        # take an assigned job, so pacing it only leaves the Mini idle.
+        plan_pace.use(state_for("codex", "early_out"))
+        fix = job("fix", kind="qa", film="033", stage="edit", model="gpt-6-astra", **{"for": "codex"})
+        def pick(row):
+            return workflow.select_dispatch({"jobs": [row]}, AT, "claude", {"codex", "gemini"},
+                                            lambda j, workers: "codex", review_ids=set())
+        self.assertEqual((pick(fix)["job"]["id"], pick(fix)["worker"]), ("fix", "codex"))
+        self.assertIsNone(pick(dict(fix, film="")))           # no film: the pace still decides
+        self.assertIsNone(pick(dict(fix, **{"for": ""})))     # nobody named: it may walk to another worker
+
     def test_pinned_review_preserves_other_gates_and_unassigned_pacing(self):
         plan_pace.use(state_for("codex", "early_out"))
         parent = job("producer", status="done")
