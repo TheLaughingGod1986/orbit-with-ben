@@ -1,5 +1,5 @@
 {
-  "next_id": 7650,
+  "next_id": 7651,
   "jobs": [
     {
       "id": "J0886",
@@ -334479,6 +334479,34 @@
       "taskKeys": [
         "WW2:032"
       ]
+    },
+    {
+      "id": "J7650",
+      "title": "WW2 032: repair J7646 FIX on diagrams, film intervals, spacing and cut01 word times",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling on J7646, 1 January 2027: FIX upheld from ww2 PR #827.\n\nRepair, do not rebuild the first cut:\n1. CODE_02 and CODE_03: redraw the Fw 190A nose so the large spinner is flush with the full-diameter radial cowling, and give the fin and rudder a rounded top. Keep the callouts.\n2. Add source in/out intervals per allocated paragraph for the films. Use only F3 Combat Film 30 footage 431.5-439.0 s and Combat Film 111 footage 451.0-519.0 s, and F2 only 0:00-4:48. Leave F1 excluded. Do not clear F1 rights.\n3. Re-run the hold <=12 s and repeat >=60 s audit on cut01 paragraph starts. Fix C33 at P63 and P64, which are back to back.\n4. Shift fw190_vo_v01_cut01_WORDS.json and EDL out_time_in_cut_s by 0.02 s for each join already passed.\n\nWork from PR #824 harvest_v02 and PR #821 cut01 records. Independent recheck follows before J7637 resumes. No upload, no spend, no generation. GBP 0.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "chief",
+      "created_at": "2027-01-01T02:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T02:08Z",
+          "by": "chief",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair F2 profile, film in/out intervals, C33 spacing and cut01 crossfade word times",
+      "kind": "chart"
     }
   ],
   "focus": [
