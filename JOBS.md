@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7637 | mini | blocked | claudecode | – | 032 edit · assembly · WW2 032 Fw 190: first cut on the passed narration |  |
 | J7638 | mini | open (after J7637) | – | – | 032 edit · qa · WW2 032 Fw 190: independent check and film score of the first cut |  |
 | J7639 | mini | blocked | codex | – | 032 vo · vo · WW2 032: bounded pickups for Dayton and claimed |  |
-| J7651 | mini | open | – | – | 032 picture · assembly · WW2 032: repair remaining picture allocation and timing defects |  |
+| J7651 | mini | claimed | claudecode | 2027-01-01T05:38Z | 032 picture · assembly · WW2 032: repair remaining picture allocation and timing defects |  |
 | J7652 | mini | open (after J7651) | – | – | 032 picture · for claudecode · review · WW2 032: independently verify final repair and shot allocation |  |
 | J7653 | mini | blocked | gemini | – | 031 vo · vo · Willow Run: record locked v03 narration in the established natural voice |  |
 | J7654 | mini | open (after J7653) | – | – | 031 vo · review · Willow Run: independent tool review of the v03 narration |  |
