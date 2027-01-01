@@ -337378,13 +337378,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "chief",
       "since": "2027-01-01T07:42Z",
-      "eta": "2027-01-01T09:42Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T06:41Z",
-      "result": "",
+      "result": "PASS. Field Order History 1 Jan 2027 totals: 7 subscribers and 266.3 watch hours, 14/14 public films. Saved Lifetime capture matches. PR 2513 head 6f83924c83 merged as 6b2150e5fb. Ruling jobs/reviews/J7677/CHIEF_RULING_2027-01-01.md (7720eeb0f5). Read-only, no public change.",
       "history": [
         {
           "at": "2027-01-01T06:41Z",
@@ -337435,6 +337435,11 @@
           "at": "2027-01-01T07:42Z",
           "by": "chief",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T07:43Z",
+          "by": "chief",
+          "what": "done: PASS. Field Order History 1 Jan 2027 totals: 7 subscribers and 266.3 watch hours, 14/14 public films. Saved Lifetime capture matches. PR 2513 head 6f83924c83 merged as 6b2150e5fb. Ruling jobs/reviews/J7677/CHIEF_RULING_2027-01-01.md (7720eeb0f5). Read-only, no public change."
         }
       ],
       "remaining_action": "Parked for Chief review and merge of PR #2513",
@@ -337448,7 +337453,8 @@
         "by": "chief",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "7720eeb0f5"
     },
     {
       "id": "J7678",
