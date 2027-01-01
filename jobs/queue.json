@@ -336557,9 +336557,14 @@
           "at": "2027-01-01T06:21Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Recorded p40_J7671_CH00_v02 once (301 cr, 49.44s, -20.3 LUFS, Scribe 99.18%, small.en 95.9%). Onset 0:46.80 Scribe / 0:46.58 base.en / 0:46.66 small.en (>0:45); did not join or record again per Chief order"
+        },
+        {
+          "at": "2027-01-01T06:24Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Updated NAS manifest (74 verified files), WW2 PR #843 (a00c1faa), and OWB ledger PR #2510 (e012008e69; 6,209 total settled cr). Parking for Chief VO ruling"
         }
       ],
-      "remaining_action": "Write sanitized ch00_v02 QA records, update NAS manifest, push WW2 PR #843 and OWB PR #2510, and park for Chief",
+      "remaining_action": "Parked for Chief VO ruling (WW2 PR #843, OWB PR #2510)",
       "due": "2027-01-04T18:00:00Z",
       "for": "gemini",
       "kind": "vo",
@@ -336569,9 +336574,9 @@
         "WW2:033"
       ],
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2027-01-01T06:21Z",
+        "at": "2027-01-01T06:24Z",
         "by": "gemini",
         "plan": [
           "Verify v02 and locked ch00",
@@ -336580,7 +336585,7 @@
           "Join v03 if <=0:45 and run dual-ASR QA",
           "Push NAS and PR records and park for Chief"
         ],
-        "note": "Recorded p40_J7671_CH00_v02 once (301 cr, 49.44s, -20.3 LUFS, Scribe 99.18%, small.en 95.9%). Onset 0:46.80 Scribe / 0:4"
+        "note": "Updated NAS manifest (74 verified files), WW2 PR #843 (a00c1faa), and OWB ledger PR #2510 (e012008e69; 6,209 total settl"
       }
     },
     {
