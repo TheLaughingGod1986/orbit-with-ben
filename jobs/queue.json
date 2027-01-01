@@ -335964,17 +335964,22 @@
           "at": "2027-01-01T05:30Z",
           "by": "gemini",
           "what": "step 3 of 6 done: All 6 code graphics rendered and visually verified; streaming curl sequential download of NARA/LOC/Wikimedia stills underway (L17+ done, then 17 Wikimedia files >=16s apart); slow archive.org moving-film reels will launch detached in tmux after stills finish"
+        },
+        {
+          "at": "2027-01-01T05:39Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: 53 unique US Federal PD stills downloaded sequentially to NAS harvest_v01/raw, auto-cropped with contact sheets built, and all 6 code graphics rendered & visually verified; detached tmux session J7664-films downloading 4 cleared US Federal PD moving film reels to /tmp/J7664_films"
         }
       ],
-      "remaining_action": "Waiting for sequential NARA/LOC/Wikimedia still harvest to finish before cropping, contact-sheeting, and starting detached film download",
+      "remaining_action": "Waiting for detached tmux J7664-films (/tmp/J7664-films.done), then copy films to NAS, eye-check sheets, build manifests and open ww2 PR",
       "due": "2027-01-06T18:00:00Z",
       "for": "gemini",
       "kind": "assembly",
       "plain": "Gathers the archive pictures and film for the Willow Run film",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2027-01-01T05:30Z",
+        "at": "2027-01-01T05:39Z",
         "by": "gemini",
         "plan": [
           "Map script paragraphs to visual needs",
@@ -335984,7 +335989,7 @@
           "Render up to 6 code diagrams and visually inspect all outputs",
           "Write manifests, gaps report and open ww2 PR"
         ],
-        "note": "All 6 code graphics rendered and visually verified; streaming curl sequential download of NARA/LOC/Wikimedia stills unde"
+        "note": "53 unique US Federal PD stills downloaded sequentially to NAS harvest_v01/raw, auto-cropped with contact sheets built, a"
       },
       "taskKeys": [
         "WW2:031"
