@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7751 | mini | claimed | macbook | 2027-01-01T21:10Z | 035 script · script · WW2 035 USS Texas: script v01 from the facts and the locked question |  |
 | J7752 | mini | open (after J7751) | – | – | 035 script · for codex · facts · WW2 035 USS Texas: independent facts check of the script |  |
 | J7753 | mini | open (after J7752) | – | – | 035 script · for gemini · review · WW2 035 USS Texas: first score and script mark, before recording |  |
-| J7754 | mini | open | – | – | 036 script · script · WW2 036 C-47: script v01 from the facts and the locked question |  |
+| J7754 | mini | claimed | macbook-2 | 2027-01-01T21:10Z | 036 script · script · WW2 036 C-47: script v01 from the facts and the locked question |  |
 | J7755 | mini | open (after J7754) | – | – | 036 script · for codex · facts · WW2 036 C-47: independent facts check of the script |  |
 | J7756 | mini | open (after J7755) | – | – | 036 script · for gemini · review · WW2 036 C-47: first score and script mark, before recording |  |
 | J7757 | mini | open | – | – | 037 script · script · WW2 037 M18 Hellcat: script v01 from the facts and the locked question |  |

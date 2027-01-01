@@ -343472,10 +343472,10 @@
       "stage": "script",
       "after": "",
       "eta_min": 75,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2027-01-01T19:55Z",
+      "eta": "2027-01-01T21:10Z",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
       "result": "",
@@ -343484,6 +343484,11 @@
           "at": "2027-01-01T19:54Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2027-01-01T19:55Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Write the full script from the checked facts",
@@ -343493,7 +343498,15 @@
       "excluded_agents": [
         "codex",
         "gemini"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T19:55Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7755",
