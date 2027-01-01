@@ -335991,9 +335991,14 @@
           "at": "2027-01-01T05:44Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Retried L21/L26/L29 LOC stills (now 56 raw stills); eye-checked all 4 cropped contact sheets & 6 diagrams; spotted N01/N02/N03/N05/N06 mount borders, N03 commercial watermark+NOT FOR DISTRIBUTION (excluding), N06 China-theatre banners, and L01/L05-L26 negative rebates/numbers; applying exact manual crops now while J7664-films downloads F1 (39+ MB)"
+        },
+        {
+          "at": "2027-01-01T05:49Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Completed all still harvests (56 active US Federal PD stills + 1 excluded N03), applied manual crops to NARA Form 114/report mounts and LOC negative borders/notches, visually verified all 4 cropped contact sheets & 6 code graphics (HARVEST_v01_EYECHECK.md), fixed all 4 repeat-spacing violations (0 violations, 11 spares, 91.2% archive coverage); detached tmux J7664-films still downloading F1 (62+ MB of 89.6 MB)"
         }
       ],
-      "remaining_action": "Retried 3 LOC stills (56 total), refining manual crops on NARA mounts and LOC negative borders while detached tmux J7664-films downloads moving films",
+      "remaining_action": "Waiting for detached tmux J7664-films (/tmp/J7664-films.done), then copy films to NAS, eye-check film sheets, re-run build_manifests_v01.py, push and open ww2 PR",
       "due": "2027-01-06T18:00:00Z",
       "for": "gemini",
       "kind": "assembly",
@@ -336001,7 +336006,7 @@
       "progress": {
         "step": 4,
         "of": 6,
-        "at": "2027-01-01T05:44Z",
+        "at": "2027-01-01T05:49Z",
         "by": "gemini",
         "plan": [
           "Map script paragraphs to visual needs",
@@ -336011,7 +336016,7 @@
           "Render up to 6 code diagrams and visually inspect all outputs",
           "Write manifests, gaps report and open ww2 PR"
         ],
-        "note": "Retried L21/L26/L29 LOC stills (now 56 raw stills); eye-checked all 4 cropped contact sheets & 6 diagrams; spotted N01/N"
+        "note": "Completed all still harvests (56 active US Federal PD stills + 1 excluded N03), applied manual crops to NARA Form 114/re"
       },
       "taskKeys": [
         "WW2:031"
