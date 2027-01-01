@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7638 | mini | open (after J7637) | – | – | 032 edit · qa · WW2 032 Fw 190: independent check and film score of the first cut |  |
 | J7639 | mini | blocked | codex | – | 032 vo · vo · WW2 032: bounded pickups for Dayton and claimed |  |
 | J7644 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7563 via Claude Code after privacy review (ea924a27b2) |  |
-| J7649 | mini | blocked | claudecode | – | 032 vo · for claudecode · review · WW2 032: sanitize pickup receipts and independently assess v02 evidence |  |
+| J7649 | mini | open (after J7641) | – | – | 032 vo · for claudecode · review · WW2 032: sanitize pickup receipts and independently assess v02 evidence |  |
 | J7651 | mini | open | – | – | 032 picture · assembly · WW2 032: repair remaining picture allocation and timing defects |  |
 | J7652 | mini | open (after J7651) | – | – | 032 picture · for claudecode · review · WW2 032: independently verify final repair and shot allocation |  |
 | J7653 | mini | open (after J7595) | – | – | 031 vo · vo · Willow Run: record locked v03 narration in the established natural voice |  |
