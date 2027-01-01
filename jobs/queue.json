@@ -342378,9 +342378,14 @@
           "at": "2027-01-01T15:24Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: WW2 PR #863 updated (f4e7355c, pr_checks.py clean) with independent Gemini quote/unit/Warren-page verification, 69-still audited provenance (39 Normandy-specific), rejected 342-FH-51766AC thumbnail with verified pairings, and 3 differentiated <=50-char titles (46/47/48 chars); ready for Chief re-review (no PASS/merge by worker)"
+        },
+        {
+          "at": "2027-01-01T15:29Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T16:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief re-review on WW2 PR #863 (commit f4e7355c)",
+      "remaining_action": "Review J7738 corrected package and phone crop proof before any lock",
       "due": "2027-01-03T18:00:00Z",
       "kind": "facts",
       "plain": "Verifies the pilots accounts and clears a distinct photo set before the C-47 film can proceed",
@@ -342400,7 +342405,12 @@
       },
       "taskKeys": [
         "WW2:036"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J7738 completed with corrected PR 863 and retained crop evidence, ready for independent Chief review",
+        "check_at": "2027-01-02T16:00:00Z"
+      }
     },
     {
       "id": "J7738",
