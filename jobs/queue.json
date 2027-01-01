@@ -340034,9 +340034,14 @@
           "at": "2027-01-01T11:24Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Run 3: picking up handoff; v01 cut fails one rule (label in last 20 s)"
+        },
+        {
+          "at": "2027-01-01T11:26Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: render_picture_v02.py splits shot 114 at 936.56 s so its label stops at the last-20-s mark; label_check PASS 98; chained run ~/_desk/logs/J7701-v02.log/.done"
         }
       ],
-      "remaining_action": "Rendering picture v02 without the shot 114 label in the last 20 s",
+      "remaining_action": "Picture v02 rendering detached (reusing v01 pieces), then hold/repeat check and mix v02",
       "due": "2027-01-09T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -340045,7 +340050,7 @@
       "progress": {
         "step": 0,
         "of": 4,
-        "at": "2027-01-01T11:24Z",
+        "at": "2027-01-01T11:26Z",
         "by": "claudecode",
         "plan": [
           "Drop shot 114 label in last 20 s (picture v02)",
@@ -340053,7 +340058,7 @@
           "Mix v02 + sfx_kit + decode to NAS",
           "ww2 PR and done"
         ],
-        "note": "Run 3: picking up handoff; v01 cut fails one rule (label in last 20 s)"
+        "note": "render_picture_v02.py splits shot 114 at 936.56 s so its label stops at the last-20-s mark; label_check PASS 98; chained"
       },
       "taskKeys": [
         "WW2:033"
