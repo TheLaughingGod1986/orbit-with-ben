@@ -335769,9 +335769,14 @@
           "at": "2027-01-01T04:59Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T04:59Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Find and clear up to ten more moving clips",
+      "remaining_action": "Inspecting WW2 032 script, existing moving film, and NAS folder",
       "due": "2027-01-03T18:00:00Z",
       "for": "gemini",
       "kind": "assembly",
@@ -335779,12 +335784,20 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-01T04:59Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect 032 script & existing footage",
+          "Search NARA/archive.org/NASA for cleared reels",
+          "Download & inspect candidate reels in depth",
+          "Verify rights, trim/log clips with hashes & lines",
+          "Open ww2 PR & report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:032"
+      ]
     },
     {
       "id": "J7664",
