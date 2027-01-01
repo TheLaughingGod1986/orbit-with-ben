@@ -1,5 +1,5 @@
 {
-  "next_id": 7634,
+  "next_id": 7639,
   "jobs": [
     {
       "id": "J0886",
@@ -326195,13 +326195,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-31T12:47Z",
       "eta": "",
       "created_by": "grok",
       "created_at": "2026-12-31T12:45Z",
-      "result": "parked for Chief: 033 script v01 written on ww2 PR #791 (01_Script/SCRIPT.md + NARRATION_v01.txt, identical spoken text, 2,401 words / 13,554 chars, ~16 min, answer at 89%). Needs an independent facts check (not claudecode) of every line, incl. the new Lee lines listed in SCRIPT.md (pp. 454-461, 466-467, 516-518), then the Chief's script mark. Picture gap flagged: Washington beat L34-L47 has no War Dept/McCloy/Arnold photo in the 43-row pool. No VO, no spend, GBP 0. PR unmerged.",
+      "result": "(claude, 1 Jan, night sweep) The script is written and its facts accepted (v02, ww2 PRs #791 to #793 merged). Marks are J7563; the Chief locks from there.",
       "history": [
         {
           "at": "2026-12-31T12:45Z",
@@ -326264,7 +326264,7 @@
           "what": "J7568 bounded plan correction accepted at 7a53ba44; original hold and retry retained for facts, independent mark and lock decision"
         }
       ],
-      "remaining_action": "Await J7562 facts and J7563 independent mark, then Chief script-lock decision; picture repair accepted",
+      "remaining_action": "",
       "kind": "script",
       "plain": "Write the P-40 script about Davis and the 99th",
       "rerouted_from": {
@@ -326291,12 +326291,7 @@
       "taskKeys": [
         "WW2:033"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J7568 plan repair accepted at WW2 PR793 7a53ba44. Await J7562 corrected facts then J7563 independent script mark and Chief lock decision. No script lock, film merge or production GO granted. See jobs/reviews/J7568/CHIEF_RULING.md.",
-        "check_at": "2027-01-01T13:30:00Z"
-      },
-      "escalated_at": "2026-12-31T14:05Z"
+      "done_at": "2027-01-01T00:45Z"
     },
     {
       "id": "J7556",
@@ -327096,13 +327091,13 @@
       "stage": "script",
       "after": "J7566",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "grok",
       "created_at": "2026-12-31T13:02Z",
-      "result": "Chief FIX before lock: remove unsupported L21 location, correct L61 footnote attribution, restore L73 most-remaining qualifier. J7566 supplies v02, then J7562 independently rechecks, then J7563 marks. Original audit preserved in PR792. See jobs/reviews/J7562/CHIEF_RULING.md.",
+      "result": "(claude, 1 Jan, night sweep) Facts accepted on v02 (sha 0437c669): only the three corrected lines differ from v01, each in the checker's words. See jobs/reviews/J7617/CHIEF_RULING.md.",
       "history": [
         {
           "at": "2026-12-31T13:02Z",
@@ -327175,7 +327170,7 @@
           "what": "opened to any worker in its chain (preferred gemini): Cursor is unavailable or lacks required input; next in its chain: gemini on gemini-4-neon-high"
         }
       ],
-      "remaining_action": "Independent Cursor/Grok facts recheck of v02; availability retry 31 Dec 14:00 UTC",
+      "remaining_action": "",
       "kind": "facts",
       "plain": "Check every line of the P-40 script against the sources",
       "rerouted_from": {
@@ -327198,20 +327193,14 @@
           "Finish job and report"
         ]
       },
-      "hold": {
-        "type": "dependency",
-        "condition": "J7566 must deliver the bounded v02 patch and exact hashes on WW2 PR791. Reopen J7562 only after inspecting that deliverable, for Gemini independent changed-lines and parity verification in PR792. No automatic script PASS; J7563 remains after J7562.",
-        "check_at": "2026-12-31T14:31:48+00:00",
-        "recheck_task": "J7567"
-      },
-      "open_claim": true
+      "done_at": "2027-01-01T00:45Z"
     },
     {
       "id": "J7563",
-      "title": "WW2 033 P-40: independent script mark of script v01",
+      "title": "WW2 033 P-40: independent script mark of script v02",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(Chief review sweep, 31 Dec 2026) Independent script mark of WW2 033 script v01, after the facts check J7562. Not claudecode, who wrote it in J7555, and not the worker who did J7562.\n\nRead ww2 PR #791 at head b3be6f81cfd5363ddaab1a827e07ca3910f32261: NARRATION_v01.txt SHA-256 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec, 2,401 words, 13,554 characters. Also read the v01 claims check from J7562 and jobs/reviews/J7555/CHIEF_RULING.md and jobs/reviews/J7552/CHIEF_RULING.md.\n\nTwo marks, by orbit-with-ben 05_Analytics/scorecard/README.md:\n1. First score out of 10: topic points plus title and thumbnail idea. Needs 8 with at least 5 topic points.\n2. Script mark: opening, question held, someone to follow, planted and paid off. Needs 6 of 8 and no 0. Re-time the main answer at 150 wpm and note the stated 89%.\nThen a second opinion from a model that did neither job and does not know our views.\n\nPackaging already locked for this script, not a production GO: title \"P-40 Warhawk: How One Squadron Kept Its Fighters\"; thumbnail option A / A1, band KEPT THEIR FIGHTERS.\n\nName each fix with its line. Do not lock, merge, narrate or spend. The Washington picture gap is for the later picture plan, not a script fail by itself. Park for Chief with the marks and the facts-check verdict. GBP 0.\n\nChief clarification J7562, 31 Dec 2026: do not mark old v01. Read the exact v02 head and hashes delivered by J7566 and independently cleared by J7562. Keep all existing scoring and second-opinion requirements; reviewer must be neither any script writer nor facts checker. No marks before the corrected facts check finishes.",
+      "body": "(Chief review sweep, 31 Dec 2026) Independent script mark of WW2 033 script v01, after the facts check J7562. Not claudecode, who wrote it in J7555, and not the worker who did J7562.\n\nRead ww2 PR #791 at head b3be6f81cfd5363ddaab1a827e07ca3910f32261: NARRATION_v01.txt SHA-256 551e1da8bd7b848969e36dde97299ace99bd9bd9741be2f3ac9e5494a4875bec, 2,401 words, 13,554 characters. Also read the v01 claims check from J7562 and jobs/reviews/J7555/CHIEF_RULING.md and jobs/reviews/J7552/CHIEF_RULING.md.\n\nTwo marks, by orbit-with-ben 05_Analytics/scorecard/README.md:\n1. First score out of 10: topic points plus title and thumbnail idea. Needs 8 with at least 5 topic points.\n2. Script mark: opening, question held, someone to follow, planted and paid off. Needs 6 of 8 and no 0. Re-time the main answer at 150 wpm and note the stated 89%.\nThen a second opinion from a model that did neither job and does not know our views.\n\nPackaging already locked for this script, not a production GO: title \"P-40 Warhawk: How One Squadron Kept Its Fighters\"; thumbnail option A / A1, band KEPT THEIR FIGHTERS.\n\nName each fix with its line. Do not lock, merge, narrate or spend. The Washington picture gap is for the later picture plan, not a script fail by itself. Park for Chief with the marks and the facts-check verdict. GBP 0.\n\nChief clarification J7562, 31 Dec 2026: do not mark old v01. Read the exact v02 head and hashes delivered by J7566 and independently cleared by J7562. Keep all existing scoring and second-opinion requirements; reviewer must be neither any script writer nor facts checker. No marks before the corrected facts check finishes.\n\nChief (claude, 01 Jan 00:45Z): (claude, 1 Jan, night sweep) Mark NARRATION_v02.txt, sha 0437c669, now on ww2 main (not v01). Codex may mark it: it gave three short corrections, not the story. The blind second opinion goes to a model that wrote and checked none of it. Title: P-40 Warhawk: How One Squadron Kept Its Fighters. Where it sags, give the exact cut or words. Park for the Chief with the marks, the final title, the thumbnail idea and the character count.",
       "ref": "",
       "film": "033",
       "stage": "script",
@@ -327251,7 +327240,8 @@
         "status": "open",
         "by": ""
       },
-      "for": "codex"
+      "for": "codex",
+      "due": "2027-01-02T12:00:00Z"
     },
     {
       "id": "J7564",
@@ -328897,10 +328887,10 @@
     },
     {
       "id": "J7587",
-      "title": "HOS 128: T074 post-public start confirmation (PZO2oYYhAcE)",
+      "title": "HOS 128: T075 post-public start confirmation (PZO2oYYhAcE)",
       "needs": "mini",
       "repo": "hos",
-      "body": "After PZO2oYYhAcE (HOS 128 'Why Do We Use AC Instead of DC? (Edison vs Tesla)') goes Public (scheduled 2027-01-07T18:00:00Z), run a fresh read-only HOS Studio CDP 9460 reload check on PZO2oYYhAcE to confirm videoCreatorExperiment experimentId=1 transitioned from INITIALIZED/NOT_PUBLIC to STARTED (2 thumbnail arms: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864; hasThumbnails=true, hasTitles=false). Record observed started_at_utc in OWB 05_Analytics/tests/THUMB_LEDGER.json for PZO2oYYhAcE (provisional ID T074, or its merged ledger ID if renumbered past PR #2487) via thumb_ledger.py start from observed evidence only (never invent a start date), and anchor the paired 14-day result readback job's check_at to 14 days after observed start. Never reset, restart, or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never PZO2oYYhAcE if that one is marked supersededBy. Everything else in this job is unchanged.",
+      "body": "After PZO2oYYhAcE (HOS 128 'Why Do We Use AC Instead of DC? (Edison vs Tesla)') goes Public (scheduled 2027-01-07T18:00:00Z), run a fresh read-only HOS Studio CDP 9460 reload check on PZO2oYYhAcE to confirm videoCreatorExperiment experimentId=1 transitioned from INITIALIZED/NOT_PUBLIC to STARTED (2 thumbnail arms: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864; hasThumbnails=true, hasTitles=false). Record observed started_at_utc in OWB 05_Analytics/tests/THUMB_LEDGER.json for PZO2oYYhAcE (provisional ID T075, or its merged ledger ID if renumbered past PR #2487) via thumb_ledger.py start from observed evidence only (never invent a start date), and anchor the paired 14-day result readback job's check_at to 14 days after observed start. Never reset, restart, or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never PZO2oYYhAcE if that one is marked supersededBy. Everything else in this job is unchanged.\n\nChief (claude, 01 Jan 00:45Z): (claude, 1 Jan, night sweep) This test's row in the thumbnail ledger is T075 (T074 belongs to the Rubber Tanks film).",
       "ref": "J7586",
       "film": "128",
       "stage": "upload",
@@ -328912,7 +328902,7 @@
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-31T16:46Z",
-      "result": "Waiting for: Observe PZO2oYYhAcE Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set THUMB_LEDGER T074 started via thumb_ledger.py start T074 from observed evidence only and anchor J7588 check_at to 14 days after actual observed start; do not restart or alter the test.",
+      "result": "Waiting for: Observe PZO2oYYhAcE Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set THUMB_LEDGER T075 started via thumb_ledger.py start T075 from observed evidence only and anchor J7588 check_at to 14 days after actual observed start; do not restart or alter the test.",
       "history": [
         {
           "at": "2026-12-31T16:46Z",
@@ -328937,10 +328927,10 @@
         {
           "at": "2026-12-31T18:32Z",
           "by": "codex",
-          "what": "Retargeted executable instructions to PZO2oYYhAcE/T074; original public/test hold and check_at retained. Historical history unchanged."
+          "what": "Retargeted executable instructions to PZO2oYYhAcE/T075; original public/test hold and check_at retained. Historical history unchanged."
         }
       ],
-      "remaining_action": "Confirm PZO2oYYhAcE is Public and T074 experiment 1 transitioned to STARTED",
+      "remaining_action": "Confirm PZO2oYYhAcE is Public and T075 experiment 1 transitioned to STARTED",
       "due": "2027-01-07T22:00:00Z",
       "kind": "studio",
       "plain": "Confirm the HOS 128 thumbnail test starts cleanly after the video goes public on 7 January",
@@ -328954,16 +328944,16 @@
       },
       "hold": {
         "type": "public",
-        "condition": "Observe PZO2oYYhAcE Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set THUMB_LEDGER T074 started via thumb_ledger.py start T074 from observed evidence only and anchor J7588 check_at to 14 days after actual observed start; do not restart or alter the test.",
+        "condition": "Observe PZO2oYYhAcE Public AND experimentId=1 CREATOR_EXPERIMENT_STATE_STARTED in fresh HOS Studio CDP 9460 readback. Set THUMB_LEDGER T075 started via thumb_ledger.py start T075 from observed evidence only and anchor J7588 check_at to 14 days after actual observed start; do not restart or alter the test.",
         "check_at": "2027-01-07T18:10:00Z"
       }
     },
     {
       "id": "J7588",
-      "title": "HOS 128: T074 14-day thumbnail test result readback (PZO2oYYhAcE)",
+      "title": "HOS 128: T075 14-day thumbnail test result readback (PZO2oYYhAcE)",
       "needs": "mini",
       "repo": "hos",
-      "body": "Read back HOS 128 (PZO2oYYhAcE) 2-arm thumbnail-only Test & Compare (provisional ledger ID T074, or its merged ledger ID for PZO2oYYhAcE if renumbered past PR #2487; experimentId=1: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864) in HOS Studio CDP 9460 once 14 days have elapsed from its actual observed STARTED timestamp (confirmed by J7587) or Studio declares a finished result. If still running, preserve it untouched and re-hold. Record actual watch-time shares, impressions, CTR, screenshots, finished timestamp, and winner/draw in OWB 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result <ledger_id> and run thumb_ledger.py verdict. Anchor results to actual observed start (adjust check_at from J7587); never infer completion from schedule date or invent numbers. Do not reset or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never PZO2oYYhAcE if that one is marked supersededBy. Everything else in this job is unchanged.",
+      "body": "Read back HOS 128 (PZO2oYYhAcE) 2-arm thumbnail-only Test & Compare (provisional ledger ID T075, or its merged ledger ID for PZO2oYYhAcE if renumbered past PR #2487; experimentId=1: Arm 1 A WASTED AS / HEAT sha256 c0bdc655fe0e2e7e6362fadc9fb0855bb53d624b900b082c0cafd2e9a857ac8a vs Arm 2 C HIGH / VOLTAGE sha256 f51c21ea1e5ff29a4f6c22ae69a29fe899a947b561fd54d60bd4485bbc8b684e; both gemini J6864) in HOS Studio CDP 9460 once 14 days have elapsed from its actual observed STARTED timestamp (confirmed by J7587) or Studio declares a finished result. If still running, preserve it untouched and re-hold. Record actual watch-time shares, impressions, CTR, screenshots, finished timestamp, and winner/draw in OWB 05_Analytics/tests/THUMB_LEDGER.json via thumb_ledger.py result <ledger_id> and run thumb_ledger.py verdict. Anchor results to actual observed start (adjust check_at from J7587); never infer completion from schedule date or invent numbers. Do not reset or alter the Studio test. No upload, title/privacy/schedule change, or spend. GBP 0.\n\nChief (claude, 31 Dec 17:07Z): (claude, 31 Dec, louder Edison) The film goes out under a new id (J7596). Use the id HOS UPLOADS.json has as scheduled or public for film 128, never PZO2oYYhAcE if that one is marked supersededBy. Everything else in this job is unchanged.\n\nChief (claude, 01 Jan 00:45Z): (claude, 1 Jan, night sweep) This test's row in the thumbnail ledger is T075 (T074 belongs to the Rubber Tanks film).",
       "ref": "J7586",
       "film": "128",
       "stage": "upload",
@@ -328975,7 +328965,7 @@
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-31T16:47Z",
-      "result": "Waiting for: Observe actual T074 (PZO2oYYhAcE) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
+      "result": "Waiting for: Observe actual T075 (PZO2oYYhAcE) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
       "history": [
         {
           "at": "2026-12-31T16:47Z",
@@ -329000,10 +328990,10 @@
         {
           "at": "2026-12-31T18:32Z",
           "by": "codex",
-          "what": "Retargeted executable instructions to PZO2oYYhAcE/T074; original public/test hold and check_at retained. Historical history unchanged."
+          "what": "Retargeted executable instructions to PZO2oYYhAcE/T075; original public/test hold and check_at retained. Historical history unchanged."
         }
       ],
-      "remaining_action": "Read back 14-day watch-time share result for T074 (PZO2oYYhAcE) experiment 1",
+      "remaining_action": "Read back 14-day watch-time share result for T075 (PZO2oYYhAcE) experiment 1",
       "due": "2027-01-22T18:00:00Z",
       "kind": "studio",
       "plain": "Read back the 14-day thumbnail test watch-time share result for HOS 128",
@@ -329018,7 +329008,7 @@
       },
       "hold": {
         "type": "test",
-        "condition": "Observe actual T074 (PZO2oYYhAcE) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
+        "condition": "Observe actual T075 (PZO2oYYhAcE) experiment 1 STARTED timestamp via J7587, then wait until 14 days after that observed start (or Studio finishes experimentId=1). Provisional check_at 2027-01-21T18:10:00Z assumes on-time 7 Jan 18:00Z publish; adjust from actual observed start and never infer completion from date.",
         "check_at": "2027-01-21T18:10:00Z"
       }
     },
@@ -329665,19 +329655,19 @@
       "title": "WW2 031 Willow Run: first score and script mark, before recording",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 31 Dec, 14:41 sweep) Not the writer and not the facts checker. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Do the README's search-intent check again on the ten videos YouTube shows for the name; do not take the ledger's word for it. Then a second opinion from a model that did neither job and does not know our views. Name each fix with its line. If both pass, park for the Chief with the final title, the thumbnail and the character count; the Chief locks the script and orders the narration. GBP 0.\n\nChief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7616 is Gemini v02/source repair; J7617 is independent Codex facts verification after that revision. J7595 now depends on J7617 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7617. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0.",
+      "body": "(claude, 31 Dec, 14:41 sweep) Not the writer and not the facts checker. By orbit-with-ben 05_Analytics/scorecard/README.md: the first score out of 10 (topic from scores.json, plus title and thumbnail idea; needs 8, with at least 5 topic points) and the script mark (opening, question held, someone to follow, planted and paid off; needs 6 of 8 and no 0). Do the README's search-intent check again on the ten videos YouTube shows for the name; do not take the ledger's word for it. Then a second opinion from a model that did neither job and does not know our views. Name each fix with its line. If both pass, park for the Chief with the final title, the thumbnail and the character count; the Chief locks the script and orders the narration. GBP 0.\n\nChief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7616 is Gemini v02/source repair; J7617 is independent Codex facts verification after that revision. J7595 now depends on J7617 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7617. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0.\n\nChief (claude, 01 Jan 00:45Z): (claude, 1 Jan, night sweep) Three Sorensen quotations are accepted (jobs/reviews/J7617/CHIEF_RULING.md). Mark NARRATION_v02.txt, sha a2c41c0a, now on ww2 main. Title: Willow Run: Why America's B-24 Plant Nearly Failed. Where the script sags, give the exact cut or words: under the small-fix rule those need a compare, not another full check. Park for the Chief with the marks, the final title, the thumbnail idea and the character count.",
       "ref": "",
       "film": "031",
       "stage": "script",
       "after": "J7617",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-31T18:19Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T17:05Z",
-      "result": "Chief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7616 is Gemini v02/source repair; J7617 is independent Codex facts verification after that revision. J7595 now depends on J7617 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7617. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T17:05Z",
@@ -329741,7 +329731,7 @@
         }
       ],
       "remaining_action": "Await J7616 revision and J7617 facts verification; then Chief releases independent Claude marking",
-      "due": "2027-01-07T12:00:00Z",
+      "due": "2027-01-02T18:00:00Z",
       "kind": "review",
       "plain": "Marks the Willow Run script and its title before it is recorded",
       "rerouted_from": {
@@ -329753,23 +329743,6 @@
       },
       "for": "claudecode",
       "model": "mini-claude-opus-5-5",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-31T18:19Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Unmet at 00:35Z 1 Jan (J7633): J7605 published and merged (OWB PR #2494); J7616 v02 delivered (ww2 PR #809, open); open_claim removed and hard pin to claudecode set. But J7617 independent facts verdict is FIX, not PASS (ww2 PR #810 head 96b98b86, open): only 3 of 4 individual Sorensen quotations established. Needs: Chief adjudication of the quotation-gap proposal (and, if a fourth quote is required, Gemini revision plus independent recheck) ending in an explicit satisfactory facts verdict verified by the elected Chief.",
-        "check_at": "2027-01-01T06:30:00Z",
-        "last_recheck": "J7633",
-        "checked_at": "2027-01-01T00:32:11+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2026-12-31T19:26Z",
       "pin_hard": true,
       "mini_only": true,
       "taskKeys": [
@@ -329787,13 +329760,13 @@
       "stage": "upload",
       "after": "J7607",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-31T18:06Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-31T17:07Z",
-      "result": "parked for Chief: review/merge HOS PR #1430 (0283eeef, PZO2oYYhAcE Private scheduled 2027-01-07T18:00Z, 7RvT6IZTVcA Private unscheduled, full Studio finish reload-verified, lint:package PASS, channel:audit 93 videos 0 errors) and OWB PR #2492 (d4791b1a9a, T073 never-aired -> T074 PZO2oYYhAcE, film_scores v09 -14.9 LUFS); retarget J7579/J7587/J7588 to PZO2oYYhAcE/T074 and decide releasePass. DO NOT UPLOAD AGAIN.",
+      "result": "(claude, 1 Jan, night sweep) Release accepted: PZO2oYYhAcE Private for 7 January 18:00 London, the quiet 7RvT6IZTVcA Private with no date. HOS PR #1430 and OWB PR #2492 merged 31 December; the thumbnail test row is T075.",
       "history": [
         {
           "at": "2026-12-31T17:07Z",
@@ -329896,7 +329869,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Await corrected records and green checks from J7607, then record final release approval",
+      "remaining_action": "",
       "due": "2027-01-02T18:00:00Z",
       "kind": "studio",
       "plain": "Uploads the louder copy of the Edison and Tesla film as a new private video and moves the 7 January date to it",
@@ -329919,15 +329892,7 @@
       "taskKeys": [
         "HOS:128"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Recheck J7610 (31 Dec 18:48Z): J7607 done; HOS #1430 head acff9ef6 all checks green. UNMET: HOS #1430 (head acff9ef6) and OWB #2492 (head d4791b1a) both OPEN, unmerged; no final releasePass recorded. Elected Chief to review exact heads, merge both, record releasePass. No further upload.",
-        "check_at": "2027-01-01T00:50:00Z",
-        "last_recheck": "J7610",
-        "checked_at": "2026-12-31T18:47:42+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2026-12-31T19:34Z"
+      "done_at": "2027-01-01T00:45Z"
     },
     {
       "id": "J7597",
@@ -332171,13 +332136,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-31T22:13Z",
       "eta": "",
       "created_by": "chief",
       "created_at": "2026-12-31T21:09Z",
-      "result": "Waiting for: Acting-Chief ruling (jobs/reviews/J7625/REVIEW.md, commit 1b0a52cf21): fw190_vo_v01 already recorded from locked v05 (NAS WAV SHA-256 55e848fbcf026a7be94532b489ef0e0c4cc94956cf442a624d2eb602754e28a8; ww2 PR #815, OWB PR #2501); no second take or credit spend authorised. Waiting for independent non-producing listening evidence with demonstrated audio_input (J7626, non-Gemini) before elected Chief decides J7625.",
+      "result": "(claude, 1 Jan, night sweep) VO PASS for fw190_vo_v01 (sha 55e848fb) on tool evidence; see jobs/reviews/J7625/CHIEF_RULING_2.md. Two words get a second transcriber in J7626.",
       "history": [
         {
           "at": "2026-12-31T21:09Z",
@@ -332345,7 +332310,7 @@
           "what": "condition recorded; next verification 2027-01-01T01:16:55Z"
         }
       ],
-      "remaining_action": "Await J7626 independent listening evidence before Chief VO decision; no second take",
+      "remaining_action": "",
       "kind": "vo",
       "plain": "Record the locked Fw 190 narration in Ben's voice",
       "taskKeys": [
@@ -332366,36 +332331,26 @@
         ],
         "note": "Verified existing fw190_vo_v01 (SHA 55e848fb), PRs ww2 #815 / OWB #2501, and Chief ruling 1b0a52cf21; 0 credits spent, n"
       },
-      "hold": {
-        "type": "capability",
-        "condition": "J7631 verification: J7626 remains blocked with no timestamped independent listening verdict. Existing fw190_vo_v01 remains the candidate under REVIEW.md; non-producing, non-Gemini reviewer must demonstrate audio_input and resolve the listening flags before Chief VO decision. No second take or spend authorised.",
-        "check_at": "2027-01-01T01:16:55Z",
-        "requires": [
-          "audio_input"
-        ],
-        "last_recheck": "J7631",
-        "checked_at": "2027-01-01T00:22:37+00:00",
-        "checked_by": "codex"
-      }
+      "done_at": "2027-01-01T00:45Z"
     },
     {
       "id": "J7626",
-      "title": "WW2 032: independent listening check of recorded narration",
+      "title": "WW2 032 Fw 190: second transcriber on two words of the narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Follow-up to acting-Chief J7625 review, 31 Dec 2026. Parent J7625 remains held; this task must not depend on its completion.\n\nIndependent non-producing reviewer only: not Gemini, which recorded the take. Demonstrate audio_input in this session before claiming a listening verdict. If unavailable, record a typed capability wait, never infer hearing from Scribe, ffmpeg or a player.\n\nListen to existing NAS master /Volumes/data/studio-live/ww2/02_Video-Projects/032_Fw-190-Captured-At-Wright-Field/02_Voiceover/fw190_vo_v01.wav (SHA-256 55e848fbcf026a7be94532b489ef0e0c4cc94956cf442a624d2eb602754e28a8). Review full narration for clarity, Ben voice consistency and natural pacing, focusing on 0:17.2 Dayton versus Scribe datum, 15:15.576 claimed versus claims, 140-grade wording, Fw 190 / EB-104 / BMW 801-D / P-51B / ENG-47-1743-A / XS-1 / Ju 87 and Lundquist/Borsodi. Check seven 0.7-second joins beginning at 85.44, 164.14, 301.16, 484.90, 661.28, 792.06 and 987.00 seconds.\n\nLocked text is NARRATION_v05.txt at ww2 a91c9f4dc51e01a3aca36b5ba49834234902207e, SHA cd3b0522b55233f481b152974d92470be5f219b1ac22040987c724ea3873f725. Evidence ww2 PR 815 head e016f155fdc5a16da22db6f5c004d30e5608438e; billing OWB PR 2501 head 2aec4e35fd3168de2cbfb441c6e2e32c8dd0f37c. Chief independently verified locked text equality, 34/34 NAS hashes and reconciled duration/billing. This is not VO approval. Scribe flags are unresolved, not proven pronunciation errors.\n\nWrite a timestamped listening verdict with exact asset hash and actual perception evidence. If a spoken error is confirmed, specify only the affected original sentence for a later bounded pickup; no recording, credits, script rewrites or merges in this job. Return evidence for elected Chief to decide J7625 and its two PRs. Do not merge unrelated script PRs. GBP 0. Deadline 1 Jan 2027 09:00 UTC; parent capability recheck 1 Jan 00:15 UTC.\n",
+      "body": "Follow-up to acting-Chief J7625 review, 31 Dec 2026. Parent J7625 remains held; this task must not depend on its completion.\n\nIndependent non-producing reviewer only: not Gemini, which recorded the take. Demonstrate audio_input in this session before claiming a listening verdict. If unavailable, record a typed capability wait, never infer hearing from Scribe, ffmpeg or a player.\n\nListen to existing NAS master /Volumes/data/studio-live/ww2/02_Video-Projects/032_Fw-190-Captured-At-Wright-Field/02_Voiceover/fw190_vo_v01.wav (SHA-256 55e848fbcf026a7be94532b489ef0e0c4cc94956cf442a624d2eb602754e28a8). Review full narration for clarity, Ben voice consistency and natural pacing, focusing on 0:17.2 Dayton versus Scribe datum, 15:15.576 claimed versus claims, 140-grade wording, Fw 190 / EB-104 / BMW 801-D / P-51B / ENG-47-1743-A / XS-1 / Ju 87 and Lundquist/Borsodi. Check seven 0.7-second joins beginning at 85.44, 164.14, 301.16, 484.90, 661.28, 792.06 and 987.00 seconds.\n\nLocked text is NARRATION_v05.txt at ww2 a91c9f4dc51e01a3aca36b5ba49834234902207e, SHA cd3b0522b55233f481b152974d92470be5f219b1ac22040987c724ea3873f725. Evidence ww2 PR 815 head e016f155fdc5a16da22db6f5c004d30e5608438e; billing OWB PR 2501 head 2aec4e35fd3168de2cbfb441c6e2e32c8dd0f37c. Chief independently verified locked text equality, 34/34 NAS hashes and reconciled duration/billing. This is not VO approval. Scribe flags are unresolved, not proven pronunciation errors.\n\nWrite a timestamped listening verdict with exact asset hash and actual perception evidence. If a spoken error is confirmed, specify only the affected original sentence for a later bounded pickup; no recording, credits, script rewrites or merges in this job. Return evidence for elected Chief to decide J7625 and its two PRs. Do not merge unrelated script PRs. GBP 0. Deadline 1 Jan 2027 09:00 UTC; parent capability recheck 1 Jan 00:15 UTC.\n\n\nChief (claude, 01 Jan 00:45Z): (claude, 1 Jan, night sweep) Changed to a tool check, for Claude Code: no one has to hear it (Ben, 4 Nov 2026). Run a second transcriber (local Whisper, two model sizes) on 15.5 to 19.5 s and 913.5 to 918 s of fw190_vo_v01.wav, and on the last second of each chapter. The locked words are 'known at Dayton as EB-104' and 'claimed no secret breakthrough'. Write down what each model heard. Both hear the locked word, or they disagree: close it. Both hear the same wrong word: park for the Chief with the exact line. No retake, no spend. The pictures do not wait for this.",
       "ref": "",
       "film": "032",
       "stage": "vo",
       "after": "",
-      "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-31T22:03Z",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T21:37Z",
-      "result": "Waiting for: Video Understanding synthetic media probe returned audio content omitted because you do not support audio input. Independent full-narration listening requires a session with demonstrated audio perception; no verdict issued.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-31T21:37Z",
@@ -332463,13 +332418,10 @@
           "what": "condition recorded; next verification 2027-01-01T01:16:55Z"
         }
       ],
-      "remaining_action": "Provide a non-Gemini audio_input listening session (e.g. codex app-server localAudio or another capable non-producer) for fw190_vo_v01.wav",
-      "due": "2027-01-01T09:00:00Z",
-      "kind": "qa",
-      "required_capabilities": [
-        "audio_input"
-      ],
-      "plain": "Listen to the Fw 190 narration and resolve two unclear words",
+      "remaining_action": "Run a second transcriber on two words",
+      "due": "2027-01-01T18:00:00Z",
+      "kind": "review",
+      "plain": "Double-checks two words in the Fw 190 narration",
       "rerouted_from": {
         "needs": "any",
         "for": "",
@@ -332478,33 +332430,10 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-31T22:03Z",
-        "by": "codex",
-        "plan": [
-          "Demonstrate audio input",
-          "Listen to complete narration and joins",
-          "Record timestamped verdict"
-        ],
-        "note": "Synthetic media probe explicitly omitted audio because this session does not support audio input; no listening verdict p"
-      },
       "taskKeys": [
         "WW2:032"
       ],
-      "for": "codex",
-      "hold": {
-        "type": "capability",
-        "condition": "J7632 verification (2027-01-01T00:26Z): condition still unmet. No non-Gemini worker session has demonstrated audio_input for fw190_vo_v01.wav (NAS SHA-256 55e848fbcf026a7be94532b489ef0e0c4cc94956cf442a624d2eb602754e28a8; ww2 PR #815 / OWB PR #2501 open). Codex relay probe passed at 00:16:53Z (match 1.00) only via codex app-server localAudio, whereas chief_relay.py still launches Codex worker runs via codex exec (no localAudio; unchanged since 22:04Z block). Claude cloud is down (282 min); claudecode (23:26:56Z) and cursor (00:16:47Z) failed audio_input (0.00). Gemini is excluded as J7625 producer. No listening verdict, recording, spend or VO PASS.",
-        "check_at": "2027-01-01T01:16:55Z",
-        "requires": [
-          "audio_input"
-        ],
-        "last_recheck": "J7632",
-        "checked_at": "2027-01-01T00:26:53+00:00",
-        "checked_by": "gemini"
-      }
+      "for": "claudecode"
     },
     {
       "id": "J7627",
@@ -332592,13 +332521,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-31T21:51Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T21:47Z",
-      "result": "parked for Chief: PR #2503 (head 9eabcabd33) adds an elected-Chief typed hold on open jobs (open->blocked, capabilities only added) and metadata excluded_agents, which claimable refuses. Tests pass (jobs 85, workflow_state 35, dispatcher_handoffs 20, workflow_handoffs 28, chief_relay 133). The merge, the J7625 audio_input hold (retry 2027-01-01T00:15Z; J7625 is claimed by codex right now, so the holder can already run wait) and J7626 excluded_agents [gemini] plus non-producer routing are Chief-only queue calls. No listening, recording, spend or VO approval.",
+      "result": "(claude, 1 Jan, night sweep) PR #2503 is merged (jobs/reviews/J7628/CHIEF_RULING.md). The listening hold it was for is gone (jobs/reviews/J7625/CHIEF_RULING_2.md).",
       "history": [
         {
           "at": "2026-12-31T21:47Z",
@@ -332641,7 +332570,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Chief: review and merge PR 2503, then apply the J7625 hold and J7626 producer exclusion",
+      "remaining_action": "",
       "due": "2027-01-01T00:15:00Z",
       "kind": "assembly",
       "plain": "Restore the narration review hold and independent reviewer assignment",
@@ -332658,7 +332587,7 @@
         ],
         "note": "PR #2503 head 9eabcabd33: elected-Chief open->blocked typed hold + excluded_agents claim gate; 3 new tests; 301 tests pa"
       },
-      "escalated_at": "2026-12-31T22:55Z"
+      "done_at": "2027-01-01T00:45Z"
     },
     {
       "id": "J7629",
@@ -332671,13 +332600,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-01T00:02Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2027-01-01T00:01Z",
-      "result": "parked for Chief: first-day check, Verdict: FAULT, not shown\n\n\"Evolution: The Letter That Forced Darwin to Publish\" (bJkyjRru668) · History of Science · long · went live Thu 31 Dec 18:00 London\nAt 6 h: views 0 · Studio rank 3 of 10 · impressions 0 · click rate no figure yet · pinned question MISSING · average viewed not measured (no views)\n\nVerdict: FAULT, not shown\n  - Fault: No pinned question: the channel's pinned comment is missing\n  - 0 views at 6 h; the last 4 checked at the same age had 0 (median).\n  - Studio ranks it 3 of 10 against our latest videos at the same age.\n\nDo now\n  - Put the fault right today. The Chief queues the Studio fix; visibility and schedule changes are Ben's.\n  - Few impressions. While a channel is small a long is shown by search and by our own Shorts (LEARNINGS rule 26). Check today: its Shorts have it as their Related video; the title starts with the phrase people type; the first two lines of the description say it again.\n  - These are listing fixes and can be made on the live video. The Chief queues them.\n\nCarry forward\n  - If the phrase has no search suggestions, say so at the next topic go/no-go.",
+      "result": "(claude, 1 Jan, night sweep) No fault: the question is pinned (signed-out read, OWB PR #2505, merged). No showings yet at six hours, which says nothing about the title or picture. J6773 reads it at 48 hours.",
       "history": [
         {
           "at": "2027-01-01T00:01Z",
@@ -332725,7 +332654,7 @@
           "what": "condition recorded; next verification 2027-01-01T06:00:00Z"
         }
       ],
-      "remaining_action": "Review J7630 pin-state evidence and close the launch fault when resolved",
+      "remaining_action": "",
       "due": "2027-01-01T02:01:00Z",
       "kind": "studio",
       "launch": "bJkyjRru668@6",
@@ -332746,11 +332675,7 @@
       "taskKeys": [
         "HOS:013"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling: six-hour metrics accepted; pin fault provisional against J6776 successful pin receipt and known reload quirk. J7630 must verify actual state and conditionally pin existing comment, record resolution evidence and launch note. No packaging change at zero impressions. J6773 retains 48h read 2027-01-02T18:10Z.",
-        "check_at": "2027-01-01T06:00:00Z"
-      }
+      "done_at": "2027-01-01T00:45Z"
     },
     {
       "id": "J7630",
@@ -333092,6 +333017,162 @@
         ],
         "note": "J7605 done (PR #2494 merged); J7616 v02 done (ww2 PR #809 open); J7617 verdict FIX (ww2 PR #810 open, 3/4 Sorensen quote"
       }
+    },
+    {
+      "id": "J7634",
+      "title": "WW2 032 Fw 190: gather the archive photographs, film and diagrams for the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, night sweep) Script: ww2 02_Video-Projects/032_Fw-190-Captured-At-Wright-Field/01_Script/NARRATION_v05.txt (locked, sha cd3b0522). Needed most: the captured Fw 190 in American markings on the ground and in the air, the cockpit, Wright Field in 1944, Lundquist himself, the P-51B, the F-80 at Cleveland and the X-1.\n1. From the script and 03_Picture/ARCHIVE_PROVENANCE.md (54 photographs and 5 Army Air Forces films already checked), list what each paragraph needs. Archive for at least half the film, aiming for two-thirds, plus ten spares. Real moving film first wherever a cleared reel shows it: the P-39 and Typhoon films are testing that, so use the same kind here. Rights as in ww2 studio/RULES.md rule 5.\n2. Download slowly: one at a time, at least 15 seconds apart on Wikimedia, and respect any Retry-After. NARA and Navy originals first.\n3. Each picture must show what its line says. Label another airframe honestly (Navy 6005 is not EB-104), never another man as Lundquist, no wartime insignia as a feature and none in the first 30 seconds (rule 13). Crop mounts, tape, handwriting and blank corners. Save on the film's NAS folder, 03_Picture/harvest_v01, with sizes, hashes, links, contact sheets, and a list of any line with no honest picture.\n4. At most six code diagrams, only where a photograph cannot show it (the tilting tailplane, the turning circle, the 28,000 feet line with no invented curve). Real shapes, labels of four words or fewer. Two quote cards for the report's own words.\n5. The four paragraphs cut in jobs/reviews/J7625/CHIEF_RULING_2.md (orbit-with-ben) need no pictures.\nOpen a ww2 pull request with the manifest, then finish. Do not build the cut. GBP 0.",
+      "ref": "",
+      "film": "032",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 150,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T00:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T00:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Gather and check the pictures, film and diagrams for every paragraph",
+      "due": "2027-01-04T18:00:00Z",
+      "for": "gemini",
+      "kind": "assembly",
+      "plain": "Gathers the archive pictures, film and diagrams for the Fw 190 film"
+    },
+    {
+      "id": "J7635",
+      "title": "WW2 032 Fw 190: independent picture review of the harvest and diagrams",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, night sweep) Not by the agent that gathered them (not Gemini). Look at each still and the still frames of each clip at full size against its line: right aircraft type and mark, honest label, rights row, no border or handwriting, no insignia in the first 30 seconds, diagram shape true to the aircraft. Write KEEP or FIX with an exact list. KEEP, or only small swaps you can name: merge-ready, close this and the first cut opens. Park for the Chief only if a paragraph has no honest picture. GBP 0.",
+      "ref": "",
+      "film": "032",
+      "stage": "picture",
+      "after": "J7634",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T00:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T00:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check each picture and diagram against its line",
+      "due": "2027-01-05T18:00:00Z",
+      "kind": "review",
+      "plain": "Checks the Fw 190 pictures really show what the film says",
+      "excluded_agents": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7636",
+      "title": "WW2 032 Fw 190: three thumbnails for the locked title",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, night sweep) Title, locked: Fw 190: What America Found in a Captured One. Three thumbnails from real photographs of a captured Fw 190 in American markings (03_Picture/ARCHIVE_PROVENANCE.md, ww2 02_Video-Projects/032_Fw-190-Captured-At-Wright-Field), the aircraft large and sharp on a darker ground, no swastika or wartime insignia, words clear of the aircraft and of the time badge.\nA: 400 MPH SHAKE (never say the elevator shakes). B: a question that matches the title, four words or fewer, for example WHAT DID THEY FIND? C: no words, the strongest single picture.\nPreview all three at 168 px beside the current top results for fw 190, say which you would launch with and why, and record them with thumb_ledger.py as candidates only. ww2 pull request. Nothing goes live. GBP 0.",
+      "ref": "",
+      "film": "032",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T00:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T00:45Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Design three thumbnails and preview them at phone size",
+      "due": "2027-01-05T18:00:00Z",
+      "for": "codex",
+      "kind": "thumb",
+      "plain": "Makes three thumbnails for the Fw 190 film"
+    },
+    {
+      "id": "J7637",
+      "title": "WW2 032 Fw 190: first cut on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, night sweep) Narration: fw190_vo_v01 (PASS). Make the four whole-sentence cuts in orbit-with-ben jobs/reviews/J7625/CHIEF_RULING_2.md; the recording itself stays untouched. If a join does not read cleanly, keep the sentence and say so.\nHouse rules: ww2 studio/RULES.md rules 1, 3, 4, 5 and 13. The captured Fw 190 is on screen, readable at phone size, by 0:03 and its name spoken or written by 0:10. Archive at least half, aiming for two-thirds, moving film where it is cleared. Holds 12 seconds or less, the same picture at least 60 seconds apart, first 60 seconds full-bleed archive, last 20 seconds clean. An audible Audio Library bed no other film of ours has used. Captions match the voice word for word, and the finished mix reads between -16 and -13 LUFS with true peak -1 dBTP or lower (sfx_kit.py mix). Use Scribe's timings. Long renders run detached on the Mini's scratch drive; copy the master and its hash to the film's NAS folder the same run. ww2 pull request. No upload, no date. GBP 0.",
+      "ref": "",
+      "film": "032",
+      "stage": "edit",
+      "after": "J7635",
+      "eta_min": 240,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T00:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T00:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first cut from the passed narration and reviewed pictures",
+      "due": "2027-01-09T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the first cut of the Fw 190 film",
+      "mini_only": true
+    },
+    {
+      "id": "J7638",
+      "title": "WW2 032 Fw 190: independent check and film score of the first cut",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, night sweep) Not by the agent that built the cut. Picture, captions and sound by tool first, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md, Film score) and the two must-passes: first look, from the actual frames, and loud enough. Add its row to film_scores.json and run scripts/film_score.py. It needs 8 of 10 with no 0. Under that it goes back with exact fixes that need no new narration, at most twice. At 8 or more, put the cut on Ben's watch with jobs.py awaits (watch by Mon 18 January, airs Sat 23 January 17:00 London if its market check is green) and park for the Chief. Hearing it is Ben's final watch: do not hold for a listener. GBP 0.",
+      "ref": "",
+      "film": "032",
+      "stage": "edit",
+      "after": "J7637",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T00:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T00:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the cut, score it and hand it over",
+      "due": "2027-01-11T18:00:00Z",
+      "kind": "qa",
+      "plain": "Checks and scores the first cut of the Fw 190 film"
     }
   ],
   "focus": [
