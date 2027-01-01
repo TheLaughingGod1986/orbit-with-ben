@@ -343779,9 +343779,14 @@
           "at": "2027-01-01T22:02Z",
           "by": "codex",
           "what": "remaining action: FIX: v03 not locked. J7776 revises; J7777 independently verifies facts/scores before exact-version Chief lock. Prior Gemini mark advisory: writer conflict (8291245531)."
+        },
+        {
+          "at": "2027-01-01T22:03Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T10:00:00Z"
         }
       ],
-      "remaining_action": "FIX: v03 not locked. J7776 revises; J7777 independently verifies facts/scores before exact-version Chief lock. Prior Gemini mark advisory: writer conflict (8291245531).",
+      "remaining_action": "J7776 revision then J7777 independent gates; Chief exact-version lock before any recording. No Ben action.",
       "due": "2027-01-06T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -343801,7 +343806,12 @@
       },
       "taskKeys": [
         "WW2:035"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "FIX ruling 2027-01-01: v03 SHA 613d7562 is not locked. Await J7776 v04 and J7777 independent facts, first score, script mark and blind read; then elected Chief locks exact hash. Gemini v01 writer conflict reported by owner thread 8291245531 prevents relying on prior 7/8 as independent approval.",
+        "check_at": "2027-01-02T10:00:00Z"
+      }
     },
     {
       "id": "J7754",
