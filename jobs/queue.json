@@ -337364,14 +337364,19 @@
           "at": "2027-01-01T07:15Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Completed 1 Jan 2027 archive (owb+hos) and closed Dec 2026 reach scrape (OWB 56 videos / HOS 37 videos, 0 errors)"
+        },
+        {
+          "at": "2027-01-01T07:15Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Rebuilt data.json & dashboard.html (138 OWB + 56 HOS videos with 2027-01-01 Studio readAt); validated archives and closed Dec 2026 reach"
         }
       ],
-      "remaining_action": "Rebuilding analytics report (analytics-report.ts) in clean worktree",
+      "remaining_action": "Committing 8 analytics files to main from clean worktree and publishing tracker",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
         "at": "2027-01-01T07:15Z",
         "by": "gemini",
@@ -337382,7 +337387,7 @@
           "Commit and push analytics files",
           "Post report and finish job"
         ],
-        "note": "Completed 1 Jan 2027 archive (owb+hos) and closed Dec 2026 reach scrape (OWB 56 videos / HOS 37 videos, 0 errors)"
+        "note": "Rebuilt data.json & dashboard.html (138 OWB + 56 HOS videos with 2027-01-01 Studio readAt); validated archives and close"
       }
     }
   ],
