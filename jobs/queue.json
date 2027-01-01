@@ -336374,9 +336374,9 @@
       "stage": "edit",
       "after": "J7667",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-01T07:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
@@ -336411,6 +336411,11 @@
           "at": "2027-01-01T08:04Z",
           "by": "codex",
           "what": "excluded agents: claudecode, codex"
+        },
+        {
+          "at": "2027-01-01T08:05Z",
+          "by": "codex",
+          "what": "rerouted to gemini on gemini-argon: Chief ruling 1 Jan: independence block upheld; no QA or score exists yet. claudecode built J7667 and codex participated in its build history; both excluded. Gemini did harvest and bed auditions but did not assemble the cut: perform fresh independent finished-cut checks, do not reuse those auditions as cut approval. Review exact master 11caf1db947f405a3d8de5d9ecbff1c081ae4cb37198c68e722c969fb39a9c9a using ww2 PR 846 head f852e2e2 and 031/07_Edit/J7667/HANDOFF.md v03. Prioritise 93 fallback shots/38 assets, blank F4 sky windows, bed audibility; verify captions, decode, timing, actual-frame opening and loudness. Record five-check film score: at least 8/10 with no zero and both must-passes. Below bar return exact no-new-VO fixes (at most two rounds); above bar prepare hash-verified Ben watch via awaits, parts shops listening note, and Chief date decision. No upload or date authorised. Dependency J7667 complete; ready now, no external wait. GBP 0."
         }
       ],
       "remaining_action": "Gemini: independently check the exact first cut, score it, resolve fallback pictures and bed level, then return fixes or prepare Ben watch.",
@@ -336436,7 +336441,9 @@
       "excluded_agents": [
         "claudecode",
         "codex"
-      ]
+      ],
+      "for": "gemini",
+      "model": "gemini-argon"
     },
     {
       "id": "J7669",
