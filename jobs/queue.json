@@ -1,5 +1,5 @@
 {
-  "next_id": 7651,
+  "next_id": 7652,
   "jobs": [
     {
       "id": "J0886",
@@ -334513,6 +334513,35 @@
       ],
       "remaining_action": "Repair F2 profile, film in/out intervals, C33 spacing and cut01 crossfade word times",
       "kind": "chart"
+    },
+    {
+      "id": "J7651",
+      "title": "WW2 032: repair remaining picture allocation and timing defects",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief codex ruling on J7646, 1 Jan 2027: uphold FIX. Repair only WW2 032 remaining picture/allocation/timing defects. Inputs: PR 824 head acfb5ab0eb5db184f89a54c55a0377c72b6895a9, PR 827 head d9d0f8fd5950ede2c9c41f033cd0d7e5c63b7754, PR 821 head 86ecba9118ac781dbeff34c7e04fbbb04cfbca2c. Keep originals, source hashes and prior versions; make a new repaired version and PR. No spend, generation, new narration, uploads or dates.\n\n1. CODE_02/03: resolve reviewer F2 profile concern by matching the existing sourced NHHC 80-G-225140 reference, with side-by-side source and render evidence. Prefer a truthful archive-photo annotation if an accurate schematic cannot be achieved. Do not blindly implement an anatomical assertion from a reviewer; demonstrate source correspondence. Preserve correct labels and repair acceptance F1/F3-F9. N04 thin edge may be trimmed in framing.\n2. Exclude reel F1 entirely from this cut: rights remain unresolved; no rights clearance granted. Replace its allocated beats with existing cleared stills/diagrams honestly matching the locked narration. No new archive search needed. F2 permitted candidate envelope 0 <= t < 288 s, Wright Field B-29 context P06 only. F3 candidate envelopes [431.5,439.0) CF30 and [451.0,519.0) CF111 only, general combat context, never EB-104 or Lundquist. These are reviewer-measured bounds, not blanket frame clearance: trim inward and inspect exact chosen in/out frames. No cards, other aircraft mislabels, prohibited opening insignia, uncleared reel sections or source audio/music.\n3. Deliver per-shot source asset/repeat-group ID, source in/out, output in/out, paragraph, crop and speed. Use actual selected cut word timings, not uncut estimates. Replace C33 consecutive P63/P64 use; check every continuous static hold <=12s and every repeat >=60s by canonical ID. Archive photos must carry >=50% of actual output seconds (aim 2/3); calculate photos and moving archive separately, not paragraph-count ratio. First 60s full-bleed archive. Prove opening captured Fw190 by 0:03, name by 0:10 and no prohibited insignia before 0:30.\n4. Correct cut01 metadata non-destructively: subtract cumulative 20ms overlaps from retained-word times after each passed join, derive exact join start/end from sample arithmetic, and label EDL timestamp semantics. Keep audio hash unchanged. Test boundary words, monotonicity, 2422-word order and output duration 1063.38s; no listening claim. Coordinate with existing J7649 (PR825/v02 independent narration assessment): do not duplicate its pickup/review work or silently revert to v01. Prepare allocations now against corrected cut01, explicitly provisional; if v02 is approved, rebase four approved sentence cuts using the v02 splice map/word timings and recompute every output timing before completion. If J7649 unresolved when all independent preparation is done, typed dependency wait naming J7649 with a concrete UTC recheck.\n\nReturn exact hashes and source references, source/render comparison, machine-readable timing audit and NAS verified copies for an independent reviewer. No stage PASS by producer. J7637 stays held until independent recheck and elected-Chief acceptance. Use existing authorized local music only if needed; do not fetch music.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-01T02:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T02:10Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair the profile, allocate cleared footage and verify shot timing",
+      "kind": "assembly",
+      "plain": "Fixes the remaining aircraft pictures and shot timings before the first cut"
     }
   ],
   "focus": [
