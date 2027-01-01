@@ -347242,13 +347242,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2027-01-01T23:23Z",
-      "eta": "2027-01-02T01:23Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2027-01-01T23:23Z",
-      "result": "",
+      "result": "Waiting for: vidIQ keyword research for 'u-505' shows top markets (US/UK/CA/AU/IE/NZ in top three) or a country-scoped US monthly volume of 3,000+; on 1 Jan 2027 ~23:18 UTC (J7790, gemini) and 23:22 UTC (J7793, claudecode) Chrome 9223 vidIQ web (free plan, 252/270 credits) showed 11,808 unscoped with no top markets and no country selector, and 1 Jan J4776 recorded topMarkets 'none'",
       "history": [
         {
           "at": "2027-01-01T23:23Z",
@@ -347259,9 +347259,19 @@
           "at": "2027-01-01T23:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T23:23Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: vidIQ keyword research for 'u-505' shows top markets (US/UK/CA/AU/IE/NZ in top three) or a country-scoped US monthly volume of 3,000+; on 1 Jan 2027 ~23:18 UTC (J7790, gemini) and 23:22 UTC (J7793, claudecode) Chrome 9223 vidIQ web (free plan, 252/270 credits) showed 11,808 unscoped with no top markets and no country selector, and 1 Jan J4776 recorded topMarkets 'none'"
+        },
+        {
+          "at": "2027-01-01T23:23Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-04T09:00:00Z"
         }
       ],
-      "remaining_action": "Recheck vidIQ audience markets for 'u-505' (cloud vidIQ MCP or Chrome 9223) on 4 Jan 2027",
+      "remaining_action": "Recheck vidIQ audience markets for 'u-505' (cloud vidIQ MCP or Chrome 9223)",
       "due": "2027-01-05T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -347273,6 +347283,11 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "vidIQ keyword research for 'u-505' shows top markets (US/UK/CA/AU/IE/NZ in top three) or a country-scoped US monthly volume of 3,000+; on 1 Jan 2027 ~23:18 UTC (J7790, gemini) and 23:22 UTC (J7793, claudecode) Chrome 9223 vidIQ web (free plan, 252/270 credits) showed 11,808 unscoped with no top markets and no country selector, and 1 Jan J4776 recorded topMarkets 'none'",
+        "check_at": "2027-01-04T09:00:00Z"
       }
     }
   ],
