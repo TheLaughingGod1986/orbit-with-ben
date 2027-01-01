@@ -101,7 +101,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7637 | mini | open (after J7663) | – | – | 032 edit · assembly · WW2 032 Fw 190: first cut on the passed narration |  |
 | J7638 | mini | open (after J7637) | – | – | 032 edit · qa · WW2 032 Fw 190: independent check and film score of the first cut |  |
-| J7652 | mini | claimed | gemini | 2027-01-01T05:46Z | 032 picture · for gemini · review · `cursor-claude-opus-5-5` · WW2 032: independently verify final repair and shot allocation |  |
 | J7663 | mini | open (after J7652) | – | – | 032 picture · for gemini · assembly · WW2 032 Fw 190: find more cleared moving film |  |
 | J7664 | mini | open (after J7663) | – | – | 031 picture · for gemini · assembly · WW2 031 Willow Run: gather the archive photographs, film and diagrams for the locked script |  |
 | J7665 | mini | open (after J7664) | – | – | 031 picture · review · WW2 031 Willow Run: independent picture review of the harvest and diagrams |  |
