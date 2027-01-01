@@ -327253,9 +327253,14 @@
           "at": "2027-01-01T00:52Z",
           "by": "codex",
           "what": "blocked: parked for Chief: primary review delivered in ww2 PR 817; required blind Grok opinion rejected by automatic approval review because private-script disclosure lacks destination-specific authorization. Resolve approval and audience qualification before lock."
+        },
+        {
+          "at": "2027-01-01T01:26Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-04T12:00:00Z"
         }
       ],
-      "remaining_action": "Chief to resolve blind-reader authorization and audience evidence, then consider the marks and cuts",
+      "remaining_action": "Resolve disclosure approval, obtain blind opinion and J7642 audience evidence, then compare the bounded revision",
       "kind": "review",
       "plain": "Mark the P-40 script after the facts check",
       "rerouted_from": {
@@ -327281,7 +327286,12 @@
       },
       "taskKeys": [
         "WW2:033"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief codex ruling: incomplete review, no lock or VO. Accept provisional script 8/8 and arithmetic first score 10/10 from WW2 PR817; v02 hash 0437c669, 2399 words, 13554 characters, L69 answer 88.66%. Four tightening edits are the next bounded revision after blind reading. Earlier audience ruling preserved; verify its US-volume interpretation through J7642 (due Jan 1 12:00 UTC). Required blind opinion still missing: automatic approval review rejected private-script disclosure to Grok. Obtain explicit authorization for only NARRATION_v02.txt to Grok 4.7 via Cursor CLI, without marks/views/context, and applicable approval before execution; no alternate-route bypass. J7642 completion alone cannot release this hold. Exact ruling committed locally in jobs/reviews/J7563/CHIEF_FOLLOWUP.md on codex/J7563-chief-ruling. Retry checks for real approval/evidence only; elapsed time is not approval.",
+        "check_at": "2027-01-04T12:00:00Z"
+      }
     },
     {
       "id": "J7564",
