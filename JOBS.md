@@ -84,7 +84,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7514 | mini | blocked | gemini | – | 011 upload · studio · HOS 011: T070 14-day thumbnail test result read |  |
 | J7529 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7531 | mini | blocked | – | – | 019 upload · studio · WW2 019 P-38: fresh rival check, then set it for Saturday 9 January |  |
-| J7540 | mini | claimed | claudecode | 2027-01-01T08:36Z | review · FOH February round: 90-day popular-video counts for five subjects |  |
+| J7540 | mini | blocked | claudecode | – | review · FOH February round: 90-day popular-video counts for five subjects |  |
 | J7571 | mini | blocked | codex | – | 137 upload · studio · HOS 137 public launch: post and pin approved question |  |
 | J7572 | mini | blocked | codex | – | 137 upload · studio · HOS 137 thumbnail-only test 14-day readback |  |
 | J7573 | mini | blocked | codex | – | 137 upload · facts · HOS 137 seven-day launch lane check |  |
