@@ -122,6 +122,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7765 | mini | blocked | gemini | – | 038 script · for gemini · review · WW2 038 B-17 tail gunner: first score and script mark, before recording |  |
 | J7767 | mini | open (after J7702) | – | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
 | J7773 | mini | open | – | – | 037 script · for claudecode · script · WW2 037: rewrite the Hellcat story after facts STOP and reader fixes |  |
+| J7774 | mini | open (after J7773) | – | – | 037 sources · for gemini · facts · WW2 037: independently verify the rewritten Hellcat script |  |
 
 Recently finished:
 
