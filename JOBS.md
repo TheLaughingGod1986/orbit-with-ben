@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7733 | any | open | – | – | 040 sources · facts · WW2 040 B-26 Marauder at IJmuiden: check the true story, sources and photographs |  |
 | J7734 | mini | claimed | gemini | 2027-01-01T15:21Z | 032 upload · studio · WW2 032 and 031: move the Private dates to Thursday 14 and Thursday 21 January |  |
 | J7735 | cloud | open | – | – | review · Field Order History: second February subject search (seven films, 13 to 27 February) |  |
+| J7736 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 
 Recently finished:
 
