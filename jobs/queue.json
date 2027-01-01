@@ -339379,18 +339379,23 @@
           "at": "2027-01-01T10:06Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Downloaded 5 reels and 18 candidate photos to NAS with SHA-256; visually verified 15 16:9 crops (fixing G03 bottom border; G05/G07/G08 rejected on inspection; G18 tail-free crop confirmed zero swastika)."
+        },
+        {
+          "at": "2027-01-01T10:10Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Opened WW2 PR #853 (ad24a376) with COVERAGE_ORDERED_J7699_v03.json, GAPS_J7699_v03.md, J7699_SEARCH_PROVENANCE_v03.md, J7699_NAS_MANIFEST.json, and updated status.json; 84.03% archive (81.57% photo-only), 3.780s residual GAP (P23) with neighbour proposal."
         }
       ],
-      "remaining_action": "Tightening G03 crop, writing ordered plan v03, provenance/report, NAS SHA256SUMS, and opening ww2 PR",
+      "remaining_action": "Complete: WW2 PR #853 opened and ready for Chief review",
       "due": "2027-01-04T18:00:00Z",
       "for": "gemini",
       "kind": "image",
       "plain": "Finds the last missing pictures for the P-40 film",
       "mini_only": true,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2027-01-01T10:06Z",
+        "at": "2027-01-01T10:10Z",
         "by": "gemini",
         "plan": [
           "Inspect v02 plan and 181s gaps",
@@ -339399,7 +339404,7 @@
           "Download media to NAS with hashes",
           "Write v03 plan, provenance, and open ww2 PR"
         ],
-        "note": "Downloaded 5 reels and 18 candidate photos to NAS with SHA-256; visually verified 15 16:9 crops (fixing G03 bottom borde"
+        "note": "Opened WW2 PR #853 (ad24a376) with COVERAGE_ORDERED_J7699_v03.json, GAPS_J7699_v03.md, J7699_SEARCH_PROVENANCE_v03.md, J"
       },
       "taskKeys": [
         "WW2:033"
