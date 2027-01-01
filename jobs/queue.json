@@ -335929,10 +335929,10 @@
       "stage": "picture",
       "after": "J7663",
       "eta_min": 180,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T06:11Z",
+      "eta": "2027-01-01T09:11Z",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
       "result": "",
@@ -336001,6 +336001,11 @@
           "at": "2027-01-01T05:49Z",
           "by": "gemini",
           "what": "released: Detached film harvest still running in tmux session J7664-films (log /tmp/J7664-films.log, done marker /tmp/J7664-films.done, output /tmp/J7664_films; F1 ~62/89.6 MB at 05:49Z, F1-F4 total 457 MB; do NOT start a second copy). Completed on NAS studio-live/ww2/02_Video-Projects/031_Willow-Run-B-24-Bomber-Factory/03_Picture/harvest_v01 and worktree /tmp/ww2_J7664 (branch gemini/J7664-willow-run-harvest): retried L21/L26/L29 + added clean USAAF/OWI P-40 L34 (fsa.8e00476) replacing China-theatre N06 on P10; excluded N03 (1946 Abrams Aerial Survey watermark + NOT FOR DISTRIBUTION); refined manual overrides & percentile rebate trim in crop_harvest_v01.py removing all Form 114 mounts, report margins, negative numbers/notches, stamps and blank corners; visually verified all 4 rebuilt cropped contact sheets and all 6 code graphics (logged in HARVEST_v01_EYECHECK.md); fixed all 4 repeat-spacing violations in build_manifests_v01.py (56 active stills: 45 KEEP + 11 SPARE, 83/91 = 91.2% archive coverage, 0 repeat violations). Next run: check /tmp/J7664-films.done (if missing, still running — leave it); once present, check exit code & log, copy /tmp/J7664_films/*.mp4, contact_sheets/film_*.jpg and film_download.jsonl to NAS harvest_v01/, visually inspect film_*_sheet.jpg and append to HARVEST_v01_EYECHECK.md, re-run build_manifests_v01.py, commit & push gemini/J7664-willow-run-harvest, and open the ww2 PR."
+        },
+        {
+          "at": "2027-01-01T06:11Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Waiting for detached tmux J7664-films (/tmp/J7664-films.done), then copy films to NAS, eye-check film sheets, re-run build_manifests_v01.py, push and open ww2 PR",
