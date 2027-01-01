@@ -343207,13 +343207,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T18:01Z",
-      "eta": "2027-01-01T20:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-01T18:00Z",
-      "result": "",
+      "result": "NOT MET: J7740 done, but J7739 has no Chief disposition yet (J7744 synthesis open, J7743 blocked as not independent); ww2 PR 863 open at 35b286fd. J7738 hold rechecked, next check 2 Jan 17:00Z (after J7739 own 16:10Z check). No reopen, merge or live change.",
       "history": [
         {
           "at": "2027-01-01T18:00Z",
@@ -343229,6 +343229,11 @@
           "at": "2027-01-01T18:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T18:02Z",
+          "by": "claudecode",
+          "what": "done: NOT MET: J7740 done, but J7739 has no Chief disposition yet (J7744 synthesis open, J7743 blocked as not independent); ww2 PR 863 open at 35b286fd. J7738 hold rechecked, next check 2 Jan 17:00Z (after J7739 own 16:10Z check). No reopen, merge or live change."
         }
       ],
       "remaining_action": "Verify readiness: Await J7740 package/opening corrections and independent J7739 ruling; J7738 remains CHANGE, PR 863 unmerged.",
