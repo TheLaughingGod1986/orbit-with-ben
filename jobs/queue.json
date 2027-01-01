@@ -338076,9 +338076,14 @@
           "at": "2027-01-01T08:53Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Audio (37,407 pkts/ADTS/PCM), captions (295 pkts/SRT), duration (798.000s, 19,152f) identical; full framemd5 shows exactly 610 diff frames in 4 GOP windows (shots 16,17,27,86,97 + 3 fringe frames of shot 18); loudness PASS (-14.5 LUFS, -1.8 dBTP); label_check PASS (48 labels)"
+        },
+        {
+          "at": "2027-01-01T08:54Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Visual inspection complete on start/mid/end full-size and 360px/168px phone contact sheets for all 5 changed shots plus reference shots 1, 84, 89, 96; background pixel parity MAD<=1.06/255 and shot 18 fringe frames 1920-1922 MAD<=0.17/255"
         }
       ],
-      "remaining_action": "Verifying background pixel parity outside label regions and fringe frames 1920-1922, then writing J7681 review",
+      "remaining_action": "Writing J7681 review PR, posting studio thread report, and parking J7681 for Chief",
       "due": "2027-01-04T18:00:00Z",
       "kind": "review",
       "plain": "Checks the corrected labels in the 37mm cannon fighter film",
@@ -338092,9 +338097,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2027-01-01T08:53Z",
+        "at": "2027-01-01T08:54Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 849 and masters",
@@ -338102,7 +338107,7 @@
           "Run loudness and label_check",
           "Inspect changed frames and write review"
         ],
-        "note": "Audio (37,407 pkts/ADTS/PCM), captions (295 pkts/SRT), duration (798.000s, 19,152f) identical; full framemd5 shows exact"
+        "note": "Visual inspection complete on start/mid/end full-size and 360px/168px phone contact sheets for all 5 changed shots plus "
       },
       "for": "gemini",
       "model": "gemini-argon",
