@@ -336085,9 +336085,14 @@
           "at": "2027-01-01T06:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T06:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check each picture and diagram against its line",
+      "remaining_action": "Read the harvest manifest against the locked script",
       "due": "2027-01-07T18:00:00Z",
       "kind": "review",
       "plain": "Checks the Willow Run pictures really show what the film says",
@@ -336104,12 +336109,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T06:18Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read harvest manifest and script",
+          "Check stills and film frames",
+          "Check diagrams",
+          "Write review and PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7666",
