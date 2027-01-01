@@ -123,6 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7782 | mini | blocked | macbook-2 | – | 038 script · review · WW2 038 B-17 tail gunner: fresh second-opinion script mark of v03, before lock |  |
 | J7783 | mini | open (after J7750) | – | – | 034 script · script · WW2 034: implement Chief script fixes and close recording prerequisites |  |
 | J7784 | cloud | open (after J7783) | – | – | 034 script · for claude · review · WW2 034: blind reader of revised Avenger narration |  |
+| J7785 | any | open (after J7784) | – | – | 034 script · chief · WW2 034: decide final script lock after revision and blind read |  |
 
 Recently finished:
 
