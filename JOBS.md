@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7702 | mini | open (after J7701) | – | – | 033 edit · qa · WW2 033 P-40: independent check and film score of the first cut |  |
 | J7703 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7705 | mini | blocked | codex | – | review · J7692 private follow-up: reconcile | J7692 |
-| J7706 | mini | open | – | – | studio · J7692 private follow-up: hygiene | J7692 |
+| J7706 | mini | claimed | gemini | 2027-01-01T13:03Z | studio · J7692 private follow-up: hygiene | J7692 |
 | J7707 | mini | blocked | codex | – | review · J7692 private follow-up: readouts | J7692 |
 | J7708 | mini | blocked | codex | – | review · J7692 private follow-up: brief | J7692 |
 

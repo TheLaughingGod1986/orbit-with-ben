@@ -340185,10 +340185,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T11:03Z",
+      "eta": "2027-01-01T13:03Z",
       "created_by": "codex",
       "created_at": "2027-01-01T11:01Z",
       "result": "",
@@ -340197,12 +340197,25 @@
           "at": "2027-01-01T11:01Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2027-01-01T11:03Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read the private decision and execute its bounded handoff",
       "due": "2027-01-05T09:00:00Z",
       "kind": "studio",
-      "plain": "Complete the linked private review follow-up"
+      "plain": "Complete the linked private review follow-up",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T11:03Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7707",
