@@ -338071,9 +338071,14 @@
           "at": "2027-01-01T08:51Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified PR #849 (built by claudecode in J7680, independent of gemini) and SHA-256 of NAS masters v09 ac4823dc and v10 06c84fcc"
+        },
+        {
+          "at": "2027-01-01T08:53Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Audio (37,407 pkts/ADTS/PCM), captions (295 pkts/SRT), duration (798.000s, 19,152f) identical; full framemd5 shows exactly 610 diff frames in 4 GOP windows (shots 16,17,27,86,97 + 3 fringe frames of shot 18); loudness PASS (-14.5 LUFS, -1.8 dBTP); label_check PASS (48 labels)"
         }
       ],
-      "remaining_action": "Comparing audio, captions, duration, and decoded video frames between v09 and v10",
+      "remaining_action": "Verifying background pixel parity outside label regions and fringe frames 1920-1922, then writing J7681 review",
       "due": "2027-01-04T18:00:00Z",
       "kind": "review",
       "plain": "Checks the corrected labels in the 37mm cannon fighter film",
@@ -338087,9 +338092,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2027-01-01T08:51Z",
+        "at": "2027-01-01T08:53Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 849 and masters",
@@ -338097,7 +338102,7 @@
           "Run loudness and label_check",
           "Inspect changed frames and write review"
         ],
-        "note": "Verified PR #849 (built by claudecode in J7680, independent of gemini) and SHA-256 of NAS masters v09 ac4823dc and v10 0"
+        "note": "Audio (37,407 pkts/ADTS/PCM), captions (295 pkts/SRT), duration (798.000s, 19,152f) identical; full framemd5 shows exact"
       },
       "for": "gemini",
       "model": "gemini-argon",
