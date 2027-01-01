@@ -336404,10 +336404,10 @@
       "stage": "vo",
       "after": "J7670",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T05:50Z",
+      "eta": "2027-01-01T07:50Z",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
       "result": "",
@@ -336416,6 +336416,11 @@
           "at": "2027-01-01T04:45Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2027-01-01T05:50Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Record the locked script once and check it with tools",
@@ -336423,7 +336428,15 @@
       "for": "gemini",
       "kind": "vo",
       "plain": "Records the P-40 narration in Ben's voice",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T05:50Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7672",
