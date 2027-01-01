@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7672 | mini | claimed | claudecode | 2027-01-01T09:59Z | 033 picture · assembly · WW2 033 P-40: gather the archive photographs, film and diagrams for the locked script |  |
 | J7676 | mini | open | – | – | review · Field Order History rules review SgOLz79Yc6E 48h |  |
 | J7677 | mini | open | – | – | studio · Field Order History channel totals read 2027-01-01 |  |
+| J7678 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
