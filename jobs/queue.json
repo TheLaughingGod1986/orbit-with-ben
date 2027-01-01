@@ -1,5 +1,5 @@
 {
-  "next_id": 7680,
+  "next_id": 7684,
   "jobs": [
     {
       "id": "J0886",
@@ -337795,6 +337795,130 @@
       "taskKeys": [
         "WW2:033"
       ]
+    },
+    {
+      "id": "J7680",
+      "title": "WW2 024 P-39: cut v10, three labels corrected",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, first 90 seconds check) From cut v09 (ww2 02_Video-Projects/024_P-39-Airacobra-Engine-Behind-The-Pilot/04_Edit/FULL_BUILD_J7483_v09.json). Change only these shots and stream-copy the rest where it can be done cleanly:\n- Shot 16 (1:09): \"Robert J. Woods\" sits over a pilot in a cockpit. Write \"Designed by Robert J. Woods\".\n- Shot 17 (1:14): \"March 1937\" sits on the photograph the film itself labels \"Iceland, Feb 1942\" at 4:47. No label here.\n- Shot 27 (2:07): \"Production P-39\" becomes \"US training film\", like the other clips.\n- Shot 97 (10:08): \"Alexander Pokryshkin\" sits over an American airfield. Put the name at the top in the gold title style of 0:00, and the picture's own caption \"Ladd Field, Alaska, July 1943\" at the bottom.\n- Shots 84, 86 and 96: one wording for the same place and month.\nww2 scripts/label_check.py must pass. No narration, music, caption or timing change, no new picture. Keep the old cut and its private upload untouched. Copy the new master and its hash to the film's NAS folder the same run; records in a ww2 pull request. No upload, no date, no Studio. GBP 0.",
+      "ref": "",
+      "film": "024",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T08:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T08:17Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct four labels and rebuild the cut",
+      "due": "2027-01-03T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Corrects three wrong labels in the 37mm cannon fighter film",
+      "mini_only": true
+    },
+    {
+      "id": "J7681",
+      "title": "WW2 024 P-39: compare cut v10 with v09",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, first 90 seconds check) Not by the agent that built v10. By tools and still frames: the audio is the same as v09, the length is the same, only the named shots differ, label_check.py passes, loudness is -16 to -13 LUFS. A label fix does not start the other checks again (orbit-with-ben 05_Analytics/scorecard/README.md, small fixes). Then park for the Chief, who swaps the private upload before 16 January. GBP 0.",
+      "ref": "",
+      "film": "024",
+      "stage": "edit",
+      "after": "J7680",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T08:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T08:17Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Compare the two cuts and confirm nothing else changed",
+      "due": "2027-01-04T18:00:00Z",
+      "kind": "review",
+      "plain": "Checks the corrected labels in the 37mm cannon fighter film",
+      "mini_only": true
+    },
+    {
+      "id": "J7682",
+      "title": "WW2 025 Typhoon: cut v09, plain labels and one card moved",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, first 90 seconds check) From cut v08 (ww2 02_Video-Projects/025_Hawker-Typhoon-Tail-Failures/07_Edit/SHOT_ALLOCATION_v04.json, CUT_v08.json). Two changes, nothing else:\n1. Labels in plain words. \"Production Typhoon context\" has no meaning for a viewer: no label. \"486 Sqn Typhoon example\" becomes \"Typhoon, 486 Squadron\", and the same for 609, 175 and 183 Squadron. \"Sqn\" is written \"Squadron\" everywhere. \"257 Sqn cockpit standby\" becomes \"257 Squadron, ready to take off\"; \"198 Sqn battle damage\" becomes \"Battle damage, 198 Squadron\"; \"245 Sqn cannon servicing\" becomes \"Cleaning the cannon, 245 Squadron\". Check each against its archive entry; if one is not true, use the entry's own words. The same picture carries the same label every time.\n2. At 0:18.75 to 0:24.25 a card quotes the helmet and the parachute while the voice says his head broke the canopy and his oxygen tube choked him. Put the drawing \"Kilpatrick's fall\" there, built step by step with the words (tail snaps off, the fall, the parachute opens). Move the quotation card to where the voice says the same thing, \"The wind caught his helmet like a small parachute\" (about 2:40 in the captions file), in place of the drawing now on screen there. Keep the drawing at least 60 seconds from its next use at 1:25; if it is under, use the in-flight picture CH 11578 or another aircraft in the air at 1:25 instead. Keep no more than two drawings or maps in a row.\nww2 scripts/label_check.py must pass, with the usual picture, caption and loudness checks. No narration, music, caption or timing change, no new picture. Keep the old cut and its private upload untouched. Copy the new master and its hash to the film's NAS folder the same run; records in a ww2 pull request. No upload, no date, no Studio. GBP 0.",
+      "ref": "",
+      "film": "025",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 150,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T08:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T08:17Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rewrite the labels, move one card and rebuild the cut",
+      "due": "2027-01-04T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Tidies the labels and one card in the Hawker Typhoon film",
+      "mini_only": true
+    },
+    {
+      "id": "J7683",
+      "title": "WW2 025 Typhoon: check cut v09 against v08, then Ben's watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 1 Jan, first 90 seconds check) Not by the agent that built v09. By tools and still frames: same narration and music, only the labels and the two named places differ, every label is true of its picture, the drawing builds with the words, label_check.py passes, loudness is -16 to -13 LUFS. Update its row in film_scores.json for the new cut; the marks carry over unless a changed picture lowers one. Then jobs.py awaits with --prev for his earlier OK and --fixed \"plain labels\" and --fixed \"the drawing of the fall now comes as the tail breaks off; the quotation moved to where the voice says it\", due 2027-01-10. Say he only needs the first three and a half minutes. GBP 0.",
+      "ref": "",
+      "film": "025",
+      "stage": "edit",
+      "after": "J7682",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-01T08:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T08:17Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the changes and put the cut up for Ben",
+      "due": "2027-01-05T18:00:00Z",
+      "kind": "review",
+      "plain": "Checks the tidied Hawker Typhoon film and puts it up for Ben to watch",
+      "mini_only": true
     }
   ],
   "focus": [
