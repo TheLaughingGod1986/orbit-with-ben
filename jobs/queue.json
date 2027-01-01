@@ -342445,19 +342445,31 @@
           "at": "2027-01-01T15:30Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T15:30Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Prepare archive preview crop proof and correct PR 863 wording",
+      "remaining_action": "Reading PR 863 evidence files and checking archive preview availability",
       "kind": "thumb",
       "plain": "Checks whether the archive photo works on a phone and removes misleading alternatives",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-01T15:30Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 863 and archive previews",
+          "Build and inspect 168px crop proof sheets",
+          "Update 036 evidence docs on PR 863",
+          "Push branch, update PR body, and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:036"
+      ]
     }
   ],
   "focus": [
