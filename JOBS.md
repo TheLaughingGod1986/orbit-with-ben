@@ -123,6 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7767 | mini | open (after J7702) | – | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
 | J7773 | mini | open | – | – | 037 script · for claudecode · script · WW2 037: rewrite the Hellcat story after facts STOP and reader fixes |  |
 | J7774 | mini | open (after J7773) | – | – | 037 sources · for gemini · facts · WW2 037: independently verify the rewritten Hellcat script |  |
+| J7775 | mini | open | – | – | review · Verify condition for J7759 |  |
 
 Recently finished:
 
