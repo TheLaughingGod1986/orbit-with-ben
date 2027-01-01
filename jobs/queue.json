@@ -346823,13 +346823,13 @@
       "stage": "script",
       "after": "J7781",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-01T23:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T23:03Z",
-      "result": "parked for Chief: J7788 independent mark of WW2 038 NARRATION_v03 (ww2 PR #877) = 6/8 no 0 (opening 1: line 5 gives the answer away; question 2; someone to follow 1: Herron missing 11:26-16:10; payoff 2). Second opinion 6/10, leave at line 77 (Warsaw counts ~6:50). 6 exact-word fixes, with lines 5 and 45 recommended before the lock. Evidence for held J7782 lock: OWB PR #2539 jobs/reviews/J7788/REVIEW.md. Marks written before reading J7765.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T23:03Z",
@@ -346875,10 +346875,15 @@
           "at": "2027-01-01T23:29Z",
           "by": "codex",
           "what": "excluded agents: gemini, macbook, macbook-2"
+        },
+        {
+          "at": "2027-01-01T23:29Z",
+          "by": "codex",
+          "what": "rerouted to codex: Chief disposition only: independent claudecode marks completed and accepted; PR 2539 merged at 136f28772c. No re-mark by Codex. Ruling 8293575683 requires J7795 fixes; J7782 held."
         }
       ],
       "remaining_action": "Chief records completed independent review ruling; no new marks or script changes",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
       "plain": "An independent reader marks the script before the Chief can lock it",
@@ -346902,7 +346907,14 @@
       },
       "taskKeys": [
         "WW2:038"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "mini-claude-opus-5-5",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J7789",
