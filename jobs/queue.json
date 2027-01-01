@@ -339681,9 +339681,14 @@
           "at": "2027-01-01T11:14Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-01T11:15Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read J7697 PR #855, FRAMING_VERDICTS, HANDOFF, CHIEF_RULING, and NAS cut_v02 receipts"
         }
       ],
-      "remaining_action": "Inspecting J7697 v02 changes, files, and prior J7668 review",
+      "remaining_action": "Running SHA-256, full decode, sfx_kit mix, label_check.py, ending fade, and polish_gate on cut v02",
       "due": "2027-01-08T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
@@ -339693,9 +339698,9 @@
       ],
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-01T11:14Z",
+        "at": "2027-01-01T11:15Z",
         "by": "gemini",
         "plan": [
           "Inspect J7697 v02 diff",
@@ -339703,7 +339708,8 @@
           "Inspect changed stills at full and phone size",
           "Update film_scores.json and review",
           "Set Ben's watch and post report"
-        ]
+        ],
+        "note": "Read J7697 PR #855, FRAMING_VERDICTS, HANDOFF, CHIEF_RULING, and NAS cut_v02 receipts"
       },
       "taskKeys": [
         "WW2:031"
