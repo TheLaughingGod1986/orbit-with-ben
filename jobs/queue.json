@@ -330444,19 +330444,30 @@
           "at": "2027-01-01T08:36Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T08:37Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "WW2 013 Ghost Army: import 48h Studio reach (29-30 Dec PT) and Earn hours into detail.json",
+      "remaining_action": "Check whether API detail contains the required 29–30 December window",
       "kind": "studio",
       "plain": "Import WW2 013 48-hour Studio numbers into the channel tracker once API detail reaches 30 Dec",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2027-01-01T08:36Z",
+        "at": "2027-01-01T08:37Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check API reporting dates",
+          "Read Studio reach and Earn",
+          "Import and open review PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J7601",
