@@ -334842,16 +334842,21 @@
           "at": "2027-01-01T02:44Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Recorded willow_run_vo_v01 (1282.06s, -19.5 LUFS, Scribe 95.61%, 7395 settled credits, billing event vo:7d74d3f500ea4dceb138a76ab3032b32)"
+        },
+        {
+          "at": "2027-01-01T02:49Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Verified decode (0 errors), loudness (-19.5 LUFS, -3.5 dBFS TP), 3-transcriber word-148 timing (61.30-61.42s >= 1:00), and Scribe/Whisper cross-check (flagged concordant You->I at ~440.1s and 4 minor items)"
         }
       ],
-      "remaining_action": "Verify Scribe diff, run independent local faster-whisper, check word-148 timing, decode, loudness, and hashes",
+      "remaining_action": "Write sanitized WW2 records, NAS manifest, status update, and local-only ledger commit",
       "kind": "vo",
       "plain": "Records the approved Willow Run script and checks its words and timing",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2027-01-01T02:44Z",
+        "at": "2027-01-01T02:49Z",
         "by": "gemini",
         "plan": [
           "Verify locked script and live credits",
@@ -334861,7 +334866,7 @@
           "Commit sanitized records in clean worktree",
           "Open PR and post handoff report"
         ],
-        "note": "Recorded willow_run_vo_v01 (1282.06s, -19.5 LUFS, Scribe 95.61%, 7395 settled credits, billing event vo:7d74d3f500ea4dce"
+        "note": "Verified decode (0 errors), loudness (-19.5 LUFS, -3.5 dBFS TP), 3-transcriber word-148 timing (61.30-61.42s >= 1:00), a"
       },
       "taskKeys": [
         "WW2:031"
