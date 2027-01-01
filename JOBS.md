@@ -121,7 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7757 | mini | claimed | claudecode | 2027-01-01T21:25Z | 037 script · script · WW2 037 M18 Hellcat: script v01 from the facts and the locked question |  |
 | J7758 | mini | open (after J7757) | – | – | 037 script · for codex · facts · WW2 037 M18 Hellcat: independent facts check of the script |  |
 | J7759 | mini | open (after J7758) | – | – | 037 script · for gemini · review · WW2 037 M18 Hellcat: first score and script mark, before recording |  |
-| J7760 | mini | open | – | – | 039 script · script · WW2 039 U-505: script v01 from the facts and the locked question |  |
+| J7760 | mini | claimed | macbook-2 | 2027-01-01T21:30Z | 039 script · script · WW2 039 U-505: script v01 from the facts and the locked question |  |
 | J7761 | mini | open (after J7760) | – | – | 039 script · for codex · facts · WW2 039 U-505: independent facts check of the script |  |
 | J7762 | mini | open (after J7761) | – | – | 039 script · for gemini · review · WW2 039 U-505: first score and script mark, before recording |  |
 | J7763 | mini | open | – | – | 038 script · script · WW2 038 B-17 tail gunner: script v01 from the facts and the locked question |  |
