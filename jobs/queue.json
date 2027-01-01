@@ -336519,13 +336519,13 @@
       "stage": "vo",
       "after": "J7670",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2027-01-01T06:32Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T04:45Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7671-chief-review codex/J7671-chief-review",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T04:45Z",
@@ -336646,6 +336646,11 @@
           "at": "2027-01-01T06:36Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2027-01-01T07:40:00Z"
+        },
+        {
+          "at": "2027-01-01T06:41Z",
+          "by": "codex",
+          "what": "reopened: J7674 Chief ruling: publication condition verified satisfied; PR 2511 exact head 5939a5cc80 merged to main as c1ad0349c779ffa8bfc23ce8a8607d7827ee1a3a. Implement jobs/reviews/J7671/CHIEF_RULING_2027-01-01.md only: seven exact quiet cuts totaling 2.100s from replacement ch00, preserve all existing takes and later PCM, new v03, fresh dual-transcriber onset <=45s plus decode/tails/loudness and NAS hashes. No new TTS, atempo or spoken changes; retain subscription reserve for STT. Correct MP3 size to verified 791852 bytes. Update WW2 PR 843 and actual STT ledger, then return for independent VO ruling. No VO PASS, upload or date. Publication retry cleared; ready for next specialist run, no external wait."
         }
       ],
       "remaining_action": "Wait for J7674 (Claude Code privacy review and publish of codex/J7671-chief-review 5939a5cc80), then Chief merge and implementation handoff",
@@ -336663,22 +336668,6 @@
         "model": "",
         "status": "open",
         "by": ""
-      },
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-01T06:32Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "J7674 (Claude Code privacy review and publish of codex/J7671-chief-review at 5939a5cc80 from /Volumes/MiniWork/scratch/J7671-chief-review) still open; branch not on origin and no OWB PR",
-        "check_at": "2027-01-01T07:40:00Z",
-        "last_recheck": "J7673",
-        "checked_at": "2027-01-01T06:36:33+00:00",
-        "checked_by": "gemini"
       }
     },
     {
