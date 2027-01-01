@@ -343904,9 +343904,14 @@
           "at": "2027-01-01T22:18Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2027-01-01T22:59Z",
+          "by": "codex",
+          "what": "remaining action: FIX: await J7786 exact v05 corrections and evidence, then Chief lock. J7777 review completed; v04 remains unlocked."
         }
       ],
-      "remaining_action": "Await J7776 and J7777 deliverables; Chief locks exact version before recording. FIX ruling 8292005926.",
+      "remaining_action": "FIX: await J7786 exact v05 corrections and evidence, then Chief lock. J7777 review completed; v04 remains unlocked.",
       "due": "2027-01-06T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -346587,13 +346592,23 @@
           "at": "2027-01-01T22:59Z",
           "by": "codex",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2027-01-01T22:59Z",
+          "by": "codex",
+          "what": "excluded agents: gemini, macbook, macbook-2"
         }
       ],
       "remaining_action": "Apply approved corrections, complete evidence receipts and return exact version for lock",
       "for": "claudecode",
       "kind": "review",
       "plain": "Corrects the Texas script and verifies the exact version before recording",
-      "mini_only": true
+      "mini_only": true,
+      "excluded_agents": [
+        "gemini",
+        "macbook",
+        "macbook-2"
+      ]
     }
   ],
   "focus": [
