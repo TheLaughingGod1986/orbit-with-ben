@@ -126,6 +126,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7788 | mini | open (after J7781) | – | – | 038 script · for claudecode · review · `mini-claude-opus-5-5` · WW2 038: independent Mini Claude Code mark for held J7782 |  |
 | J7790 | mini | open | – | – | 039 script · script · WW2 039: apply Chief script fixes and verify audience |  |
 | J7791 | mini | open (after J7790) | – | – | 039 script · for claudecode · review · WW2 039: fresh blind read of the revised narration |  |
+| J7792 | mini | open (after J7791) | – | – | 039 script · chief · WW2 039: lock decision after fixes and blind read |  |
 
 Recently finished:
 
