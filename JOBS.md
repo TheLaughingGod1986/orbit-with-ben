@@ -132,7 +132,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7765 | mini | open (after J7764) | – | – | 038 script · for gemini · review · WW2 038 B-17 tail gunner: first score and script mark, before recording |  |
 | J7766 | mini | blocked | gemini | – | 040 topic · facts · WW2 040 B-26: read the Alaimo interview, then go or drop |  |
 | J7767 | mini | open (after J7702) | – | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
-| J7768 | mini | open | – | – | review · Verify condition for J7702 |  |
+| J7768 | mini | claimed | gemini | 2027-01-01T22:04Z | review · Verify condition for J7702 |  |
 | J7769 | mini | open | – | – | for claudecode · assembly · Publish J7702 via Claude Code after privacy review (d8984e7174) |  |
 
 Recently finished:
