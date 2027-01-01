@@ -345506,9 +345506,14 @@
           "at": "2027-01-01T21:59Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T21:59Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: After the rewrite and clean facts check, formally mark the corrected Hellcat script before recording",
+      "remaining_action": "Inspect queue state, PR 874, and job results for J7759/J7773/J7774",
       "kind": "review",
       "recheck_of": "J7759",
       "due": "2027-01-01T22:57:16+00:00",
@@ -345522,12 +345527,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-01T21:58Z",
+        "at": "2027-01-01T21:59Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect queue and PR 874 evidence",
+          "Verify J7759 hold condition and update queue",
+          "Post studio thread report"
+        ]
       }
     }
   ],
