@@ -343576,21 +343576,33 @@
           "at": "2027-01-01T22:37Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T22:38Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Mark the script and its title, and name each fix by line",
+      "remaining_action": "Inspecting WW2 034 script PR, facts check, and topic score",
       "due": "2027-01-05T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Marks the script about the Midway torpedo plane before it is recorded",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T22:37Z",
+        "of": 4,
+        "at": "2027-01-01T22:38Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect script PR, facts check and topic score",
+          "Mark first score (topic, title, thumbnail)",
+          "Stranger-read and mark narration",
+          "Post review and park J7750 for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:034"
+      ]
     },
     {
       "id": "J7751",
