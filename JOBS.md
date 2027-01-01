@@ -119,6 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7739 | mini | blocked | claudecode | – | 036 thumbs · listing · WW2 036: align C-47 thumbnail and title promise |  |
 | J7741 | mini | open | – | – | 036 thumbs · for codex · review · Packaging panel (codex): WW2 036 C-47 night-story package |  |
 | J7742 | mini | open | – | – | 036 thumbs · for gemini · review · Packaging panel (gemini): WW2 036 C-47 night-story package |  |
+| J7743 | mini | open | – | – | 036 thumbs · for cursor · review · Packaging panel (cursor): WW2 036 C-47 night-story package |  |
 
 Recently finished:
 
