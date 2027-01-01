@@ -324949,9 +324949,14 @@
           "at": "2027-01-01T08:28Z",
           "by": "codex",
           "what": "blocked: Chief ruling FIX: PR 2514 already merged (913e0c8f87), corrected hand totals verified and 139 tests passed, but all four saved wave components have pending continuation. Manual final wave writes bypass topic_wave.write_scores coverage guard. Retain observations and Willow Run inclusion/phrase fix; J7684 restores prior absent wave fields and labels observations as bounded; J7685 completes configured-search coverage after J7253 within 3000-unit guard. J7540 remains held until both follow-ups are reviewed; no film approval or new search."
+        },
+        {
+          "at": "2027-01-01T08:28Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T20:00:00Z"
         }
       ],
-      "remaining_action": "Chief: review and merge PR #2514",
+      "remaining_action": "Await the scorecard correction and complete search evidence, then review both before closing",
       "due": "2027-01-02T20:00:00Z",
       "kind": "review",
       "plain": "Counts how many recent popular videos cover our February subjects",
@@ -324975,9 +324980,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "Chief ruling FIX: PR 2514 already merged (913e0c8f87), corrected hand totals verified and 139 tests passed, but all four saved wave components have pending continuation. Manual final wave writes bypass topic_wave.write_scores coverage guard. Retain observations and Willow Run inclusion/phrase fix; J7684 restores prior absent wave fields and labels observations as bounded; J7685 completes configured-search coverage after J7253 within 3000-unit guard. J7540 remains held until both follow-ups are reviewed; no film approval or new search.",
-        "check_at": "2027-01-01T14:28:46+00:00"
+        "type": "dependency",
+        "condition": "J7684 corrective scorecard PR and J7685 complete-coverage research both reviewed and accepted by elected Chief; J7685 must remain after launch check J7253. Existing bounded observations alone do not satisfy completion.",
+        "check_at": "2027-01-02T20:00:00Z"
       }
     },
     {
