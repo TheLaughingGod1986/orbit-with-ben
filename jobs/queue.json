@@ -336460,9 +336460,14 @@
           "at": "2027-01-01T08:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-01T08:10Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Gemini: independently check the exact first cut, score it, resolve fallback pictures and bed level, then return fixes or prepare Ben watch.",
+      "remaining_action": "Inspecting WW2 031 cut, scripts, and QA tooling",
       "due": "2027-01-13T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first cut of the Willow Run film",
@@ -336476,18 +336481,26 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-01T07:53Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 5,
+        "at": "2027-01-01T08:10Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect 031 cut and tools",
+          "Run picture, caption and sound checks",
+          "Inspect frames and check five film criteria",
+          "Record film score and verify pass mark",
+          "Hand off (Ben watch/Chief or fixes) and report"
+        ]
       },
       "excluded_agents": [
         "claudecode",
         "codex"
       ],
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "taskKeys": [
+        "WW2:031"
+      ]
     },
     {
       "id": "J7669",
