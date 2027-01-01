@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7705 | mini | blocked | codex | – | review · J7692 private follow-up: reconcile | J7692 |
 | J7707 | mini | blocked | codex | – | review · J7692 private follow-up: readouts | J7692 |
 | J7708 | mini | blocked | codex | – | review · J7692 private follow-up: brief | J7692 |
-| J7710 | mini | open | – | – | studio · Package and upload WW2 031 long v02 (Willow Run: Why America's B-24 Plant Nearly Failed) Private, 2027-01-26T17:00Z |  |
+| J7710 | mini | claimed | gemini | 2027-01-01T14:53Z | studio · Package and upload WW2 031 long v02 (Willow Run: Why America's B-24 Plant Nearly Failed) Private, 2027-01-26T17:00Z |  |
 | J7712 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J7713 | any | open | – | – | 025 upload · chief · WW2 025 Typhoon: merge J7711 v09 delivery PRs (Vle6m5-qpjw) |  |
 
