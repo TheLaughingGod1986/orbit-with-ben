@@ -339310,10 +339310,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 90,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-01T09:50Z",
+      "eta": "2027-01-01T11:20Z",
       "created_by": "claude",
       "created_at": "2027-01-01T09:46Z",
       "result": "",
@@ -339322,6 +339322,11 @@
           "at": "2027-01-01T09:46Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2027-01-01T09:50Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Search public-domain film and photographs for the P-40 gaps",
@@ -339329,7 +339334,15 @@
       "for": "gemini",
       "kind": "image",
       "plain": "Finds the last missing pictures for the P-40 film",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-01T09:50Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7700",
