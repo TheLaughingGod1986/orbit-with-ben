@@ -332368,13 +332368,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2027-01-01T00:47Z",
-      "eta": "2027-01-01T01:07Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-31T21:37Z",
-      "result": "",
+      "result": "parked for Chief: tool check done (no listening, GBP 0), ww2 PR #816 (J7626_SECOND_TRANSCRIBER.md). fw190_vo_v01.wav SHA 55e848fb matches. Local Whisper base.en and small.en BOTH hear the same wrong word twice: 17.1 s 'known at datum as EB-104' (locked Dayton, NARRATION_v05 line 3, sentence 'Over those three weeks, ... known at Dayton as EB-104 ...') and 915.3 s 'report claims no secret breakthrough' (locked claimed, line 113, sentence 'By then, reports from Britain ... Lundquist's Dayton report claimed no secret breakthrough ...'). Scribe also had datum. All 8 chapter last seconds match the locked text. Under the 00:45Z rule this is a park: Chief to decide whether to do a bounded pickup of those two sentences or accept them, then J7625 and its PRs.",
       "history": [
         {
           "at": "2026-12-31T21:37Z",
@@ -332455,6 +332455,11 @@
           "at": "2027-01-01T00:49Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Whisper base.en+small.en: both hear 'datum' for Dayton (17.1 s) and 'claims' for claimed (915.3 s); 8/8 chapter ends match. ww2 PR #816"
+        },
+        {
+          "at": "2027-01-01T00:49Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: tool check done (no listening, GBP 0), ww2 PR #816 (J7626_SECOND_TRANSCRIBER.md). fw190_vo_v01.wav SHA 55e848fb matches. Local Whisper base.en and small.en BOTH hear the same wrong word twice: 17.1 s 'known at datum as EB-104' (locked Dayton, NARRATION_v05 line 3, sentence 'Over those three weeks, ... known at Dayton as EB-104 ...') and 915.3 s 'report claims no secret breakthrough' (locked claimed, line 113, sentence 'By then, reports from Britain ... Lundquist's Dayton report claimed no secret breakthrough ...'). Scribe also had datum. All 8 chapter last seconds match the locked text. Under the 00:45Z rule this is a park: Chief to decide whether to do a bounded pickup of those two sentences or accept them, then J7625 and its PRs."
         }
       ],
       "remaining_action": "Park for Chief with the two exact lines",
