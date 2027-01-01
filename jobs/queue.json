@@ -333831,9 +333831,14 @@
           "at": "2027-01-01T10:27Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Tool checks done: SHA-256 exact match, ffmpeg decode 0 errors, sfx_kit mix PASS (-15.4 LUFS, -1.5 dBTP), 2417/2417 words exact match, 86.98% photos, max hold 9.30s, min repeat gap 60.16s, polish_gate running"
+        },
+        {
+          "at": "2027-01-01T10:28Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Inspected 100% of unique non-M01-M15 photos, all 11 diagrams/quotes, opening 60s, repaired shots, full-res labels, closing 20s, and J7636 thumbs: 0 real polish_gate fails, First Look PASS (0.0s seen/named), Loud Enough PASS (-15.4 LUFS)"
         }
       ],
-      "remaining_action": "Inspecting rendered frames for first look, opening 60s, diagrams, repaired shots, labels, and closing 20s",
+      "remaining_action": "Finalizing film score, checking UAT staging conventions for jobs.py awaits, and verifying music licence record",
       "due": "2027-01-08T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first cut of the Fw 190 film",
@@ -333852,9 +333857,9 @@
         "codex"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2027-01-01T10:27Z",
+        "at": "2027-01-01T10:28Z",
         "by": "gemini",
         "plan": [
           "Read cut files and status",
@@ -333863,7 +333868,7 @@
           "Score five checks and must-passes",
           "Record score and park for Chief"
         ],
-        "note": "Tool checks done: SHA-256 exact match, ffmpeg decode 0 errors, sfx_kit mix PASS (-15.4 LUFS, -1.5 dBTP), 2417/2417 words"
+        "note": "Inspected 100% of unique non-M01-M15 photos, all 11 diagrams/quotes, opening 60s, repaired shots, full-res labels, closi"
       },
       "taskKeys": [
         "WW2:032"
