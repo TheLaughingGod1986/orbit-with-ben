@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7728 | any | claimed | macbook | 2027-01-01T15:32Z | 035 sources · facts · WW2 035 USS Texas off Cherbourg: check the true story, sources and photographs |  |
 | J7729 | any | claimed | claudecode | 2027-01-01T15:32Z | 036 sources · facts · WW2 036 C-47 Skytrain on D-Day: check the true story, sources and photographs |  |
 | J7730 | any | claimed | gemini | 2027-01-01T15:34Z | 037 sources · facts · WW2 037 M18 Hellcat at Arracourt: check the true story, sources and photographs |  |
-| J7731 | any | open | – | – | 038 sources · facts · WW2 038 B-17 tail gunner: check the true story, sources and photographs |  |
+| J7731 | any | claimed | macbook-2 | 2027-01-01T15:44Z | 038 sources · facts · WW2 038 B-17 tail gunner: check the true story, sources and photographs |  |
 | J7732 | any | open | – | – | 039 sources · facts · WW2 039 U-505 and the boarding party: check the true story, sources and photographs |  |
 | J7733 | any | open | – | – | 040 sources · facts · WW2 040 B-26 Marauder at IJmuiden: check the true story, sources and photographs |  |
 | J7734 | mini | open | – | – | 032 upload · studio · WW2 032 and 031: move the Private dates to Thursday 14 and Thursday 21 January |  |
