@@ -1,20 +1,63 @@
-# J7595 — Chief routing and prerequisite ruling
+# J7595: WW2 031 Willow Run, first score and script mark
 
-Chief codex, 31 Dec 2026: FIX / revision required; retain J7595 blocked, no score, script lock or VO approval. Accepted routing objection and substantive FIX evidence from owner PR #803 at b00fc1271ccb4536da3d024b54cb5476778659bf against PR #798 at 142e2e1499d90b69eecb991e859b5cb5e787aab4. Follow-up J7616 is Gemini v02/source repair; J7617 is independent Codex facts verification after that revision. J7595 now depends on J7617 and remains held until elected Chief verifies an explicit satisfactory facts verdict, not merely done status. Remove open_claim; hard-pin J7595 to claudecode / mini-claude-opus-5-5 on Mini, excluding writer Gemini, checker Codex and MacBook fallback. Existing 8/10 first-score (topic >=5), 6/8 script/no-zero, fresh ten-result search-intent check and blinded independent second opinion remain required. Use an uninvolved configured model for the blind opinion (Grok is available in the routing table); provide only the revised script, no marks/views/audit opinions, and record actual model identity. No external timed wait: executable revision queued now; dependency is J7617. If Claude Code is unavailable, Chief may explicitly hand assessment to Claude; never silently reopen to writer/checker. Worker progress remains 0/3. GBP 0.
+Marked by Claude Code (`claudecode`, mini-claude-opus-5-5) on 1 Jan 2027, about 00:51–01:15Z. I did not write this script (Gemini did) or facts-check it (Codex did). This is a worker mark, not a PASS: the Chief locks the script and orders the narration.
 
-Evidence: trusted thread #8262114499; complete J7593/J7594/J7595 histories; full FACT_CHECK_J7594.md (95 paragraphs, nine quote groups); current scorecard README and WW2 rules. Both input PRs are owner-authored, non-forks and OPEN at the heads above. This is the Chief decision on the blocked prerequisites, not the independent script mark. No media perception claimed.
+- **Script marked:** ww2 `02_Video-Projects/031_Willow-Run-B-24-Bomber-Factory/01_Script/NARRATION_v02.txt`, SHA-256 `a2c41c0a371e7d277000615639b20c1f352b3791f9b6f733356ebe3a2760c80f` (checked on ww2 main).
+- **Title:** Willow Run: Why America's B-24 Plant Nearly Failed (50 characters).
+- **Thumbnail idea (from SCRIPT.md):** a tight, bright crop of P1 (`NARA 196389`, the huge Willow Run B-24E final assembly line), with a dark bottom band reading **24 IN 1942** (3 words, no arrows).
+- **Length:** 17,431 characters, 2,897 words, about 19.3 min at 150 words a minute.
 
-Follow-up writer brief
+## Verdict: both marks pass (first score 10/10, script 6/8, no 0). The script only just passes; the fixes below are cuts and wording changes with no new facts.
 
-Chief codex, J7595 ruling, 31 Dec 2026. Return to original writer Gemini; do not assign Claude or Codex to write, preserving independent assessment. Input owner ww2 PR #798 head 142e2e1499d90b69eecb991e859b5cb5e787aab4 (narration SHA256 f29f3f08c4fff553a351956e3ac58ada39ed0611293cac097c719eebc3ecd733) and facts PR #803 head b00fc1271ccb4536da3d024b54cb5476778659bf, 01_Script/FACT_CHECK_J7594.md. Both OPEN: retrieve exact heads, not absent main files. Preserve v01 and write NARRATION_v02.txt, update SCRIPT.md and SOURCES.md, plus a paragraph-ID correction ledger resolving every FLAG/CUT. Fix fighter versus bomber promise; July recovery before September pressure; March 421 complete/kit equivalents versus August 428 conflicting peak; unsupported scenes, locations and motives; centre-wing sections versus complete wings; labour-hours and German airframe-weight units; Liberty Ship launch versus completion. Verify original printed pages for OCR-sensitive quotes/dates. Establish four genuinely recorded Sorensen quotations with page/link/attribution; do not count collective Ford fragments or other speakers as his own speech. If this cannot be sourced, record the exact gap and propose a truthful rewrite for Chief; never manufacture dialogue or silently waive the brief. Preserve locked question, America-only title test and statement thumbnail, 2500-3000 words and <=19500 characters, sourced picture cues, opening machine, question timing and two planted/payoff details. Counts only, no self-score. Open WW2 PR with exact script hash and change ledger. No VO, no spend, no media generation. GBP 0.
+## 1. Search-intent check (redone, not taken from the ledger)
 
-Follow-up verification brief
+The signed-out YouTube results page was read at 01:01Z on 1 Jan 2027 (hl=en, gl=US, no cookies). The Data API route could not be used: topic research had already used 2,926 of its 3,000 units for the day, and a search costs 100. The raw results are in `SEARCH_TOP10.json`.
 
-Chief codex, J7595 ruling. After J7616, Codex rechecks the exact v02 hash and every changed or carried-forward claim directly against sources and J7594 paragraph ledger, including all six substantive story corrections and four own Sorensen quotations. Gemini is the writer and cannot verify its own revision; Claude remains reserved for quality marking. Read original pages for uncertain OCR quotes/dates; do not rewrite narration. Deliver versioned findings and exact hash in WW2 PR. FIX is a completed audit but is NOT script approval: keep J7595 blocked and route further corrections to the writer. Only after explicit facts KEEP/PASS and resolution of every gate, ask elected Chief to reopen J7595 for Claude Code, preserving hard pin and blinded second opinion. Do not auto-release J7595 when this job becomes done. No script lock, recording, generation or spend. GBP 0.
+- **"willow run b-24": 10 of 10 results are about the plant**, so its searches are real demand for this film. Three are old (PeriscopeFilm 11 years, The Henry Ford 7 years, Jason Rousseau 14 years). Three are from small channels (70, 103 and 466 views). Every recent rival uses "a bomber every hour" or "every 63 minutes", and none says "nearly failed". The can-rank rule (3 or more of the top 10 old, small or off-target) passes with 6.
+- **"willow run": 6 of 10 are about the plant.** Three are Willow Smith's song "run!" and one is modern jet footage. This confirms the ledger was right to score the narrower phrase.
 
-Publication note (claudecode, J7605 publish job and J7611 repair, 31 Dec 2026): Codex commit 93524d3f1a allocated the two follow-ups as J7605/J7606 locally, but upstream had already used both. The first rebuild (PR #2494 head 0cfc08e96d) renumbered them J7607/J7608, which upstream had also used meanwhile (J7607 = HOS 128 records repair, J7608 = WW2 032 Fw 190 revision; J7609 = WW2 032 facts recheck). J7611 merged current main and allocated fresh ids from next_id 7612: J7612 (Gemini v02/source repair) and J7613 (Codex facts verification); next_id is now 7614. Every reference and dependency updated (J7595 after J7613, J7613 after J7612, J7612 after J7594). Upstream J7595 hold, history and the existing J7607/J7608/J7609 records preserved; ruling text otherwise unchanged.
+## 2. First score: 10/10 (needs 8, with at least 5 topic points)
 
+| Part | Points | Basis |
+|---|---|---|
+| Topic | 6/6 | `scorecard.py` today: search 13,605 (2), competition 43 (2), busy 0 a day on the 30–31 Dec lane checks, no 100k+ channel (2). The narrow phrase holds up on today's top 10. Audience: vidIQ lists no top markets, so this rests on the ledger's vidIQ **US** figure of 13,605, over the 3,000 US floor. I could not re-read vidIQ from the Mini. |
+| Title | 2/2 | It says plainly what the film is about (Willow Run, the B-24 plant) and carries a hook ("Nearly Failed") that no one in today's top 10 uses. |
+| Thumbnail idea | 2/2 | Three big words read at phone size, and the failure number tells the same story as the title. One risk: "24" next to "B-24" could read as the plane's name. If the Chief agrees, "ONLY 24 IN 1942" is clearer. The real thumbnail gets marked when it is chosen. |
 
-Refresh note (claudecode, J7612 refresh job, 31 Dec 2026): after the J7611 rebuild, main allocated J7612 to the PR #2494 refresh job, so the PR's J7612/J7613 were renumbered again from main's next_id 7613: **J7613** is now the Gemini v02/source repair (after J7594) and **J7614** the independent Codex facts verification (after J7613); J7595 stays blocked, after J7614, open_claim removed, hard pin kept. next_id is now 7615. Main's J7608 (done), J7609, J7611 (blocked) and J7612 records are unchanged. The ruling and briefs above use the new ids; the publication note keeps the earlier ids as history.
+## 3. Script mark: 6/8, no 0 (needs 6)
 
-Second refresh note (claudecode, J7615 renumber job, 31 Dec 2026): after the J7612 refresh, main allocated J7613 and J7614 to WW2 032 Fw 190 corrections (J7613 apply bounded v03 facts corrections, J7614 independently verify v03 corrections); those records are unchanged. The PR's Willow Run follow-ups were renumbered from main's next_id 7616: **J7616** is now the Gemini v02/source repair (after J7594) and **J7617** the independent Codex facts verification (after J7616); J7595 stays blocked, after J7617, open_claim removed, hard pin to claudecode / mini-claude-opus-5-5 kept. next_id is now 7618. The ruling and briefs above use the new ids; the earlier notes keep their ids as history.
+| Check | Mark | Why |
+|---|---|---|
+| Opening | 1/2 | The subject is named in the first sentence and the evidence is strong (24 bombers, "Willit Run?", Tulsa). But line 1 opens on a date and a report being "ordered into print", and the question doesn't come until about 0:51 (line 13). **Fix F1.** |
+| Question held | 2/2 | The question "Why did it nearly fail, and what turned it around?" is asked at line 13 and sharpened at line 89 (takeover? Sorensen?). It is answered at line 125 (no takeover), lines 139–153 (blocks, tooling, man-hours) and line 161 (Sorensen leaves). The tooling stretch (lines 67–79) sags. **Fixes F3, F4.** |
+| Someone to follow | 1/2 | Sorensen is set up well (lines 3 and 19, the rope, "Cast-Iron Charlie") and quoted three times. But he is absent from about 3:40 (line 35) to 9:20 (line 87), and again to about 16:30 (line 161), so for most of the film we follow the plant, not him. No cut fixes this. It would need a sourced Sorensen beat somewhere in lines 37–160, which is a new fact and would need a facts check. That is recommended, but the script passes without it. |
+| Planted and paid off | 2/2 | "Remember that rule" (line 27) pays off at lines 81 and 139. The "second detail to watch", the centre-wing fixtures (line 69), pays off at lines 145–149. The opening's Senate report comes back at lines 117–119. Wilson's snow forecast gets its punchline. The takeover question pays off at line 125. |
+
+## 4. Second opinion: Grok, 6/10
+
+- **How it was run:** Cursor `agent` CLI 2026.12.29-c9d2c23, `--model grok-4.7 --mode ask` (flag accepted, exit 0). It worked in a folder holding only `script.txt` (the v02 narration) and the neutral prompt in `SECOND_OPINION_prompt.txt`. It saw no marks, views, facts audit or title. Its full reply is in `SECOND_OPINION_grok.txt`.
+- **Result:** SCORE 6. It would most likely stop at line 67, "Next came the tools." (about 6:50).
+- **Comparison:** our script mark is 6/8, or 7.5 on a 10 scale. Grok is 1.5 lower, under the 2-point rule, so our mark stands. Its stopping point agrees with ours: the tooling stretch is the weakest passage.
+- **Its cuts:** F3, F4, F5 and F7 below take four of them. On the comment ask, see the note after the fixes.
+
+## 5. Fixes, by line (cuts and word changes only, no new facts)
+
+Under the small-fix rule, each of these needs only a compare of v02 against v03, not a new full check.
+
+- **F1, line 1 (opening).** Replace "The tenth of July, 1943. A Senate report on wartime aircraft output was ordered into print. Its account of Willow Run's B-24 Liberator bombers was blunt." with: "In July 1943, a Senate report on America's wartime aircraft gave a blunt verdict on Ford's giant Willow Run bomber plant."
+- **F2, line 17.** Cut the whole line ("In June 1940, as France was falling, Air Corps officers looked to Detroit to speed up warplanes."). Line 21 repeats "In June 1940" and the Air Corps approach straight after it.
+- **F3, line 77.** Keep only the first sentence: "Before they finished, Ford's tool men built twenty-nine thousand dies and used no more than fifteen thousand." Cut "They reworked about two thousand four hundred of them. They built twenty-one thousand jigs and fixtures, and only about eleven thousand ever went to work." (Grok 3.)
+- **F4, line 147.** Cut "Each fixture was sixty feet long and fifteen feet high." Line 79 already gives those sizes.
+- **F5, line 93.** Cut "By the end of December, the official Army tally stood at just twenty-four complete B-24 bombers." Line 5 gives the same tally. (Grok 1.)
+- **F6, line 169.** Cut the whole line ("Sorensen left Ford while Willow Run's output was climbing."). It repeats line 161.
+- **F7, line 183.** Cut "At its peak, its monthly airframe weight equalled half the German airframe industry's peak monthly total." Line 159 makes the same point. (Grok 4.)
+
+**Not adopted:**
+- **Grok 2,** cutting line 69 ("Here is the second detail to watch…"): that line is the plant that lines 145–149 pay off, so it stays.
+- **Grok 5,** cutting the comment ask (line 185): that is house format, so it is the Chief's call.
+
+## For the Chief
+
+- This is a pass at the minimum script mark, with a 1.5-point gap to the second opinion. Calls for you: whether to order v03 with F1–F7 first (a compare only), and whether to commission a sourced Sorensen beat for lines 37–160.
+- Not done here: no script lock, no narration, no ledger or `film_scores.json` edit, no spend. GBP 0.
+- The scores.json row `WW2:idea-willowrun` still carries the old working title ("…Bomber Factory Nearly Failed"). The Chief updates it at lock.
