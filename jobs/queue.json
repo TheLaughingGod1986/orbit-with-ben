@@ -333631,9 +333631,14 @@
           "at": "2027-01-01T01:18Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7639-wt codex/j7639-pickups"
+        },
+        {
+          "at": "2027-01-01T02:03Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-01T06:00:00Z"
         }
       ],
-      "remaining_action": "Privacy-review and publish both finished branches, then independent Chief review",
+      "remaining_action": "Await privacy cleanup and independent review in J7649 before Chief approval",
       "kind": "vo",
       "plain": "Corrects two unclear words using the original narration sentences",
       "progress": {
@@ -333653,9 +333658,9 @@
         "WW2:032"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7639-wt codex/j7639-pickups",
-        "check_at": "2027-01-01T07:18:56+00:00"
+        "type": "dependency",
+        "condition": "J7649 must remove account-wide counters from PR 825, independently assess corrected v02 evidence and companion ledger, and return exact heads for elected-Chief merge and narration ruling. J7641 FIX recorded; no VO approval yet.",
+        "check_at": "2027-01-01T06:00:00Z"
       }
     },
     {
