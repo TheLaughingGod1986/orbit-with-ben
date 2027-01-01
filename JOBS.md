@@ -109,6 +109,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7628 | mini | blocked | claudecode | – | assembly · Restore Fw 190 listening hold and non-producer routing |  |
 | J7629 | mini | blocked | gemini | – | studio · First-day check at 6 h: "Evolution: The Letter That Forced Darwin to Publish" (bJkyjRru668) |  |
 | J7630 | mini | claimed | gemini | 2027-01-01T02:15Z | 013 upload · studio · HOS 013: reconcile pinned-question evidence and repair only if needed |  |
+| J7631 | mini | open | – | – | review · Verify condition for J7625 |  |
+| J7632 | mini | open | – | – | review · Verify condition for J7626 |  |
 
 Recently finished:
 

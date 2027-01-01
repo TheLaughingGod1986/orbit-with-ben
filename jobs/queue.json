@@ -1,5 +1,5 @@
 {
-  "next_id": 7631,
+  "next_id": 7633,
   "jobs": [
     {
       "id": "J0886",
@@ -332323,6 +332323,11 @@
           "at": "2026-12-31T22:16Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2027-01-01T00:15:00Z"
+        },
+        {
+          "at": "2027-01-01T00:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J7631"
         }
       ],
       "remaining_action": "Chief ruling: no VO PASS or second take; wait for non-Gemini audio_input listening (J7626) before Chief VO decision",
@@ -332349,10 +332354,11 @@
       "hold": {
         "type": "capability",
         "condition": "Acting-Chief ruling (jobs/reviews/J7625/REVIEW.md, commit 1b0a52cf21): fw190_vo_v01 already recorded from locked v05 (NAS WAV SHA-256 55e848fbcf026a7be94532b489ef0e0c4cc94956cf442a624d2eb602754e28a8; ww2 PR #815, OWB PR #2501); no second take or credit spend authorised. Waiting for independent non-producing listening evidence with demonstrated audio_input (J7626, non-Gemini) before elected Chief decides J7625.",
-        "check_at": "2027-01-01T00:15:00Z",
+        "check_at": "2027-01-01T01:16:55+00:00",
         "requires": [
           "audio_input"
-        ]
+        ],
+        "recheck_task": "J7631"
       }
     },
     {
@@ -332428,6 +332434,11 @@
           "at": "2026-12-31T22:04Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-01T00:15:00Z"
+        },
+        {
+          "at": "2027-01-01T00:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J7632"
         }
       ],
       "remaining_action": "Route independent listening review to a non-producer with demonstrated audio input",
@@ -332464,10 +332475,11 @@
       "hold": {
         "type": "capability",
         "condition": "Video Understanding synthetic media probe returned audio content omitted because you do not support audio input. Independent full-narration listening requires a session with demonstrated audio perception; no verdict issued.",
-        "check_at": "2027-01-01T00:15:00Z",
+        "check_at": "2027-01-01T01:16:55+00:00",
         "requires": [
           "audio_input"
-        ]
+        ],
+        "recheck_task": "J7632"
       }
     },
     {
@@ -332769,6 +332781,74 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J7631",
+      "title": "Verify condition for J7625",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7625: Acting-Chief ruling (jobs/reviews/J7625/REVIEW.md, commit 1b0a52cf21): fw190_vo_v01 already recorded from locked v05 (NAS WAV SHA-256 55e848fbcf026a7be94532b489ef0e0c4cc94956cf442a624d2eb602754e28a8; ww2 PR #815, OWB PR #2501); no second take or credit spend authorised. Waiting for independent non-producing listening evidence with demonstrated audio_input (J7626, non-Gemini) before elected Chief decides J7625.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7625 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-01T00:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T00:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief ruling: no VO PASS or second take; wait for non-Gemini audio_input listening (J7626) before Chief VO decision",
+      "kind": "review",
+      "recheck_of": "J7625",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "due": "2027-01-01T01:16:55+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J7632",
+      "title": "Verify condition for J7626",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7626: Video Understanding synthetic media probe returned audio content omitted because you do not support audio input. Independent full-narration listening requires a session with demonstrated audio perception; no verdict issued.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7626 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-01T00:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-01T00:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Route independent listening review to a non-producer with demonstrated audio input",
+      "kind": "review",
+      "recheck_of": "J7626",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "due": "2027-01-01T01:16:55+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
