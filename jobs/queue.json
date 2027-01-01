@@ -347401,13 +347401,13 @@
       "stage": "script",
       "after": "J7788",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T23:30Z",
-      "eta": "2027-01-02T01:30Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T23:27Z",
-      "result": "",
+      "result": "For held J7782 (Chief/original checker, small-fixes compare): ww2 PR #887 (claudecode/J7795, commit 25081556, stacked on #877 c2e4c518). NARRATION_v04.txt sha256 5309e6efe18a427912746ce9371a002905edc167f1ce37f1a2026e55a3b2c6b7, 2661 words, 14857 chars, ~17:44@150wpm. Only J7788 fixes 1-6 (fix 4 bridge 'One week before that long flight came a raid that emptied Herron's hut.'); each old string found exactly once; J7795_verify.py rebuilds v04 from v03 byte-identical, changed lines 5,45,69,77,79,133,157 only. Question 0:25-0:32, anoxia last part 80.1-86.4%. SCRIPT.md timings/beats/cues aligned; source-method note kept for description (guardrail 5); Warsaw counts off screen (guardrail 6). No targeted-review passage needed. Not marked, not locked, no PASS. GBP 0.",
       "history": [
         {
           "at": "2027-01-01T23:27Z",
@@ -347433,6 +347433,11 @@
           "at": "2027-01-01T23:33Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: v04 written (5309e6ef, 2661 words, 14857 chars); SCRIPT.md timings/cues aligned; verifier passes"
+        },
+        {
+          "at": "2027-01-01T23:34Z",
+          "by": "claudecode",
+          "what": "done: For held J7782 (Chief/original checker, small-fixes compare): ww2 PR #887 (claudecode/J7795, commit 25081556, stacked on #877 c2e4c518). NARRATION_v04.txt sha256 5309e6efe18a427912746ce9371a002905edc167f1ce37f1a2026e55a3b2c6b7, 2661 words, 14857 chars, ~17:44@150wpm. Only J7788 fixes 1-6 (fix 4 bridge 'One week before that long flight came a raid that emptied Herron's hut.'); each old string found exactly once; J7795_verify.py rebuilds v04 from v03 byte-identical, changed lines 5,45,69,77,79,133,157 only. Question 0:25-0:32, anoxia last part 80.1-86.4%. SCRIPT.md timings/beats/cues aligned; source-method note kept for description (guardrail 5); Warsaw counts off screen (guardrail 6). No targeted-review passage needed. Not marked, not locked, no PASS. GBP 0."
         }
       ],
       "remaining_action": "Writing diff evidence, then ww2 PR and return to J7782",
