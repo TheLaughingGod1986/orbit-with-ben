@@ -355582,13 +355582,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T11:27Z",
-      "eta": "2027-01-02T11:57Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-02T10:25Z",
-      "result": "",
+      "result": "Chief KEEP: whole diff privacy-clean, CI green, 40 cleanup removals logged and all three retained NAS sizes/SHA-256 independently verified. PR2558 merged at 7db55e35183310aa383b45b4deb60681db2db618, GitHub MERGED confirmed. Recovery accepted; 20/40 GB target NOT met. Follow-up J7884 after J7878 measures byte-level offload progress and recovers eligible headroom. Original J7869 can close with residual work delegated.",
       "history": [
         {
           "at": "2027-01-02T10:25Z",
@@ -355619,6 +355619,11 @@
           "at": "2027-01-02T11:27Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T11:27Z",
+          "by": "codex",
+          "what": "done: Chief KEEP: whole diff privacy-clean, CI green, 40 cleanup removals logged and all three retained NAS sizes/SHA-256 independently verified. PR2558 merged at 7db55e35183310aa383b45b4deb60681db2db618, GitHub MERGED confirmed. Recovery accepted; 20/40 GB target NOT met. Follow-up J7884 after J7878 measures byte-level offload progress and recovers eligible headroom. Original J7869 can close with residual work delegated."
         }
       ],
       "remaining_action": "Privacy-review and publish J7869's commit, then park the PR for merge",
@@ -355640,7 +355645,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "7db55e35183310aa383b45b4deb60681db2db618"
     },
     {
       "id": "J7879",
