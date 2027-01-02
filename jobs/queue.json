@@ -1,5 +1,5 @@
 {
-  "next_id": 7855,
+  "next_id": 7856,
   "jobs": [
     {
       "id": "J0886",
@@ -352847,6 +352847,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7855",
+      "title": "WW2 039: correct pickup head splice using existing recording",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling on J7843: FIX, adopting independent J7851 review in OWB PR 2550. WW2 PR 916 head 9438b47a remains unchanged; later recovery wrongly ignored FIX. Re-splice existing pickup into v03 with quiet head boundaries measured from PCM (J7851 suggests old 433.66s, pickup 0.03s; retain tail 8.880s). No TTS, new credits or spoken changes. Recompute exact delta, timings, part boundaries and ask window; verify unchanged prefix/suffix PCM, quiet boundaries, decode, dual transcript and neighbour loudness within 1 LU. Keep raw gate FAIL visible; resolve lay/laid against locked script and independent evidence without claiming listening. Save checksum-verified NAS copy and update WW2 PR 916 records from clean worktree. Queue independent non-producer review immediately, then return parent J7843 to Chief with evidence. No VO acceptance, picture release or merges until corrected take independently checked. Do not recover v02 as complete again. Existing spend PR 2548 unchanged.",
+      "ref": "",
+      "film": "039",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T06:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T06:40Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Re-splice at quiet boundaries and obtain independent review",
+      "kind": "assembly",
+      "plain": "Fixes the narration join without recording again"
     }
   ],
   "focus": [
