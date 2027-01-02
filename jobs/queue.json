@@ -349960,17 +349960,22 @@
           "at": "2027-01-02T03:21Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Spliced v02 WAV/MP3 (783.92s, +10.380s shift, 0.84s gaps each side, -20.18 LUFS / -3.96 dBTP, Scribe 97.42% vs v06)"
+        },
+        {
+          "at": "2027-01-02T03:24Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Dual-ASR passed: isolated subscribe 100.0% on both Scribe & faster-whisper small.en; join window & full v02 (783.92s) verified with zero clipped words"
         }
       ],
-      "remaining_action": "Run independent local faster-whisper verification on subscribe take, join window, and full v02",
+      "remaining_action": "Preserve v02 media on NAS, open ww2 review PR & sanitized OWB ledger PR, and park for Chief",
       "due": "2027-01-04T18:00:00Z",
       "kind": "vo",
       "plain": "Records one extra sentence for the Midway torpedo plane film",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2027-01-02T03:21Z",
+        "at": "2027-01-02T03:24Z",
         "by": "gemini",
         "plan": [
           "Inspect base VO & dry-run subscribe take",
@@ -349979,7 +349984,7 @@
           "Run decode, loudness, boundary & dual-ASR checks",
           "Copy to NAS, open ww2 PR & park for Chief"
         ],
-        "note": "Spliced v02 WAV/MP3 (783.92s, +10.380s shift, 0.84s gaps each side, -20.18 LUFS / -3.96 dBTP, Scribe 97.42% vs v06)"
+        "note": "Dual-ASR passed: isolated subscribe 100.0% on both Scribe & faster-whisper small.en; join window & full v02 (783.92s) ve"
       },
       "taskKeys": [
         "WW2:034"
