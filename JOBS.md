@@ -126,6 +126,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7875 | mini | open (after J7846) | – | – | 039 picture · review · WW2 039 U-505: picture review |  |
 | J7876 | mini | open (after J7875) | – | – | 039 edit · assembly · WW2 039 U-505: first cut on the passed narration |  |
 | J7877 | mini | open (after J7876) | – | – | 039 edit · qa · WW2 039 U-505: independent check and film score of the first cut |  |
+| J7878 | mini | open | – | – | for claudecode · assembly · Publish J7869 via Claude Code after privacy review (aaa81a8eeb) |  |
 
 Recently finished:
 
