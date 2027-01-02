@@ -350060,9 +350060,14 @@
           "at": "2027-01-02T03:42Z",
           "by": "relay",
           "what": "condition verification queued: J7829"
+        },
+        {
+          "at": "2027-01-02T03:45Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-02T05:00:00Z"
         }
       ],
-      "remaining_action": "J7828: finish lock/timing validation, final ruling and safe record merges; media rehash already verified",
+      "remaining_action": "J7828: finish lock/timing validation, final tool-only ruling, safe merges (WW2 PR #912, OWB PR #2545) and 034 status update",
       "due": "2027-01-04T18:00:00Z",
       "kind": "vo",
       "plain": "Records one extra sentence for the Midway torpedo plane film",
@@ -350086,9 +350091,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief review update: independent NAS probe completed successfully: all 22 manifest hashes and sizes match; retained PCM before 173.595s and after 173.605s (+10.380s) is byte-identical; duration 783.92s. Documentary dual-ASR, silence gaps and levels support acceptance. J7828 completes exact lock/timing validation, final tool-only ruling, safe merges and stage update. Earlier NAS-stall note superseded.",
-        "check_at": "2027-01-02T04:42:18+00:00",
-        "recheck_task": "J7829"
+        "condition": "Dependency J7828 (kind=chief) is still open/unclaimed: elected Chief must finish exact v06 lock/shifted-timing validation, record final tool-only VO ruling, safely merge WW2 PR #912 (59018605, OPEN/CLEAN) and OWB PR #2545 (645bbb21, OPEN), update ww2 034 status.json (vo=review), and close J7822. Prior independent NAS 22-file hash & PCM verification (#8298055343) and LOCK.md v06 hash (c6e12a40) remain intact.",
+        "check_at": "2027-01-02T05:00:00Z",
+        "last_recheck": "J7829",
+        "checked_at": "2027-01-02T03:45:43+00:00",
+        "checked_by": "gemini"
       }
     },
     {
