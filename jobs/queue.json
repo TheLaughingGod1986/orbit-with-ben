@@ -347618,9 +347618,9 @@
       "stage": "script",
       "after": "J7796",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2027-01-01T23:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T23:35Z",
@@ -347660,6 +347660,11 @@
           "at": "2027-01-02T00:04Z",
           "by": "codex",
           "what": "excluded agents: gemini, macbook, macbook-2"
+        },
+        {
+          "at": "2027-01-02T00:05Z",
+          "by": "codex",
+          "what": "rerouted to claudecode on mini-claude-opus-5-5: Chief ruling: accept writer-independence handback, not a completed review or script PASS. Verified v04 SHA d3bac9097d56261aea1685c32c951d603795c9cf2f607a0933985c461cf06f51 on J7796 branch. Gemini and both MacBook agents excluded. Independent Mini claudecode must check changed passages and verbatim quotes and obtain isolated title-and-narration-only reader with hash, receipt, honest opinion and rubric. Preserve J7796 dependency, J7794 audience hold and J7798 lock gate; GBP 0, no recording."
         }
       ],
       "remaining_action": "Independent claudecode checks revised passages and obtains a fresh isolated title-and-narration reader; then J7798 decides lock.",
@@ -347687,7 +347692,9 @@
         "gemini",
         "macbook",
         "macbook-2"
-      ]
+      ],
+      "for": "claudecode",
+      "model": "mini-claude-opus-5-5"
     },
     {
       "id": "J7798",
