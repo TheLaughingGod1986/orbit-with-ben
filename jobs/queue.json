@@ -351972,9 +351972,14 @@
           "at": "2027-01-02T11:34Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Tool checks done: decode PASS, sfx_kit mix PASS (-15.4 LUFS / -1.4 dBTP), QR PASS (all early+end frames decode exact URL), label_check PASS, max hold 11.72 s; FOUND burned-in & SRT caption spelling errors (Burt Ernest x30/32, missing period 'screen They', 'thin hinge strip')"
+        },
+        {
+          "at": "2027-01-02T11:35Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: All 100 slots, 5 diagrams, 2 F2 film windows, quote cards, QR frames, and 168x94 first look visually checked; only real defect is Scribe Burt/Ernest + missing-period + hinge-strip burned-in/SRT captions across 38 slots"
         }
       ],
-      "remaining_action": "Completing frame-by-frame visual inspection and deciding fix list vs ready",
+      "remaining_action": "Scoring all five film checks, both must-passes, and blind reader results",
       "due": "2027-01-09T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the TBF Avenger film",
@@ -351987,9 +351992,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2027-01-02T11:34Z",
+        "at": "2027-01-02T11:35Z",
         "by": "gemini",
         "plan": [
           "Inspect cut and prior reviews",
@@ -351999,7 +352004,7 @@
           "Update film_scores.json and review",
           "Stage for Ben or park fixes for Chief"
         ],
-        "note": "Tool checks done: decode PASS, sfx_kit mix PASS (-15.4 LUFS / -1.4 dBTP), QR PASS (all early+end frames decode exact URL"
+        "note": "All 100 slots, 5 diagrams, 2 F2 film windows, quote cards, QR frames, and 168x94 first look visually checked; only real "
       },
       "for": "gemini",
       "model": "gemini-argon",
