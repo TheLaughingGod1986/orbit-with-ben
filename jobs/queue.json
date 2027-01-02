@@ -350556,13 +350556,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-02T03:43Z",
-      "eta": "2027-01-02T05:43Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-02T03:42Z",
-      "result": "",
+      "result": "UNMET: J7822 remains blocked on dependency J7828 (still open/unclaimed). Verified WW2 PR #912 (59018605, OPEN/CLEAN), OWB PR #2545 (645bbb21, OPEN), ww2 034 status.json (vo=review), and LOCK.md v06 hash (c6e12a40) intact; Codex independent NAS probe (#8298055343) stands. Recorded wait on J7822 with --type dependency --check-at 2027-01-02T05:00:00Z --recheck J7829. GBP 0; no merge, spend, upload, listening, or PASS claimed.",
       "history": [
         {
           "at": "2027-01-02T03:42Z",
@@ -350598,6 +350598,11 @@
           "at": "2027-01-02T03:46Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded unmet dependency wait on J7822 (--type dependency, --recheck J7829, next check 2027-01-02T05:00:00Z)"
+        },
+        {
+          "at": "2027-01-02T03:46Z",
+          "by": "gemini",
+          "what": "done: UNMET: J7822 remains blocked on dependency J7828 (still open/unclaimed). Verified WW2 PR #912 (59018605, OPEN/CLEAN), OWB PR #2545 (645bbb21, OPEN), ww2 034 status.json (vo=review), and LOCK.md v06 hash (c6e12a40) intact; Codex independent NAS probe (#8298055343) stands. Recorded wait on J7822 with --type dependency --check-at 2027-01-02T05:00:00Z --recheck J7829. GBP 0; no merge, spend, upload, listening, or PASS claimed."
         }
       ],
       "remaining_action": "Completing J7829 and posting studio thread report",
