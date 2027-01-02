@@ -126,6 +126,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7885 | mini | claimed | claudecode | 2027-01-02T13:40Z | 035 edit · assembly · WW2 035: repair quote timing records and assess one redundant passage |  |
 | J7886 | mini | open (after J7885) | – | – | 035 edit · qa · WW2 035: independently review J7885 repair and pacing decision |  |
 | J7887 | mini | claimed | macbook-2 | 2027-01-02T13:39Z | review · Verify condition for J7868 |  |
+| J7888 | mini | open | – | – | 039 edit · assembly · WW2 039: fix opening and Lange detour, round 1 |  |
 
 Recently finished:
 
