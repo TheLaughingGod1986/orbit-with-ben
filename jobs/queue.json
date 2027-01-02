@@ -351903,13 +351903,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2027-01-02T04:51Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
-      "result": "parked for Chief: repair delivered in WW2 PR #916 and spend OWB PR #2548; independent non-producer review J7851 must disposition raw voice-gate flags before VO acceptance and merges",
+      "result": "",
       "history": [
         {
           "at": "2027-01-02T04:48Z",
@@ -351980,6 +351980,11 @@
           "at": "2027-01-02T06:31Z",
           "by": "codex",
           "what": "remaining action: Re-splice existing pickup into v03 without TTS; verify quiet joins/timings, resolve lay/laid with independent review, then Chief VO acceptance and record merges."
+        },
+        {
+          "at": "2027-01-02T06:31Z",
+          "by": "codex",
+          "what": "reopened: J7854 verification: J7851 is DONE with independent FIX in PR 2550 at 52900fb5; exact PR 916 head remains 9438b47a. Current PCM probe confirms old onset at 433.70, quiet 433.66 at -84.82 dBFS, pickup 0.03 at -83.52 dBFS, and boundary -8207 to 0. Review condition satisfied; reopen for correction only, not acceptance."
         }
       ],
       "remaining_action": "Re-splice existing pickup into v03 without TTS; verify quiet joins/timings, resolve lay/laid with independent review, then Chief VO acceptance and record merges.",
@@ -351987,30 +351992,9 @@
       "kind": "vo",
       "plain": "Reads one sentence of the U-505 film again and joins it in",
       "mini_only": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2027-01-02T05:02Z",
-        "by": "codex",
-        "plan": [
-          "Verify lock and pickup inputs",
-          "Record one sentence",
-          "Join and verify timing and transcripts",
-          "Commit records and hand over"
-        ],
-        "note": "Repair evidence committed/pushed as WW2 PR #916 (9438b47a); spend OWB PR #2548 (095e7887a5). Both checks green. Master/p"
-      },
       "taskKeys": [
         "WW2:039"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "MET 06:27Z (J7854): J7851 done with independent FIX for exact WW2 PR 916 head 9438b47a (head unchanged, PR open); evidence OWB PR #2550 jobs/reviews/J7851/REVIEW.md. FIX = re-splice head at ~433.66 with pickup trim ~0.03, same pickup, no new TTS. Chief to rule: reopen J7843 for the re-splice, raw gate flags, VO acceptance, PRs #916/#2548/#2550.",
-        "check_at": "2027-01-02T08:30:00Z",
-        "last_recheck": "J7854",
-        "checked_at": "2027-01-02T06:26:25+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2027-01-02T06:28Z"
     },
     {
