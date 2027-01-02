@@ -353573,13 +353573,13 @@
       "stage": "vo",
       "after": "J7858",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T08:42Z",
-      "eta": "2027-01-02T10:42Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2027-01-02T07:04Z",
-      "result": "",
+      "result": "J7863 completed acceptance publication: WW2 930/916 merged aad7e244; OWB 2548 merged 62f7f8b0, 2552 merged acca8ac7, ruling 2553 already merged. Required exact-head CI run 53273186948 SUCCESS; thread 8302942607 records empty PR-rollup handling. Existing v03 ruling remains, tool-only.",
       "history": [
         {
           "at": "2027-01-02T07:04Z",
@@ -353640,6 +353640,11 @@
           "at": "2027-01-02T08:42Z",
           "by": "codex",
           "what": "step 3 of 3 done: J7863 completed all required merges and verified main ancestry; exact-head required CI succeeded."
+        },
+        {
+          "at": "2027-01-02T08:42Z",
+          "by": "codex",
+          "what": "done: J7863 completed acceptance publication: WW2 930/916 merged aad7e244; OWB 2548 merged 62f7f8b0, 2552 merged acca8ac7, ruling 2553 already merged. Required exact-head CI run 53273186948 SUCCESS; thread 8302942607 records empty PR-rollup handling. Existing v03 ruling remains, tool-only."
         }
       ],
       "remaining_action": "Record completed acceptance and handoff",
@@ -353659,7 +353664,8 @@
           "Merge approved records and close parent"
         ],
         "note": "J7863 completed all required merges and verified main ancestry; exact-head required CI succeeded."
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/930"
     },
     {
       "id": "J7860",
