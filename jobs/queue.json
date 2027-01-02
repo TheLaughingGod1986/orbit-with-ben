@@ -351167,9 +351167,14 @@
           "at": "2027-01-02T04:52Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-02T04:52Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Step 1 done: PR #907 (3bee6f02) inspected, NARRATION_v06.txt SHA-256 verified, allocate_j7812cc.py re-run exits 0 with zero diff"
         }
       ],
-      "remaining_action": "Inspecting PR #907, script, provenance, and running allocate_j7812cc.py",
+      "remaining_action": "Checking all 116 CSV allocation rows against locked-v06 script and ARCHIVE_PROVENANCE.md",
       "due": "2027-01-04T18:00:00Z",
       "kind": "review",
       "model": "gemini-agy",
@@ -351180,7 +351185,7 @@
         "claudecode"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
         "at": "2027-01-02T04:52Z",
         "by": "gemini",
@@ -351191,7 +351196,8 @@
           "Check M02 windows against TRIAGE_M02 sheets and M02 video",
           "Check ten spares and gap list in ALLOCATION_J7812cc.json",
           "Write and publish independent review verdict in PR 907"
-        ]
+        ],
+        "note": "Step 1 done: PR #907 (3bee6f02) inspected, NARRATION_v06.txt SHA-256 verified, allocate_j7812cc.py re-run exits 0 with z"
       },
       "taskKeys": [
         "WW2:036"
