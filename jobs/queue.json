@@ -355342,9 +355342,14 @@
           "at": "2027-01-02T11:52Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Steps 2-3 done: P90 recropped from NARA 57_archive (all 7 recrops SHA-verified on NAS); WORDS_v02_J7873.json chapter-locked; TIMELINE_J7873_v01.json (121 slots, 92.39% archive, label_check PASS, repeat_hold PASS); animated G01-G06 rendered & visually checked; 77 quote overlays (0 unmatched), 437 SRT cues, 360px QR [289.4-303.4s] + end card [990.373-1000.373s], GROWTH/DECAY SHA verified"
+        },
+        {
+          "at": "2027-01-02T11:53Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Smoke test PASS on 5 slots (W001, W008 F06, W009 G01, W037 QR, W121 end card + fade); Apple Vision decoded QR from rendered W037 & W121 MP4 frames. Launched detached tmux session J7873-render -> ~/_desk/logs/J7873-render.log (.done)"
         }
       ],
-      "remaining_action": "Inspect smoke frames, launch detached full picture render + mix + checks + NAS copy in tmux",
+      "remaining_action": "Wait for detached tmux J7873-render (picture + GROWTH/DECAY mix + checks + NAS copy), then inspect rendered frames and open ww2 PR",
       "due": "2027-01-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the M18 Hellcat film",
@@ -355352,7 +355357,7 @@
       "progress": {
         "step": 3,
         "of": 6,
-        "at": "2027-01-02T11:52Z",
+        "at": "2027-01-02T11:53Z",
         "by": "gemini",
         "plan": [
           "Patch allocation for review fixes",
@@ -355362,7 +355367,7 @@
           "Checks (label, mix, decode, hold, repeat)",
           "NAS master + ww2 PR"
         ],
-        "note": "Steps 2-3 done: P90 recropped from NARA 57_archive (all 7 recrops SHA-verified on NAS); WORDS_v02_J7873.json chapter-loc"
+        "note": "Smoke test PASS on 5 slots (W001, W008 F06, W009 G01, W037 QR, W121 end card + fade); Apple Vision decoded QR from rende"
       },
       "taskKeys": [
         "WW2:037"
