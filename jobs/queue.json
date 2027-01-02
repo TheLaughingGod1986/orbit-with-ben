@@ -352840,13 +352840,13 @@
       "stage": "picture",
       "after": "J7843",
       "eta_min": 180,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-02T09:43Z",
-      "eta": "2027-01-02T12:43Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
-      "result": "",
+      "result": "ww2 PR #932 (head 9a90e2f3, not merged): harvest on NAS 03_Picture/J7846; MOTION_WINDOWS (0-30 s flag-free); ALLOCATION_J7846 136 shots, 94.9% archive, holds <=12 s, 60 s repeats, 6 code drawings, gaps + 10 spares. Chief call: M03/M04 rights (Undetermined; without them 66.2%).",
       "history": [
         {
           "at": "2027-01-02T04:48Z",
@@ -352912,6 +352912,11 @@
           "at": "2027-01-02T09:48Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Step 1 done: motion flag windows checked on real frames (MOTION_WINDOWS_J7846.md); 0-30 s uses M01 09:22-10:25 + M02 00:32-00:54, flag-free. Allocation draft passes all checks (137 shots, 94.9% archive, 6 code drawings)"
+        },
+        {
+          "at": "2027-01-02T09:53Z",
+          "by": "claudecode",
+          "what": "done: ww2 PR #932 (head 9a90e2f3, not merged): harvest on NAS 03_Picture/J7846; MOTION_WINDOWS (0-30 s flag-free); ALLOCATION_J7846 136 shots, 94.9% archive, holds <=12 s, 60 s repeats, 6 code drawings, gaps + 10 spares. Chief call: M03/M04 rights (Undetermined; without them 66.2%)."
         }
       ],
       "remaining_action": "Write spares + gap list, commit allocation to PR 932",
