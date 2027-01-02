@@ -352285,9 +352285,14 @@
           "at": "2027-01-02T08:54Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T08:55Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Independent checker: verify the exact USS Texas cut, resolve picture and sound concerns, score it, and send it to Ben only if every check passes.",
+      "remaining_action": "Locate the exact first cut and its build evidence",
       "due": "2027-01-13T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the USS Texas film",
@@ -352302,16 +352307,22 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2027-01-02T08:17Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "at": "2027-01-02T08:55Z",
+        "by": "codex",
+        "plan": [
+          "Locate cut and evidence",
+          "Check picture captions and sound",
+          "Score and record review"
+        ]
       },
       "excluded_agents": [
         "claudecode"
       ],
       "for": "codex",
-      "model": "gpt-6-astra"
+      "model": "gpt-6-astra",
+      "taskKeys": [
+        "WW2:035"
+      ]
     },
     {
       "id": "J7843",
