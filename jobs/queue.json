@@ -348118,10 +348118,10 @@
       "stage": "vo",
       "after": "J7802",
       "eta_min": 90,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2027-01-02T01:03Z",
-      "eta": "2027-01-02T02:33Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T00:52Z",
       "result": "",
@@ -348150,6 +348150,11 @@
           "at": "2027-01-02T01:06Z",
           "by": "codex",
           "what": "step 1 of 3 done: Single take launched in tmux J7803-vo; log /Users/benjaminoats/_desk/logs/J7803-vo.log; completion /Users/benjaminoats/_desk/logs/J7803-vo.done. Do not launch another copy. Exact adapter preserves all 1975 words in four paragraph-bounded chapters; live reserve check passed."
+        },
+        {
+          "at": "2027-01-02T01:06Z",
+          "by": "codex",
+          "what": "released: Detached recording running: tmux J7803-vo; /Users/benjaminoats/_desk/logs/J7803-vo.log; /Users/benjaminoats/_desk/logs/J7803-vo.done. Missing done means still running: do not duplicate. Worktree /Volumes/MiniWork/scratch/J7803-ww2 branch codex/J7803-034-vo; audio /Volumes/MiniWork/scratch/J7803/02_Video-Projects/034_TBF-Avenger-At-Midway/02_Voiceover. Next read exit/log, finish Scribe plus local second-transcriber/tail/decode/level checks, bounded agreed-error pickups if needed, checksum NAS copy, sanitized ww2 records PR, then review handoff. Lock hash 9912c46444e5776694ae14bb78b5f169dbc31cf7d1d5393c20ebc7ceddd63c9e. No PASS or listening claimed."
         }
       ],
       "remaining_action": "Wait for the detached take, then run the second transcriber, inspect discrepancies, preserve NAS media and open the records PR",
