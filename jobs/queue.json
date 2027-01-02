@@ -351924,16 +351924,21 @@
           "at": "2027-01-02T05:23Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Downloaded full-res SC 195544 (5485x4457), Brest M18 firing (5071x3800), 12Fi687, SC 201509, and 5 YouTube comparators; locked crop (485,1200,5485,3497) and hook NO ROOF VS PANTHERS"
+        },
+        {
+          "at": "2027-01-02T05:25Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Verified colour donor exact 1280x588 alignment (0,0 shift across all 5 crew/hull patches, edge r=0.978) and exact 0.0000 MAE pre-JPEG luminance projection"
         }
       ],
-      "remaining_action": "Generating historically accurate colour chroma layer for SC 195544 and building A, B, C candidates",
+      "remaining_action": "Building final A/B/C deliverables, luminance proof sheet, and 168px review sheet via build_j7847.py",
       "due": "2027-01-12T18:00:00Z",
       "kind": "thumb",
       "plain": "Designs three thumbnails for the M18 Hellcat film, one with the crew in colour",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2027-01-02T05:23Z",
+        "at": "2027-01-02T05:25Z",
         "by": "gemini",
         "plan": [
           "Inspect 037 sources and WW2 thumbnail conventions",
@@ -351942,7 +351947,7 @@
           "Prove exact greyscale luminance match and 168px feed readability",
           "Commit in worktree, open ww2 PR, and report"
         ],
-        "note": "Downloaded full-res SC 195544 (5485x4457), Brest M18 firing (5071x3800), 12Fi687, SC 201509, and 5 YouTube comparators; "
+        "note": "Verified colour donor exact 1280x588 alignment (0,0 shift across all 5 crew/hull patches, edge r=0.978) and exact 0.0000"
       },
       "taskKeys": [
         "WW2:037"
