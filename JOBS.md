@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7587 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T075 post-public start confirmation (PZO2oYYhAcE) | J7586 |
 | J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T075 14-day thumbnail test result readback (PZO2oYYhAcE) | J7586 |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
-| J7685 | mini | open (after J7253) | – | – | facts · J7540: complete February subject wave coverage after launch check |  |
+| J7685 | mini | claimed | gemini | 2027-01-02T10:19Z | facts · J7540: complete February subject wave coverage after launch check |  |
 | J7703 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7705 | mini | blocked | codex | – | review · J7692 private follow-up: reconcile | J7692 |
 | J7707 | mini | blocked | codex | – | review · J7692 private follow-up: readouts | J7692 |
