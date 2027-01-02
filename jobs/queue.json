@@ -349331,9 +349331,14 @@
           "at": "2027-01-02T01:50Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:51Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check changed lines against sources and mark the script",
+      "remaining_action": "Inspecting 039 script versions, git diff, and sources",
       "due": "2027-01-06T12:00:00Z",
       "kind": "facts",
       "plain": "Checks the facts and marks the rewritten script about the men who boarded a sinking U-boat",
@@ -349341,12 +349346,17 @@
         "claudecode"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-02T01:50Z",
+        "step": 1,
+        "of": 5,
+        "at": "2027-01-02T01:51Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect 039 script changes & sources",
+          "Verify every changed line & quote",
+          "Add subscribe beat & exact-wording fixes",
+          "Score script mark & check metrics",
+          "Open PR, report & park for Chief"
+        ]
       }
     },
     {
