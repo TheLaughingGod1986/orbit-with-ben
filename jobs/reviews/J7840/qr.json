@@ -1,0 +1,104 @@
+{
+ "video": "c47_first_cut_v01.mp4",
+ "expected_url": "https://www.youtube.com/@FieldOrderHistory?sub_confirmation=1",
+ "note": "Frames extracted via ffmpeg from rendered MP4 and decoded with zxing-cpp. Negative controls verify QR is absent outside its two windows (421.68-435.68 s and 766.458-781.96 s).",
+ "frames": {
+  "f_418.0_before_early_qr.png": {
+   "time_s": 418.0,
+   "tag": "before_early_qr",
+   "expect_qr": false,
+   "decoded": [],
+   "positions": [],
+   "ok": true
+  },
+  "f_422.5_early_qr_start.png": {
+   "time_s": 422.5,
+   "tag": "early_qr_start",
+   "expect_qr": true,
+   "decoded": [
+    "https://www.youtube.com/@FieldOrderHistory?sub_confirmation=1"
+   ],
+   "positions": [
+    "83x707 373x707 373x997 83x997"
+   ],
+   "ok": true
+  },
+  "f_428.0_early_qr_mid.png": {
+   "time_s": 428.0,
+   "tag": "early_qr_mid",
+   "expect_qr": true,
+   "decoded": [
+    "https://www.youtube.com/@FieldOrderHistory?sub_confirmation=1"
+   ],
+   "positions": [
+    "83x707 373x707 373x997 83x997"
+   ],
+   "ok": true
+  },
+  "f_435.0_early_qr_end.png": {
+   "time_s": 435.0,
+   "tag": "early_qr_end",
+   "expect_qr": true,
+   "decoded": [
+    "https://www.youtube.com/@FieldOrderHistory?sub_confirmation=1"
+   ],
+   "positions": [
+    "83x707 373x707 373x997 83x997"
+   ],
+   "ok": true
+  },
+  "f_437.0_after_early_qr.png": {
+   "time_s": 437.0,
+   "tag": "after_early_qr",
+   "expect_qr": false,
+   "decoded": [],
+   "positions": [],
+   "ok": true
+  },
+  "f_765.0_before_end_qr.png": {
+   "time_s": 765.0,
+   "tag": "before_end_qr",
+   "expect_qr": false,
+   "decoded": [],
+   "positions": [],
+   "ok": true
+  },
+  "f_768.0_end_qr_start.png": {
+   "time_s": 768.0,
+   "tag": "end_qr_start",
+   "expect_qr": true,
+   "decoded": [
+    "https://www.youtube.com/@FieldOrderHistory?sub_confirmation=1"
+   ],
+   "positions": [
+    "83x707 373x707 373x997 83x997"
+   ],
+   "ok": true
+  },
+  "f_775.0_end_qr_mid.png": {
+   "time_s": 775.0,
+   "tag": "end_qr_mid",
+   "expect_qr": true,
+   "decoded": [
+    "https://www.youtube.com/@FieldOrderHistory?sub_confirmation=1"
+   ],
+   "positions": [
+    "83x707 373x707 373x997 83x997"
+   ],
+   "ok": true
+  },
+  "f_778.5_end_qr_pre_fade.png": {
+   "time_s": 778.5,
+   "tag": "end_qr_pre_fade",
+   "expect_qr": true,
+   "decoded": [
+    "https://www.youtube.com/@FieldOrderHistory?sub_confirmation=1"
+   ],
+   "positions": [
+    "83x707 373x707 373x997 83x997"
+   ],
+   "ok": true
+  }
+ },
+ "result": "PASS"
+}
