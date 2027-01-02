@@ -354810,10 +354810,10 @@
       "stage": "",
       "after": "",
       "eta_min": 40,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-02T10:15Z",
+      "eta": "2027-01-02T10:55Z",
       "created_by": "claude",
       "created_at": "2027-01-02T09:47Z",
       "result": "",
@@ -354822,13 +354822,26 @@
           "at": "2027-01-02T09:47Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2027-01-02T10:15Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Download and log five unused, unfamiliar tracks",
       "due": "2027-01-02T20:00:00Z",
       "kind": "studio",
       "plain": "Finds five pieces of free music for the next films",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T10:15Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7872",
