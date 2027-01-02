@@ -356224,25 +356224,43 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2027-01-02T12:15Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-02T11:01Z",
-      "result": "",
+      "result": "parked for Chief: merge PR #2563 (head 696c826bd5, privacy review clean). No ruling, no generation, no spend, no live video change.",
       "history": [
         {
           "at": "2027-01-02T11:01Z",
           "by": "relay",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2027-01-02T12:15Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T12:16Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge PR #2563 (head 696c826bd5, privacy review clean). No ruling, no generation, no spend, no live video change."
         }
       ],
       "remaining_action": "Privacy-review and publish J7840's commit, then park the PR for merge",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@696c826bd5",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T12:15Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7884",
@@ -356513,10 +356531,10 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2027-01-02T12:08Z",
-      "eta": "2027-01-02T14:08Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T11:41Z",
       "result": "",
@@ -356535,15 +356553,25 @@
           "at": "2027-01-02T12:08Z",
           "by": "claudecode",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-02T12:14Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: D03 clear (no insignia, reads at 168 px); opening reordered; Lange trimmed 38.86 s by whole sentences, payoff kept; captions/chapters/QR retimed; repeat/hold + labels pass; ww2 draft PR #942"
+        },
+        {
+          "at": "2027-01-02T12:14Z",
+          "by": "claudecode",
+          "what": "released: Render running detached: tmux J7888-render, log ~/_desk/logs/J7888-render.log, exit code in ~/_desk/logs/J7888-render.done (missing = still running, do not start a second copy). Edit files done and pushed: ww2 draft PR #942 (worktree /Volumes/MiniWork/worktrees/J7888-039-fix). Next steps in ~/_desk/J7888cc/HANDOFF.md: receipts, NAS hash, decode, caption count, frame check, then a non-builder QA job."
         }
       ],
-      "remaining_action": "Checking D03 at full size and 168 px, finding whole-sentence Lange trim",
+      "remaining_action": "Full render and mix running in tmux J7888-render; then receipts, NAS hash check, QA job",
       "kind": "assembly",
       "plain": "Makes the submarine clear immediately and tightens the flashback",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 6,
-        "at": "2027-01-02T12:08Z",
+        "at": "2027-01-02T12:14Z",
         "by": "claudecode",
         "plan": [
           "Check D03 and plan Lange trim",
@@ -356552,7 +356580,8 @@
           "Render picture and mix",
           "Rerun checks and NAS master",
           "Hand to QA"
-        ]
+        ],
+        "note": "D03 clear (no insignia, reads at 168 px); opening reordered; Lange trimmed 38.86 s by whole sentences, payoff kept; capt"
       },
       "taskKeys": [
         "WW2:039"
