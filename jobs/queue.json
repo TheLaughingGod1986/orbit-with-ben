@@ -355437,21 +355437,36 @@
           "at": "2027-01-02T11:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T11:06Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J7876; J7871 track is The Inner Sound (Jesse Gallagher), J7875 review is in PR #938"
         }
       ],
-      "remaining_action": "Build the first cut with the phone code on screen",
+      "remaining_action": "Read J7875 picture review fixes and verify inputs on NAS and MiniWork",
       "due": "2027-01-17T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the U-505 film",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T11:05Z",
+        "of": 6,
+        "at": "2027-01-02T11:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Apply J7875 picture review fixes",
+          "Build 6 diagrams, quotes, labels, captions and QR",
+          "Render picture cut on MiniWork",
+          "Mix VO, music bed and SFX",
+          "Run decode, label, QR, hold and repeat checks",
+          "Copy master to NAS and open ww2 PR"
+        ],
+        "note": "Claimed J7876; J7871 track is The Inner Sound (Jesse Gallagher), J7875 review is in PR #938"
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     },
     {
       "id": "J7877",
