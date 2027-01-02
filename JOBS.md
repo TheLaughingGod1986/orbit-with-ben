@@ -132,6 +132,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
 | J7851 | mini | open | – | – | 039 vo · review · WW2 039 U-505: independently check the repaired one-sentence take |  |
 | J7852 | mini | open | – | – | review · Verify condition for J7808 |  |
+| J7853 | mini | open | – | – | for claudecode · assembly · Publish J7808 via Claude Code after privacy review (2f68ea5eb4) |  |
 
 Recently finished:
 
