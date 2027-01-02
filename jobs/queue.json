@@ -351433,9 +351433,14 @@
           "at": "2027-01-02T05:50Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read HANDOFF v02, NARRATION v06, ARCHIVE_PROVENANCE, CROPS, FILM_CHECK, NARA_RIGHTS, GAPS, EYES_ON v01/v02"
+        },
+        {
+          "at": "2027-01-02T05:51Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Audited all 100 timed slots, 44 gaps, 5 diagrams, provenance, and script constraints; found P53 missing from ARCHIVE_PROVENANCE, D4 next to GAP, D1 8.04s inside first 60s, P03 unsplit crop ref, P22 on 'seventy holes' quote, P69/P70 bookend GAP, zero per-slot labels/crop paths"
         }
       ],
-      "remaining_action": "Audit all 100 timed slots, rights rows, labels, and script alignment",
+      "remaining_action": "Inspect all 10 full-size crops and allocated full-frame masters by eye",
       "due": "2027-01-06T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -351445,9 +351450,9 @@
         "claudecode"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2027-01-02T05:50Z",
+        "at": "2027-01-02T05:51Z",
         "by": "gemini",
         "plan": [
           "Read handoff, script, provenance, and allocation",
@@ -351456,7 +351461,7 @@
           "Verify chosen film reels and sections",
           "Write review to PR 915 and report"
         ],
-        "note": "Read HANDOFF v02, NARRATION v06, ARCHIVE_PROVENANCE, CROPS, FILM_CHECK, NARA_RIGHTS, GAPS, EYES_ON v01/v02"
+        "note": "Audited all 100 timed slots, 44 gaps, 5 diagrams, provenance, and script constraints; found P53 missing from ARCHIVE_PRO"
       },
       "taskKeys": [
         "WW2:034"
