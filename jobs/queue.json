@@ -351579,13 +351579,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2027-01-02T04:51Z",
-      "eta": "2027-01-02T05:21Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
-      "result": "",
+      "result": "parked for Chief: repair delivered in WW2 PR #916 and spend OWB PR #2548; independent non-producer review J7851 must disposition raw voice-gate flags before VO acceptance and merges",
       "history": [
         {
           "at": "2027-01-02T04:48Z",
@@ -351626,6 +351626,11 @@
           "at": "2027-01-02T05:02Z",
           "by": "codex",
           "what": "step 4 of 4 done: Repair evidence committed/pushed as WW2 PR #916 (9438b47a); spend OWB PR #2548 (095e7887a5). Both checks green. Master/pickup NAS hashes verified. Independent review queued; no VO PASS, merge or picture release claimed."
+        },
+        {
+          "at": "2027-01-02T05:02Z",
+          "by": "codex",
+          "what": "blocked: parked for Chief: repair delivered in WW2 PR #916 and spend OWB PR #2548; independent non-producer review J7851 must disposition raw voice-gate flags before VO acceptance and merges"
         }
       ],
       "remaining_action": "Independent reviewer checks the repaired take and raw gate findings; Chief then decides VO acceptance and both PRs",
