@@ -348020,9 +348020,14 @@
           "at": "2027-01-02T00:53Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J7802; reading sources, previous facts checks, and v03/v04 diff"
+        },
+        {
+          "at": "2027-01-02T00:54Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Diffed v03 (86 paras, 2322 words) vs v04 (70 paras, 1978 words); identified all modified, moved, cut, and rewritten paragraphs"
         }
       ],
-      "remaining_action": "Diff NARRATION_v03.txt vs NARRATION_v04.txt and verify every changed/moved line",
+      "remaining_action": "Verify every changed or moved line in NARRATION_v04.txt against SOURCES.md and earlier facts check",
       "due": "2027-01-02T18:00:00Z",
       "kind": "facts",
       "plain": "Checks the last changes to the script about the Midway torpedo plane",
@@ -348030,9 +348035,9 @@
         "claudecode"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-02T00:53Z",
+        "at": "2027-01-02T00:54Z",
         "by": "gemini",
         "plan": [
           "Diff v03 to v04",
@@ -348040,7 +348045,7 @@
           "Score script mark and apply exact fixes",
           "Write LOCK.md and open ww2 PR"
         ],
-        "note": "Claimed J7802; reading sources, previous facts checks, and v03/v04 diff"
+        "note": "Diffed v03 (86 paras, 2322 words) vs v04 (70 paras, 1978 words); identified all modified, moved, cut, and rewritten para"
       },
       "taskKeys": [
         "WW2:034"
