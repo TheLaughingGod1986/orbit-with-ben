@@ -124,7 +124,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
 | J7856 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2027-01-02 |  |
-| J7859 | any | open (after J7858) | – | – | 039 vo · chief · WW2 039: Chief ruling on J7843 v03 pickup after J7858 review |  |
+| J7859 | any | claimed | codex | 2027-01-02T09:18Z | 039 vo · chief · WW2 039: Chief ruling on J7843 v03 pickup after J7858 review |  |
 
 Recently finished:
 
