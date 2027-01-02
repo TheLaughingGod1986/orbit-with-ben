@@ -353550,9 +353550,14 @@
           "at": "2027-01-02T07:25Z",
           "by": "relay",
           "what": "condition verification queued: J7860"
+        },
+        {
+          "at": "2027-01-02T08:22Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T08:25:14Z"
         }
       ],
-      "remaining_action": "Claude Code publishes both handoff branches; elected Chief merges records and closes J7843",
+      "remaining_action": "Await J7862 companion publication, then verify required merges and close the narration parent",
       "kind": "chief",
       "plain": "Chief decides on the corrected U-505 narration once its review is in",
       "progress": {
@@ -353572,9 +353577,8 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7859-owb codex/J7859-chief-ruling",
-        "check_at": "2027-01-02T08:25:14+00:00",
-        "recheck_task": "J7860"
+        "condition": "J7862 must publish WW2 acceptance head 3ac1790b; elected Chief then merges required WW2 records and OWB 2548/2552. OWB ruling 2553 merged at 8a7e58f7f8. J7843/J7846 remain held.",
+        "check_at": "2027-01-02T08:25:14Z"
       }
     },
     {
