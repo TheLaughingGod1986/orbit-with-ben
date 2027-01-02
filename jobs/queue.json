@@ -348570,9 +348570,14 @@
           "at": "2027-01-02T01:31Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:31Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Build three thumbnails and recommend one",
+      "remaining_action": "Check the approved USS Texas photographs and build three thumbnail choices",
       "due": "2027-01-06T18:00:00Z",
       "kind": "thumb",
       "plain": "Makes three thumbnails for the film about the battleship hit off Cherbourg",
@@ -348581,9 +348586,15 @@
         "of": 3,
         "at": "2027-01-02T01:31Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check photographs and title",
+          "Build three thumbnail candidates",
+          "Verify previews and open pull request"
+        ]
+      },
+      "taskKeys": [
+        "WW2:035"
+      ]
     },
     {
       "id": "J7810",
