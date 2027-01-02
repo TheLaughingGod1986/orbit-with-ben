@@ -348166,9 +348166,14 @@
           "at": "2027-01-02T00:53Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T00:54Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Compare every changed line with its source and confirm the script mark",
+      "remaining_action": "Diffing v05->v06 and reading sources and prior facts check",
       "due": "2027-01-02T21:00:00Z",
       "kind": "facts",
       "plain": "Checks the last changes to the script about the battleship hit off Cherbourg",
@@ -348176,12 +348181,17 @@
         "claudecode"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-02T00:53Z",
+        "step": 1,
+        "of": 5,
+        "at": "2027-01-02T00:54Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read diff, sources, prior check, and lock format",
+          "Fact-check every changed and moved line",
+          "Verify script mark >=6/8 with no 0",
+          "Apply wording fixes if needed and write LOCK.md",
+          "Commit branch, open PR, finish job, post report"
+        ]
       }
     },
     {
