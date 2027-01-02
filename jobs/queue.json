@@ -349031,9 +349031,14 @@
           "at": "2027-01-02T01:30Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:31Z",
+          "by": "macbook-2",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "Check changed lines against sources and mark the script",
+      "remaining_action": "Inspecting J7816 PR #896 (v05) and sister job J7815",
       "due": "2027-01-07T12:00:00Z",
       "kind": "facts",
       "plain": "Checks the facts and marks the rewritten script about the B-17 tail gunners",
@@ -349041,12 +349046,18 @@
         "claudecode"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-02T01:30Z",
+        "step": 1,
+        "of": 6,
+        "at": "2027-01-02T01:31Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read v05 diff and sources",
+          "Check changed lines and quotes",
+          "Apply fixes and subscribe line",
+          "Score script and drop-off",
+          "Open PR and verify git",
+          "Finish job and post report"
+        ]
       }
     },
     {
