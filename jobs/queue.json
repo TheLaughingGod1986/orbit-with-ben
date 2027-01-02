@@ -352943,15 +352943,20 @@
           "at": "2027-01-02T06:57Z",
           "by": "claudecode",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-02T06:58Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: v03 built from existing pickup: old cut 433.650 s (-91.5 dB), pickup 0.030-8.880 s, delta +1.748 s"
         }
       ],
-      "remaining_action": "Measuring quiet head boundaries from PCM",
+      "remaining_action": "Verifying v03: PCM identity, decode, transcripts, loudness; full gate running in tmux J7855-gate",
       "kind": "assembly",
       "plain": "Fixes the narration join without recording again",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 6,
-        "at": "2027-01-02T06:57Z",
+        "at": "2027-01-02T06:58Z",
         "by": "claudecode",
         "plan": [
           "Measure quiet cut points",
@@ -352960,7 +352965,8 @@
           "NAS copy + checksums",
           "Update WW2 PR 916 records",
           "Queue independent review, return J7843"
-        ]
+        ],
+        "note": "v03 built from existing pickup: old cut 433.650 s (-91.5 dB), pickup 0.030-8.880 s, delta +1.748 s"
       },
       "taskKeys": [
         "WW2:039"
