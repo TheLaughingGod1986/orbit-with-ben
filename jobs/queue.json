@@ -349626,13 +349626,13 @@
       "stage": "script",
       "after": "J7818",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T03:23Z",
-      "eta": "2027-01-02T04:08Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T00:52Z",
-      "result": "",
+      "result": "Chief KEEP and exact-hash script lock recorded in merged WW2 PR 911 (8c6172ce5994efdcdf5ffafd910a9e13619b9915); candidate PR 909 and prerequisite PR 904 merged fe7afcdd. Accepted four bounded corrections by small-fix comparison; retained non-writer structural 7/8, no zero, with independence-by-part disclosed. v07 SHA256 2fec8e407542c43fe6d0499fa4577cf59ee9ac34f8e42b20d3f615aeded46fed; 2341 words, 13665 characters. Follow-up J7827 depends on J7819: verify exact hash and live prepaid credits, dry-run approved voice tool, record and run transcription/timing/decode/loudness checks, hand to review. If actual credit shortage, J7827 sets typed credits hold with reset check. Audience hold stays lifted; no new reader; coda risk retained in ruling. No external wait on review, no recording/spend/YouTube changes this run.",
       "history": [
         {
           "at": "2027-01-02T00:52Z",
@@ -349718,6 +349718,11 @@
           "at": "2027-01-02T03:23Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T03:24Z",
+          "by": "codex",
+          "what": "done: Chief KEEP and exact-hash script lock recorded in merged WW2 PR 911 (8c6172ce5994efdcdf5ffafd910a9e13619b9915); candidate PR 909 and prerequisite PR 904 merged fe7afcdd. Accepted four bounded corrections by small-fix comparison; retained non-writer structural 7/8, no zero, with independence-by-part disclosed. v07 SHA256 2fec8e407542c43fe6d0499fa4577cf59ee9ac34f8e42b20d3f615aeded46fed; 2341 words, 13665 characters. Follow-up J7827 depends on J7819: verify exact hash and live prepaid credits, dry-run approved voice tool, record and run transcription/timing/decode/loudness checks, hand to review. If actual credit shortage, J7827 sets typed credits hold with reset check. Audience hold stays lifted; no new reader; coda risk retained in ruling. No external wait on review, no recording/spend/YouTube changes this run."
         }
       ],
       "remaining_action": "Chief reads PR 909 and decides exact-hash script lock",
@@ -349749,7 +349754,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/911"
     },
     {
       "id": "J7820",
