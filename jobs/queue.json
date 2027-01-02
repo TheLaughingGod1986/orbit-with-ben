@@ -348267,20 +348267,31 @@
           "at": "2027-01-02T01:07Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:08Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Build three thumbnails and recommend one",
+      "remaining_action": "Check source photographs and build three thumbnail candidates",
       "due": "2027-01-05T18:00:00Z",
       "kind": "thumb",
       "plain": "Makes three thumbnails for the film about the Midway torpedo plane",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2027-01-02T01:07Z",
+        "at": "2027-01-02T01:08Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check photographs",
+          "Build three candidates",
+          "Review and submit PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:034"
+      ]
     },
     {
       "id": "J7806",
