@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7807 | mini | blocked | – | – | 035 vo · vo · WW2 035 USS Texas: narration in Ben's voice from the locked script |  |
 | J7808 | mini | open (after J7806) | – | – | 035 picture · assembly · WW2 035 USS Texas: archive film and photographs for the locked script |  |
 | J7809 | mini | open | – | – | 035 thumbs · thumb · WW2 035 USS Texas: three thumbnails for the locked title |  |
-| J7811 | mini | open (after J7810) | – | – | 036 vo · vo · WW2 036 C-47: narration in Ben's voice from the locked script |  |
+| J7811 | mini | blocked | – | – | 036 vo · vo · WW2 036 C-47: narration in Ben's voice from the locked script |  |
 | J7812 | mini | open (after J7810) | – | – | 036 picture · assembly · WW2 036 C-47: archive film and photographs for the locked script |  |
 | J7813 | mini | open | – | – | 036 thumbs · thumb · WW2 036 C-47: three thumbnails for the locked title |  |
 | J7815 | mini | claimed | macbook-2 | 2027-01-02T01:46Z | 037 script · facts · WW2 037 M18 Hellcat: facts check of changed lines and script mark |  |
