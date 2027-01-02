@@ -351511,10 +351511,10 @@
       "stage": "picture",
       "after": "J7808",
       "eta_min": 50,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-02T06:27Z",
+      "eta": "2027-01-02T07:17Z",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
       "result": "",
@@ -351523,6 +351523,11 @@
           "at": "2027-01-02T04:48Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2027-01-02T06:27Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Check every picture against its line; KEEP or exact fixes",
@@ -351533,7 +351538,15 @@
       "excluded_agents": [
         "codex",
         "claudecode"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T06:27Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7837",
