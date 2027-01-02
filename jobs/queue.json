@@ -354565,16 +354565,21 @@
           "at": "2027-01-02T09:33Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Plan v02 built: A18 first/P21 second; all 5 P01 matte cards -> full-bleed shell crop (0,500,930,1023, 2.065x); whole-sentence cut 64.00-85.00 taken (-21.00 s, 867.8->846.8 s), A22/A23 into S003/S004 to keep repeats >=60 s; repeat/hold PASS by source id."
+        },
+        {
+          "at": "2027-01-02T09:35Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Picture v03 fe5dd47a, 21,170 frames, NAS hash-verified (07_Edit/J7867/picture_v03). Mix onto it in progress."
         }
       ],
-      "remaining_action": "Render v03 picture + v02 mix running detached (nohup, log ~/_desk/logs/J7867-render.log, .done file); then QA checks, handoff and PR",
+      "remaining_action": "Mix v02 running detached (log ~/_desk/logs/J7867-render.log, .done file); then QA checks, handoff and PR",
       "due": "2027-01-13T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the opening ship picture and shell photographs in the USS Texas film",
       "progress": {
         "step": 3,
         "of": 5,
-        "at": "2027-01-02T09:33Z",
+        "at": "2027-01-02T09:35Z",
         "by": "claudecode",
         "plan": [
           "Opening swap A18/P21",
@@ -354583,7 +354588,7 @@
           "Render v02 candidate + NAS copy",
           "QA checks + handoff PR"
         ],
-        "note": "Plan v02 built: A18 first/P21 second; all 5 P01 matte cards -> full-bleed shell crop (0,500,930,1023, 2.065x); whole-sen"
+        "note": "Picture v03 fe5dd47a, 21,170 frames, NAS hash-verified (07_Edit/J7867/picture_v03). Mix onto it in progress."
       },
       "taskKeys": [
         "WW2:035"
