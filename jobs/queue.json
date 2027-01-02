@@ -1,5 +1,5 @@
 {
-  "next_id": 7866,
+  "next_id": 7867,
   "jobs": [
     {
       "id": "J0886",
@@ -352326,6 +352326,11 @@
           "at": "2027-01-02T09:01Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7842-owb codex/J7842-film-score"
+        },
+        {
+          "at": "2027-01-02T09:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J7866"
         }
       ],
       "remaining_action": "Publish the completed review through Claude Code, then correct the named picture failures",
@@ -352363,7 +352368,8 @@
       "hold": {
         "type": "dependency",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7842-owb codex/J7842-film-score",
-        "check_at": "2027-01-02T15:01:17+00:00"
+        "check_at": "2027-01-02T10:02:02+00:00",
+        "recheck_task": "J7866"
       }
     },
     {
@@ -354237,6 +354243,37 @@
       "kind": "assembly",
       "publish_key": "owb@6ea38a6140",
       "mini_only": true
+    },
+    {
+      "id": "J7866",
+      "title": "Verify condition for J7842",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7842: publish via Claude Code: /Volumes/MiniWork/scratch/J7842-owb codex/J7842-film-score. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7842 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-02T09:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T09:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish the completed review through Claude Code, then correct the named picture failures",
+      "kind": "review",
+      "recheck_of": "J7842",
+      "due": "2027-01-02T10:02:02+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
