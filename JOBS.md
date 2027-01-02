@@ -117,7 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7807 | mini | open (after J7806) | – | – | 035 vo · vo · WW2 035 USS Texas: narration in Ben's voice from the locked script |  |
 | J7808 | mini | open (after J7806) | – | – | 035 picture · assembly · WW2 035 USS Texas: archive film and photographs for the locked script |  |
 | J7811 | mini | open (after J7810) | – | – | 036 vo · vo · WW2 036 C-47: narration in Ben's voice from the locked script |  |
-| J7812 | mini | open (after J7810) | – | – | 036 picture · assembly · WW2 036 C-47: archive film and photographs for the locked script |  |
+| J7812 | mini | claimed | codex | 2027-01-02T04:28Z | 036 picture · assembly · WW2 036 C-47: archive film and photographs for the locked script |  |
 | J7819 | mini | open (after J7818) | – | – | 039 script · for codex · facts · `gpt-6-astra` · WW2 039 U-505: facts check of changed lines and script mark |  |
 | J7822 | mini | open (after J7803) | – | – | 034 vo · vo · WW2 034 TBF Avenger: record the one subscribe line on its own and join it in |  |
 | J7824 | mini | open | – | – | thumb · Field Order History channel page: three banner designs that match the promise and the days |  |
