@@ -355313,18 +355313,23 @@
           "at": "2027-01-02T10:29Z",
           "by": "claudecode",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-02T10:35Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: nas_offload 14174 stopped by one TERM (last NAS write 08:41Z, re-hashing j7443-chief-review). 229 done/clean/pushed worktrees being removed (tmux J7879-wt): MiniWork 1.7 -> 29 GB so far. mini_repair warning PR #2557."
         }
       ],
-      "remaining_action": "Listing the largest folders on MiniWork",
+      "remaining_action": "Finishing worktree removal; build leftovers, archive media and the Dec moves still to do",
       "due": "2027-01-02T15:00:00Z",
       "kind": "assembly",
       "plain": "Clears the Mac mini's work drive, where the films are built",
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 6,
-        "at": "2027-01-02T10:29Z",
+        "at": "2027-01-02T10:35Z",
         "by": "claudecode",
         "plan": [
           "List 30 largest folders",
@@ -355333,7 +355338,8 @@
           "Free NAS-copied archive media",
           "Check nas_offload PID 14174",
           "mini_repair warning PR + post"
-        ]
+        ],
+        "note": "nas_offload 14174 stopped by one TERM (last NAS write 08:41Z, re-hashing j7443-chief-review). 229 done/clean/pushed work"
       }
     },
     {
