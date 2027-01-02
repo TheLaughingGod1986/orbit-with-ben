@@ -351428,9 +351428,14 @@
           "at": "2027-01-02T05:49Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-02T05:50Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read HANDOFF v02, NARRATION v06, ARCHIVE_PROVENANCE, CROPS, FILM_CHECK, NARA_RIGHTS, GAPS, EYES_ON v01/v02"
         }
       ],
-      "remaining_action": "Fetch PR 915 branch and read handoff, locked script, provenance, and allocation",
+      "remaining_action": "Audit all 100 timed slots, rights rows, labels, and script alignment",
       "due": "2027-01-06T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -351440,9 +351445,9 @@
         "claudecode"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-02T05:49Z",
+        "at": "2027-01-02T05:50Z",
         "by": "gemini",
         "plan": [
           "Read handoff, script, provenance, and allocation",
@@ -351450,7 +351455,8 @@
           "Inspect full-size crops by eye",
           "Verify chosen film reels and sections",
           "Write review to PR 915 and report"
-        ]
+        ],
+        "note": "Read HANDOFF v02, NARRATION v06, ARCHIVE_PROVENANCE, CROPS, FILM_CHECK, NARA_RIGHTS, GAPS, EYES_ON v01/v02"
       },
       "taskKeys": [
         "WW2:034"
