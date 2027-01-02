@@ -351683,21 +351683,35 @@
           "at": "2027-01-02T05:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T05:04Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Record the locked script once and check it by tool",
+      "remaining_action": "Verify locked script hash, inspect recent WW2 VO pattern, check ElevenLabs balance, and run dry run",
       "due": "2027-01-08T18:00:00Z",
       "kind": "vo",
       "plain": "Records the M18 Hellcat tank destroyer story in Ben's voice",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T05:03Z",
+        "of": 6,
+        "at": "2027-01-02T05:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify lock & dry run",
+          "Record narration via vo_take",
+          "Run Scribe & Whisper QA checks",
+          "Run bounded pickups if needed",
+          "Sync media & hashes to NAS",
+          "Open ww2 & OWB PRs and park"
+        ]
+      },
+      "taskKeys": [
+        "WW2:037"
+      ]
     },
     {
       "id": "J7845",
