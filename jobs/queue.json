@@ -353647,13 +353647,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2027-01-02T08:28Z",
-      "eta": "2027-01-02T10:28Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-02T07:25Z",
-      "result": "",
+      "result": "parked for Chief: J7859 condition MET (worker cannot run jobs.py reopen on a held job). Verified: OWB PR #2553 merged at 8a7e58f7f8 (J7861 done, head d9188d93f1); WW2 PR #930 OPEN/MERGEABLE/CLEAN at a07acccb (J7862 done, PR checks SUCCESS run 53272298064; 3ac1790b and #916 head 0bd169ab verified ancestors; only 3 home paths in STANDARD_VOICE_GATE_v02.json made repo-relative); WW2 #916 (0bd169ab), OWB #2548 (095e7887a5, Rules SUCCESS), OWB #2552 (8fe96f30bd, empty checks rollup per HANDOFF.md) unchanged. Chief: reopen J7859, close J7860, then complete approved merges and close J7843/J7859.",
       "history": [
         {
           "at": "2027-01-02T07:25Z",
@@ -353684,6 +353684,11 @@
           "at": "2027-01-02T08:31Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verification complete: condition MET. Parking protected hold-release (jobs.py reopen J7859) for elected Chief Codex."
+        },
+        {
+          "at": "2027-01-02T08:31Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: J7859 condition MET (worker cannot run jobs.py reopen on a held job). Verified: OWB PR #2553 merged at 8a7e58f7f8 (J7861 done, head d9188d93f1); WW2 PR #930 OPEN/MERGEABLE/CLEAN at a07acccb (J7862 done, PR checks SUCCESS run 53272298064; 3ac1790b and #916 head 0bd169ab verified ancestors; only 3 home paths in STANDARD_VOICE_GATE_v02.json made repo-relative); WW2 #916 (0bd169ab), OWB #2548 (095e7887a5, Rules SUCCESS), OWB #2552 (8fe96f30bd, empty checks rollup per HANDOFF.md) unchanged. Chief: reopen J7859, close J7860, then complete approved merges and close J7843/J7859."
         }
       ],
       "remaining_action": "Elected Chief: reopen J7859 (condition MET) and close J7860, then merge WW2 #930 (includes #916) and OWB #2548/#2552 and close J7843/J7859",
