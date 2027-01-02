@@ -351926,10 +351926,10 @@
       "stage": "edit",
       "after": "J7833",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2027-01-02T08:37Z",
-      "eta": "2027-01-02T10:37Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
       "result": "",
@@ -352033,6 +352033,11 @@
           "at": "2027-01-02T08:43Z",
           "by": "claudecode",
           "what": "step 5 of 8 done: Step 5 done: renderer render_picture_v01.py (175 pieces: 85 still, 63 film, 27 diagram stages), QR decodes from piece frames at 426.7 s and 772.8 s; M02 in-points fixed by eye+scdet (shots 5 and 19); label_check PASS. Render started in tmux J7839-render"
+        },
+        {
+          "at": "2027-01-02T08:44Z",
+          "by": "claudecode",
+          "what": "released: Step 5/8 done: ww2 PR #931 0c98da69 (stacked on #928): render_picture_v01.py (175 pieces), QR decoded from piece frames at 426.7 s and 772.8 s, M02 in-points fixed by eye+scdet (shot 5 -> 05:03.78, shot 19 -> 05:07.50-05:12.50 relabelled), label_check PASS. Render running detached: tmux J7839-render, log ~/_desk/logs/J7839-render.log, exit code ~/_desk/logs/J7839-render.done (scratch /Volumes/MiniWork/scratch/J7839cc-render, resumable; do not start a second copy). On success it writes NAS 07_Edit/J7839/picture_v01 + .sha256. Next: decode QR from the rendered video, hold/repeat check, Audio Library bed, sfx_kit mix, master to NAS, done. Open for Chief: M02 3.0x upscale waiver. Handoff jobs/reviews/J7839/HANDOFF.md run 5."
         }
       ],
       "remaining_action": "Detached render running; then checks (QR decode, holds, repeats, sfx), music, NAS master, ww2 PR",
