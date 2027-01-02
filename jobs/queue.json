@@ -345239,25 +345239,31 @@
           "at": "2027-01-02T01:01Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-02T01:02Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Located v02/v03 on NAS; confirmed ww2 #856 & #876 merged and OWB PR #2524 open"
         }
       ],
-      "remaining_action": "Inspecting PRs #856 and #2524 and locating WW2 033 v02/v03 cuts",
+      "remaining_action": "Verifying repaired frames at 4:16 and 9:13, v02 parity, loudness, decode, and captions",
       "due": "2027-01-02T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the repaired P-40 film and sends it to Ben to watch",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-02T01:01Z",
+        "at": "2027-01-02T01:02Z",
         "by": "gemini",
         "plan": [
           "Locate v02/v03 and inspect PRs #856 & #2524",
           "Verify 4:16 & 9:13 frames, v02 parity, loudness, decode, captions",
           "Update PR #2524 scorecard and set Ben watch awaits",
           "Post report and park for Chief merge"
-        ]
+        ],
+        "note": "Located v02/v03 on NAS; confirmed ww2 #856 & #876 merged and OWB PR #2524 open"
       },
       "taskKeys": [
         "WW2:033"
