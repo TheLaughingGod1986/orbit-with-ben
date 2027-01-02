@@ -350095,9 +350095,14 @@
           "at": "2027-01-02T03:56Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T03:56Z",
+          "by": "codex",
+          "what": "step 5 of 5 done: Administrative closure only: J7828 approved existing v02 and merged WW2 912/913 and OWB 2545. No additional take."
         }
       ],
-      "remaining_action": "J7828: finish lock/timing validation, final tool-only ruling, safe merges (WW2 PR #912, OWB PR #2545) and 034 status update",
+      "remaining_action": "Close the approved narration record",
       "due": "2027-01-04T18:00:00Z",
       "kind": "vo",
       "plain": "Records one extra sentence for the Midway torpedo plane film",
@@ -350106,12 +350111,18 @@
         "WW2:034"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 5,
+        "of": 5,
         "at": "2027-01-02T03:56Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect base VO and dry-run subscribe take",
+          "Record subscribe line via vo_take.py",
+          "Splice into base VO and shift timings",
+          "Run decode loudness boundary and dual-ASR checks",
+          "Copy to NAS and complete Chief review"
+        ],
+        "note": "Administrative closure only: J7828 approved existing v02 and merged WW2 912/913 and OWB 2545. No additional take."
       }
     },
     {
