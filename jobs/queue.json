@@ -347670,9 +347670,14 @@
           "at": "2027-01-02T00:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T00:08Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; independent of writer (J7796 = Gemini/macbook-2)"
         }
       ],
-      "remaining_action": "Independent claudecode checks revised passages and obtains a fresh isolated title-and-narration reader; then J7798 decides lock.",
+      "remaining_action": "Set up the v04 reader input in a clean worktree",
       "due": "2027-01-05T12:00:00Z",
       "kind": "review",
       "plain": "Checks the revised U-505 passages and gets an independent reader opinion",
@@ -347685,13 +347690,18 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
-        "of": 1,
-        "at": "2027-01-02T00:00Z",
-        "by": "macbook-2",
+        "step": 0,
+        "of": 5,
+        "at": "2027-01-02T00:08Z",
+        "by": "claudecode",
         "plan": [
-          "Check writer independence and park for Chief"
-        ]
+          "Set up v04 input and hash",
+          "Fresh blind reader",
+          "Check rewritten passages and quotes",
+          "Write review and open PR",
+          "Finish job"
+        ],
+        "note": "Claimed; independent of writer (J7796 = Gemini/macbook-2)"
       },
       "excluded_agents": [
         "gemini",
@@ -347699,7 +347709,10 @@
         "macbook-2"
       ],
       "for": "claudecode",
-      "model": "mini-claude-opus-5-5"
+      "model": "mini-claude-opus-5-5",
+      "taskKeys": [
+        "WW2:039"
+      ]
     },
     {
       "id": "J7798",
