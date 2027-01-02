@@ -354697,13 +354697,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2027-01-02T10:16Z",
-      "eta": "2027-01-02T11:16Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T09:47Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7869-records codex/J7869-disk-recovery",
       "history": [
         {
           "at": "2027-01-02T09:47Z",
@@ -354739,6 +354739,11 @@
           "at": "2027-01-02T10:24Z",
           "by": "codex",
           "what": "step 6 of 6 done: Recovered about 7 GiB: 40 safe finished worktrees and 325,885,674 bytes of verified narration duplicates. Final free space approximately 10.4 GiB; 20/40 GB target remains unmet. Diagnosis and receipt complete."
+        },
+        {
+          "at": "2027-01-02T10:25Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7869-records codex/J7869-disk-recovery"
         }
       ],
       "remaining_action": "Publish the completed disk-recovery records",
@@ -354761,6 +354766,11 @@
           "Identify growth and report"
         ],
         "note": "Recovered about 7 GiB: 40 safe finished worktrees and 325,885,674 bytes of verified narration duplicates. Final free spa"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7869-records codex/J7869-disk-recovery",
+        "check_at": "2027-01-02T16:25:11+00:00"
       }
     },
     {
