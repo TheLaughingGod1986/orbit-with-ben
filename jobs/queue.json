@@ -353223,16 +353223,21 @@
           "at": "2027-01-02T07:11Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified exact +1.748s (83,904 frames) delta, byte-identical prefix/suffix, quiet head cut (-91.46/-83.52 dB, 1 LSB step, 0 old onset), and 5/5 local-NAS SHA-256 matches"
+        },
+        {
+          "at": "2027-01-02T07:13Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Verified TIMINGS_v03 (0.000000s shift error across all 4 parts & 2,376 words, monotonic, closing ask 1048.008-1060.676), clean ffmpeg decode, ebur128 loudness (-18.9/-19.1/-19.5 LUFS, max 0.40 LU), and dual-transcriber 21/21 exact match (Scribe v2 + independent faster-whisper small.en & small)"
         }
       ],
-      "remaining_action": "Verify TIMINGS_v03, ffmpeg decode, loudness, and independent dual-transcriber checks",
+      "remaining_action": "Finish independent audit of all 19 raw gate flags and lay/laid, then draft REVIEW.md PR",
       "for": "gemini",
       "kind": "review",
       "plain": "Check the corrected U-505 narration join before the Chief decides on the voice",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2027-01-02T07:11Z",
+        "at": "2027-01-02T07:13Z",
         "by": "gemini",
         "plan": [
           "Read PR #916 & v03 records",
@@ -353241,7 +353246,7 @@
           "Assess 19 gate flags & lay/laid",
           "Write REVIEW.md PR & update J7843"
         ],
-        "note": "Verified exact +1.748s (83,904 frames) delta, byte-identical prefix/suffix, quiet head cut (-91.46/-83.52 dB, 1 LSB step"
+        "note": "Verified TIMINGS_v03 (0.000000s shift error across all 4 parts & 2,376 words, monotonic, closing ask 1048.008-1060.676),"
       },
       "taskKeys": [
         "WW2:039"
