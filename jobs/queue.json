@@ -355399,13 +355399,13 @@
       "stage": "edit",
       "after": "J7873",
       "eta_min": 50,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2027-01-02T12:05Z",
-      "eta": "2027-01-02T12:55Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T09:47Z",
-      "result": "",
+      "result": "parked for Chief: not independent. claudecode built part of the J7873 cut (steps 1-2: allocation v03 with the J7872 fixes, six recrops, new CB-22 M18 clip; branch claudecode/J7873-037-first-cut) before gemini finished it (ww2 PR #941, master sha 19d41005). Brief says 'You did not build it'. Please reroute to Claude cloud (back 14:41Z), codex or cursor; not claudecode or gemini. Nothing checked or scored, GBP 0.",
       "history": [
         {
           "at": "2027-01-02T09:47Z",
@@ -355421,6 +355421,11 @@
           "at": "2027-01-02T12:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T12:05Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: not independent. claudecode built part of the J7873 cut (steps 1-2: allocation v03 with the J7872 fixes, six recrops, new CB-22 M18 clip; branch claudecode/J7873-037-first-cut) before gemini finished it (ww2 PR #941, master sha 19d41005). Brief says 'You did not build it'. Please reroute to Claude cloud (back 14:41Z), codex or cursor; not claudecode or gemini. Nothing checked or scored, GBP 0."
         }
       ],
       "remaining_action": "Check the cut, score it out of 10, put it on the watch page at 8 or more",
