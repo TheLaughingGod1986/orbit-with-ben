@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7804 | mini | open (after J7802) | – | – | 034 picture · assembly · WW2 034 TBF Avenger: archive film and photographs for the locked script |  |
 | J7808 | mini | open (after J7806) | – | – | 035 picture · assembly · WW2 035 USS Texas: archive film and photographs for the locked script |  |
 | J7825 | mini | blocked | claudecode | – | studio · Field Order History channel page: set the chosen banner and the About text |  |
-| J7833 | mini | open | – | – | 036 picture · for gemini · review · `gemini-agy` · WW2 036 C-47: independent picture review of the archive harvest and allocation | ww2 PR #907 eb780fef |
+| J7833 | mini | claimed | gemini | 2027-01-02T06:51Z | 036 picture · for gemini · review · `gemini-agy` · WW2 036 C-47: independent picture review of the archive harvest and allocation | ww2 PR #907 eb780fef |
 | J7835 | mini | open (after J7804) | – | – | 034 picture · for gemini · review · WW2 034 TBF Avenger: picture review |  |
 | J7836 | mini | open (after J7808) | – | – | 035 picture · for gemini · review · WW2 035 USS Texas: picture review |  |
 | J7837 | mini | open (after J7835) | – | – | 034 edit · assembly · WW2 034 TBF Avenger: first cut on the passed narration |  |

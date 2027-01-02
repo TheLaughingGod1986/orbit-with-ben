@@ -351135,10 +351135,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-02T04:51Z",
+      "eta": "2027-01-02T06:51Z",
       "created_by": "claudecode",
       "created_at": "2027-01-02T04:17Z",
       "result": "",
@@ -351157,6 +351157,11 @@
           "at": "2027-01-02T04:19Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: brief says Codex and claudecode gathered this pack (J7812 done by claudecode, ww2 PR #907), so claudecode may not review it; operating agy still counts as claudecode. Please reroute to gemini direct, Claude cloud or cursor. No review work done."
+        },
+        {
+          "at": "2027-01-02T04:51Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "WW2 036 C-47: independent picture review of the archive harvest and allocation",
@@ -351168,7 +351173,15 @@
       "excluded_agents": [
         "codex",
         "claudecode"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T04:51Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7834",
