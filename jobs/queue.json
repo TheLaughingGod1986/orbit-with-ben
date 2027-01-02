@@ -354876,9 +354876,14 @@
           "at": "2027-01-02T11:38Z",
           "by": "relay",
           "what": "condition verification queued: J7887"
+        },
+        {
+          "at": "2027-01-02T11:42Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2027-01-03T12:00:00Z"
         }
       ],
-      "remaining_action": "Complete J7885 repair and J7886 independent review; retain FIX/no watch",
+      "remaining_action": "Complete J7885 repair and J7886 independent review before Chief final disposition; retain FIX/no watch",
       "due": "2027-01-04T18:00:00Z",
       "kind": "qa",
       "plain": "Checks the repaired USS Texas film before it reaches your watch list",
@@ -354910,10 +354915,12 @@
         "WW2:035"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J7881 ruling recorded: PR 2559 merged c4293ddb; evidence accepted as FIX, no UAT. Await J7885 bounded repair and J7886 independent review before Chief final disposition.",
-        "check_at": "2027-01-02T12:38:26+00:00",
-        "recheck_task": "J7887"
+        "type": "input",
+        "condition": "J7881 Chief ruling (#8305942517, PR #2559 merged c4293ddb) accepted J7868 as FIX with no UAT. Still unmet: J7885 (repair 14 stale quote word_end_s values and assess v02 639.184-658.764s passage) is currently claimed by claudecode (until 2027-01-02T13:40Z, no PR or new NAS cut yet) and dependent J7886 (independent non-builder review) remains open/unclaimed. Await completion of J7885 and J7886 before Chief final disposition.",
+        "check_at": "2027-01-03T12:00:00Z",
+        "last_recheck": "J7887",
+        "checked_at": "2027-01-02T11:42:01+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
