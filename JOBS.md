@@ -119,7 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
 | J7864 | mini | blocked | macbook-2 | – | review · Verify condition for J7703 |  |
-| J7868 | mini | claimed | claudecode | 2027-01-02T11:40Z | 035 edit · qa · WW2 035 USS Texas: independently recheck corrected cut after J7867 |  |
+| J7868 | mini | blocked | claudecode | – | 035 edit · qa · WW2 035 USS Texas: independently recheck corrected cut after J7867 |  |
 
 Recently finished:
 
