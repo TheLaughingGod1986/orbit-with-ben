@@ -352193,13 +352193,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-02T05:36Z",
-      "eta": "2027-01-02T07:36Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T05:01Z",
-      "result": "",
+      "result": "FIX (tool-only, no listening). Parent J7843 review ref: OWB PR #2550 jobs/reviews/J7851/REVIEW.md. Head splice at 433.772 keeps ~72 ms of old 'Nine' onset (v01 onset 433.70) then steps -8207->0 in one sample; pickup trim 0.100 also cuts into its onset (~0.07). Re-splice from same pickup (old cut ~433.66, pickup trim ~0.03), no new TTS. Verified: v08 hash + one-sentence diff, local/NAS/manifest hashes, prefix/suffix PCM identical, +1.800 s exact, parts shifted, timings monotonic, own Whisper 21/21 exact, loudness within 1 LU, decode. 14 raw gate FAILs inherited in identical PCM; crops recover Dakar + scuttling phrase; lay/laid still misheard in crop, left for Chief. Chief: VO disposition, PRs #916 / #2548 / #2550.",
       "history": [
         {
           "at": "2027-01-02T05:01Z",
@@ -352230,6 +352230,11 @@
           "at": "2027-01-02T05:40Z",
           "by": "codex",
           "what": "excluded agents: codex"
+        },
+        {
+          "at": "2027-01-02T05:41Z",
+          "by": "claudecode",
+          "what": "done: FIX (tool-only, no listening). Parent J7843 review ref: OWB PR #2550 jobs/reviews/J7851/REVIEW.md. Head splice at 433.772 keeps ~72 ms of old 'Nine' onset (v01 onset 433.70) then steps -8207->0 in one sample; pickup trim 0.100 also cuts into its onset (~0.07). Re-splice from same pickup (old cut ~433.66, pickup trim ~0.03), no new TTS. Verified: v08 hash + one-sentence diff, local/NAS/manifest hashes, prefix/suffix PCM identical, +1.800 s exact, parts shifted, timings monotonic, own Whisper 21/21 exact, loudness within 1 LU, decode. 14 raw gate FAILs inherited in identical PCM; crops recover Dakar + scuttling phrase; lay/laid still misheard in crop, left for Chief. Chief: VO disposition, PRs #916 / #2548 / #2550."
         }
       ],
       "remaining_action": "Writing review note and parking for Chief",
