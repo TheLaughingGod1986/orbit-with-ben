@@ -355655,9 +355655,14 @@
           "at": "2027-01-02T11:19Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-02T11:22Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Partial inventory ongoing; 90 GiB free already; no deletions. Warning implemented and 35 tests pass, PR 2560. Inventory /private/tmp/J7879-inventory.txt."
         }
       ],
-      "remaining_action": "Inspect MiniWork and identify finished files safe to reclaim",
+      "remaining_action": "Finish disk inventory and verify safe cleanup candidates; review warning PR 2560",
       "due": "2027-01-02T15:00:00Z",
       "kind": "assembly",
       "plain": "Clears the Mac mini's work drive, where the films are built",
@@ -355666,13 +355671,14 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2027-01-02T11:19Z",
+        "at": "2027-01-02T11:22Z",
         "by": "codex",
         "plan": [
           "Inventory and verify safe candidates",
           "Reclaim verified files",
           "Add warning and report"
-        ]
+        ],
+        "note": "Partial inventory ongoing; 90 GiB free already; no deletions. Warning implemented and 35 tests pass, PR 2560. Inventory "
       }
     },
     {
