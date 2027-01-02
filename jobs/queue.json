@@ -352953,15 +352953,20 @@
           "at": "2027-01-02T06:58Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: v03 built from existing pickup: old cut 433.650 s (-91.5 dB), pickup 0.030-8.880 s, delta +1.748 s"
+        },
+        {
+          "at": "2027-01-02T06:59Z",
+          "by": "claudecode",
+          "what": "step 3 of 6 done: v03 verified: prefix identical to 433.650, suffix identical from v01 440.752 = v03 442.500, middle = pickup sample-exact; head splice step 1 LSB, head gap 1.05 s, tail gap 1.21 s; decode clean; Whisper crop hears all 21 words; LUFS -18.9 / -19.1 / -19.5"
         }
       ],
-      "remaining_action": "Verifying v03: PCM identity, decode, transcripts, loudness; full gate running in tmux J7855-gate",
+      "remaining_action": "NAS copy (tmux J7855-nas) and full voice gate (tmux J7855-gate2) running; then PR 916 records",
       "kind": "assembly",
       "plain": "Fixes the narration join without recording again",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2027-01-02T06:58Z",
+        "at": "2027-01-02T06:59Z",
         "by": "claudecode",
         "plan": [
           "Measure quiet cut points",
@@ -352971,7 +352976,7 @@
           "Update WW2 PR 916 records",
           "Queue independent review, return J7843"
         ],
-        "note": "v03 built from existing pickup: old cut 433.650 s (-91.5 dB), pickup 0.030-8.880 s, delta +1.748 s"
+        "note": "v03 verified: prefix identical to 433.650, suffix identical from v01 440.752 = v03 442.500, middle = pickup sample-exact"
       },
       "taskKeys": [
         "WW2:039"
