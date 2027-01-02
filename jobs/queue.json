@@ -354864,13 +354864,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T11:27Z",
-      "eta": "2027-01-02T12:27Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T09:47Z",
-      "result": "",
+      "result": "Chief accepted bounded recovery in J7878: PR2558 merged 7db55e35183310aa383b45b4deb60681db2db618; independent NAS size/hash checks match all three files; logs record 40 finished-tree removals. About 7 GiB recovered, latest review 8710 MiB free. The 20/40 GB target remains unmet; residual disk-pressure/offload work delegated to J7884. No film PASS or authority for large internal renders.",
       "history": [
         {
           "at": "2027-01-02T09:47Z",
@@ -354921,6 +354921,11 @@
           "at": "2027-01-02T11:27Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T11:27Z",
+          "by": "codex",
+          "what": "done: Chief accepted bounded recovery in J7878: PR2558 merged 7db55e35183310aa383b45b4deb60681db2db618; independent NAS size/hash checks match all three files; logs record 40 finished-tree removals. About 7 GiB recovered, latest review 8710 MiB free. The 20/40 GB target remains unmet; residual disk-pressure/offload work delegated to J7884. No film PASS or authority for large internal renders."
         }
       ],
       "remaining_action": "Publish the completed disk-recovery records",
@@ -354936,7 +354941,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "7db55e35183310aa383b45b4deb60681db2db618"
     },
     {
       "id": "J7870",
