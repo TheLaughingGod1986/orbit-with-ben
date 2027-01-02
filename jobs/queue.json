@@ -347958,13 +347958,13 @@
       "stage": "script",
       "after": "J7798",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-02T00:19Z",
-      "eta": "2027-01-02T02:19Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T00:17Z",
-      "result": "",
+      "result": "WW2 PR #889 (claudecode/J7801, head 1426dfec78ca3679ad80bed87288c3eda5063d1a, stacked on #888 a374929f). NARRATION_v05.txt sha256 2caf9a3eadf0061a7d87531d87cf20d04f45a7ea96726f6c93f0854211456101, 2,539 words, 14,926 raw / 14,925 stripped chars; only v04 lines 5,29,101,105,107,115 changed: Chief-corrected question, J7797 Fixes 1-5 with both J7798 precision changes. v01-v04 byte-identical. BLIND_READ_INPUT_v05 b583f4e7 = title + byte-identical body. SCRIPT/SOURCES/status synced; timings recomputed by script from word-level diff; answer words 2,087-2,169 (82.2-85.4%). Fresh isolated reader (Agent subagent, self-reported Opus 5.5, 1 tool call, launched by the v05 writer; saw only prompt+title+narration): 6.5/10, leave line word 519 'Captain Daniel Gallery had sailed from Norfolk...' (flashback still stalls; question-vs-title mismatch noted), verbatim in J7801_V05_CHANGES.md. NOT DONE: rubric re-mark and changed-lines check need a reviewer who is not claudecode (v05 writer) - Chief please queue for gemini/cursor/Claude cloud. No self-mark, no lock, GBP 0, nothing recorded. J7794 audience hold unchanged.",
       "history": [
         {
           "at": "2027-01-02T00:17Z",
@@ -347990,6 +347990,11 @@
           "at": "2027-01-02T00:24Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: v05 2caf9a3e (2,539 words) + synced SCRIPT/SOURCES/status + fresh blind read 6.5/10 on ww2 PR #889 (head 1426dfec, stacked on #888)"
+        },
+        {
+          "at": "2027-01-02T00:24Z",
+          "by": "claudecode",
+          "what": "done: WW2 PR #889 (claudecode/J7801, head 1426dfec78ca3679ad80bed87288c3eda5063d1a, stacked on #888 a374929f). NARRATION_v05.txt sha256 2caf9a3eadf0061a7d87531d87cf20d04f45a7ea96726f6c93f0854211456101, 2,539 words, 14,926 raw / 14,925 stripped chars; only v04 lines 5,29,101,105,107,115 changed: Chief-corrected question, J7797 Fixes 1-5 with both J7798 precision changes. v01-v04 byte-identical. BLIND_READ_INPUT_v05 b583f4e7 = title + byte-identical body. SCRIPT/SOURCES/status synced; timings recomputed by script from word-level diff; answer words 2,087-2,169 (82.2-85.4%). Fresh isolated reader (Agent subagent, self-reported Opus 5.5, 1 tool call, launched by the v05 writer; saw only prompt+title+narration): 6.5/10, leave line word 519 'Captain Daniel Gallery had sailed from Norfolk...' (flashback still stalls; question-vs-title mismatch noted), verbatim in J7801_V05_CHANGES.md. NOT DONE: rubric re-mark and changed-lines check need a reviewer who is not claudecode (v05 writer) - Chief please queue for gemini/cursor/Claude cloud. No self-mark, no lock, GBP 0, nothing recorded. J7794 audience hold unchanged."
         }
       ],
       "remaining_action": "Close job; non-writer re-mark left for a non-claudecode reviewer",
