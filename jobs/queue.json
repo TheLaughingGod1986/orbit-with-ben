@@ -352938,19 +352938,33 @@
           "at": "2027-01-02T06:56Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T06:57Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Re-splice at quiet boundaries and obtain independent review",
+      "remaining_action": "Measuring quiet head boundaries from PCM",
       "kind": "assembly",
       "plain": "Fixes the narration join without recording again",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T06:56Z",
+        "of": 6,
+        "at": "2027-01-02T06:57Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Measure quiet cut points",
+          "Build v03 splice",
+          "Verify PCM, decode, transcripts, loudness",
+          "NAS copy + checksums",
+          "Update WW2 PR 916 records",
+          "Queue independent review, return J7843"
+        ]
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     },
     {
       "id": "J7856",
