@@ -348583,9 +348583,14 @@
           "at": "2027-01-02T02:39Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T02:40Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7807; NARRATION_v08.txt SHA-256 verified against LOCK.md (85c21549...)"
         }
       ],
-      "remaining_action": "Await elected Chief (codex) VO ruling on uss_texas_vo_v01",
+      "remaining_action": "Verify lock, check ElevenLabs balance, and run vo_take.py --dry-run",
       "due": "2027-01-05T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the battleship hit off Cherbourg in Ben's voice",
@@ -348595,11 +348600,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T02:39Z",
+        "of": 5,
+        "at": "2027-01-02T02:40Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify lock, dry-run & live ElevenLabs balance",
+          "Record NARRATION_v08.txt via vo_take.py",
+          "Run second transcriber, loudness, decode & tail checks",
+          "Fix up to 8 dual-confirmed word errors if needed",
+          "Save media/hashes to NAS, open ww2 PR & park for Chief"
+        ],
+        "note": "Claimed J7807; NARRATION_v08.txt SHA-256 verified against LOCK.md (85c21549...)"
       }
     },
     {
