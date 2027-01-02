@@ -1,5 +1,5 @@
-import sys,subprocess,numpy as np
-V="/Users/benjaminoats/YouTube/ww2/02_Video-Projects/039_U-505-Boarding-Party/02_Voiceover/"
+import os,sys,subprocess,numpy as np
+V=os.path.expanduser("~/YouTube/ww2/02_Video-Projects/039_U-505-Boarding-Party/02_Voiceover/")
 def pcm(f):
     r=subprocess.run(["ffmpeg","-v","error","-i",V+f,"-f","s16le","-acodec","pcm_s16le","-"],capture_output=True)
     assert r.returncode==0 and not r.stderr, r.stderr

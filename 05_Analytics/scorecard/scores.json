@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
  "rules": {
   "searchPass": 10000,
@@ -3241,6 +3241,15 @@
      "lane": "green",
      "source": "vidiq-youtube-search",
      "basis": "vidIQ YouTube search, 'ball turret gunner B-17', US, newest first, read 1 Jan 09:50Z. 50 results reach back to 30 Dec 15:31Z (1.8 days), so this tops up the complete 31 Dec read (J7252). English longs from 1k+ channels since then: Lost Reels (1.9k) and Isaac's War Machines (1.6k), 1.1 a day. None from a 100k+ channel. About 20 more came from channels under 300 subscribers, most with under 100 views: the subject is crowded with tiny channels, which do not count as rivals."
+    },
+    {
+     "at": "2027-01-02",
+     "daysBefore": 0,
+     "busyRealPerDay": 0.86,
+     "bigChannel": false,
+     "lane": "green",
+     "source": "youtube-data-api",
+     "basis": "YouTube Data API (J7253, 2 Jan 08:09Z, launch morning, complete read, 506 units, 117 unique 7d IDs, 0 missing/unknown/hidden): 'b-17 ball turret', newest first, 7 days, medium and long, every page read. 6 English longs from 1k+ channels = 0.86/day (3_XJNTisKN0 AniExp 3.69k, sP9S89naXJM Plane Command 3.28k, k7T7Ztbe8nc The Navy Way 2.67k, HzfIHI8pjEM Lost Reels 1.94k, epCcJVEXn98 Isaac's War Machines 1.57k, and hand-rescued 1Z1az502nH4 All Things HISTORY 1.13k 'Alan Mage'); 3 non-English 1k+ excluded. Zero 100k+ English longs in 7 days or since 26 Dec 17:00Z (max 3.69k; EbXe2KLgFok 140k 25 Dec aged out). Listing readback (Data API + FOH Studio 9222 hard reload, UCu94mInMFosxu3W0H6jlI6Q) all pass: bYbwBevNCek Private Scheduled 2027-01-02T17:00:00Z, exact title/desc/tags, single thumb Option A v02 (diff 1.30 px, no T&C), en-GB captions serving, end screen YR4Hbvg5-iw + 9YeKm3e2xto + Subscribe (765.083-785.083 s), AI=Yes, Not MFK, 0 claims. Nothing changed. Worker reading, not a Chief ruling."
     }
    ],
    "wave": {
@@ -3306,6 +3315,16 @@
       "shorts (<4 min)": "8 of 15 (7 <1k subs; 1 non-English 5.6k Short R9Epp_NYICw)"
      },
      "basis": "YouTube Data API (J7252, 31 Dec 09:53Z): 'ball turret curled' and 'ball turret folded' (14 days, complete) plus 7d 'b-17 ball turret' pool. 15 titles use the curled/folded-into-a-ball framing (7 longs, all <1k subs). Title stays unchanged per title trial and Chief claude 31 Dec ruling."
+    },
+    {
+     "at": "2027-01-02",
+     "hook": "folded or curled into a ball",
+     "count14d": 13,
+     "alsoChecked": {
+      "longs (4 min+)": "7 of 13 (all from <1k-sub channels, max 515 subs; 0 from 1k+ channels)",
+      "shorts (<4 min)": "6 of 13 (5 <1k subs; 1 non-English 5.6k Short R9Epp_NYICw)"
+     },
+     "basis": "YouTube Data API (J7253, 2 Jan 08:09Z, launch morning): 'ball turret curled' and 'ball turret folded' (14 days, complete) plus 7d 'b-17 ball turret' pool. 13 titles explicitly use the folded/curled-into-a-ball framing (7 longs, all <1k subs; 0 English 1k+ longs). Title stays unchanged per title trial and Chief claude 31 Dec ruling."
     }
    ]
   },
