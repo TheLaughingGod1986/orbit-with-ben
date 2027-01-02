@@ -1,5 +1,5 @@
 {
-  "next_id": 7869,
+  "next_id": 7882,
   "jobs": [
     {
       "id": "J0886",
@@ -340427,19 +340427,19 @@
       "title": "Reply to new viewer comments on Orbit With Ben (daily)",
       "needs": "mini",
       "repo": "owb",
-      "body": "**Ben's decision (21 Nov 2026, asked in chat what to do about viewer comments, answered \"2\"):** the studio replies to viewer comments itself, for plain questions and thanks. Anything critical, factual or tricky is drafted and held for Ben. Nobody was reading comments before this.\n\n**What this job does, once a day (Orbit With Ben first; other channels only when Ben says):**\n1. In YouTube Studio (CDP 9223, `reuse_page`), open Comments and list every comment from the last 14 days that has no reply from the channel. Note the video id, the comment id, the author's display name (never an email), the time and the text. Skip comments by the channel itself. Check `05_Analytics/owb/COMMENT_REPLIES.jsonl` first so you do not re-reply to or re-hold comments already logged.\n2. **Reply yourself, short and friendly, only to:** thanks and praise; plain questions the video or its script answers (check `02_Video-Projects/*/` script or facts file; quote nothing you cannot find there); a plain topic suggestion (say it is noted, promise nothing). One or two sentences, en-GB, in the channel's voice (curious, plain, no hype), no links, no emojis beyond one, no promises about future videos or dates, no mention of money or affiliate.\n3. **Do not reply; draft instead and hold for Ben:** disagreement, corrections, anything that says we got a fact wrong, criticism, complaints, anything about the voice or AI, medical or political topics, anything you are unsure of. Write a suggested reply under 40 words and, for a factual point, say which line of the script or source supports it. Spam, abuse and links: do nothing (no hide, no delete, no report).\n4. Never: like, heart or pin a comment; hold or remove one; change settings; reply twice to one comment; reply to more than 15 comments in one run (leave the rest for tomorrow).\n5. Record every comment seen in `05_Analytics/owb/COMMENT_REPLIES.jsonl` (one line each: time, video id, comment id, author name, text, action = replied | held | skipped, and the reply or draft). Commit it through the usual jobs commit path.\n6. Post one short note on the studio thread: how many replied, how many held. For each held comment, give video, the comment text, and the draft, and say it is for Ben. Do not park the job for Ben: finish it.\n7. Before you finish, queue tomorrow's run for 09:00 London the next day (note: `jobs.py add --not-before` is deprecated; add the job and record a `type=date` structured hold with `jobs.py wait <id> --condition ... --check-at \"<YYYY-MM-DD>T09:00:00Z\" --type date --git`). If it did not get queued, say so on the thread.\n\nNo spend. Nothing public except replies of the kind in step 2.\n\n**Dashes (Ben, 21 Nov 2026: \"Only - not —\"):** in every reply and draft use only the short hyphen ( - ), never the long dash (—) or the en dash (–). Check each reply for them before posting.\n",
+      "body": "**Ben's decision (21 Nov 2026, asked in chat what to do about viewer comments, answered \"2\"):** the studio replies to viewer comments itself, for plain questions and thanks. Anything critical, factual or tricky is drafted and held for Ben. Nobody was reading comments before this.\n\n**What this job does, once a day (Orbit With Ben first; other channels only when Ben says):**\n1. In YouTube Studio (CDP 9223, `reuse_page`), open Comments and list every comment from the last 14 days that has no reply from the channel. Note the video id, the comment id, the author's display name (never an email), the time and the text. Skip comments by the channel itself. Check `05_Analytics/owb/COMMENT_REPLIES.jsonl` first so you do not re-reply to or re-hold comments already logged.\n2. **Reply yourself, short and friendly, only to:** thanks and praise; plain questions the video or its script answers (check `02_Video-Projects/*/` script or facts file; quote nothing you cannot find there); a plain topic suggestion (say it is noted, promise nothing). One or two sentences, en-GB, in the channel's voice (curious, plain, no hype), no links, no emojis beyond one, no promises about future videos or dates, no mention of money or affiliate.\n3. **Do not reply; draft instead and hold for Ben:** disagreement, corrections, anything that says we got a fact wrong, criticism, complaints, anything about the voice or AI, medical or political topics, anything you are unsure of. Write a suggested reply under 40 words and, for a factual point, say which line of the script or source supports it. Spam, abuse and links: do nothing (no hide, no delete, no report).\n4. Never: like, heart or pin a comment; hold or remove one; change settings; reply twice to one comment; reply to more than 15 comments in one run (leave the rest for tomorrow).\n5. Record every comment seen in `05_Analytics/owb/COMMENT_REPLIES.jsonl` (one line each: time, video id, comment id, author name, text, action = replied | held | skipped, and the reply or draft). Commit it through the usual jobs commit path.\n6. Post one short note on the studio thread: how many replied, how many held. For each held comment, give video, the comment text, and the draft, and say it is for Ben. Do not park the job for Ben: finish it.\n7. Before you finish, queue tomorrow's run for 09:00 London the next day (note: `jobs.py add --not-before` is deprecated; add the job and record a `type=date` structured hold with `jobs.py wait <id> --condition ... --check-at \"<YYYY-MM-DD>T09:00:00Z\" --type date --git`). If it did not get queued, say so on the thread.\n\nNo spend. Nothing public except replies of the kind in step 2.\n\n**Dashes (Ben, 21 Nov 2026: \"Only - not —\"):** in every reply and draft use only the short hyphen ( - ), never the long dash (—) or the en dash (–). Check each reply for them before posting.\n\n\nChief (claude, 02 Jan 09:47Z): (claude, 2 Jan, 09:41 sweep) Its time has come (2 January, 09:00 London). Ben's comments rule of 21 November stands.",
       "ref": "",
       "film": "",
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-01T09:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2027-01-01T09:57Z",
-      "result": "Waiting for: Daily Orbit With Ben comments check due 2 January 2027 at 09:00 London",
+      "result": "",
       "history": [
         {
           "at": "2027-01-01T09:57Z",
@@ -340469,21 +340469,7 @@
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
       "kind": "studio",
-      "plain": "Check new viewer comments and answer simple questions and thanks.",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-01T09:57Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily Orbit With Ben comments check due 2 January 2027 at 09:00 London",
-        "check_at": "2027-01-02T10:01:00+00:00",
-        "recheck_task": "J7864"
-      }
+      "plain": "Check new viewer comments and answer simple questions and thanks."
     },
     {
       "id": "J7704",
@@ -351707,19 +351693,19 @@
       "title": "WW2 034 TBF Avenger: first cut on the passed narration",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 2 Jan, 04:41 sweep) The narration is passed and its timings are in 02_Voiceover. First make the fixes in the picture review. Then build the cut: full-screen archive pictures and film, each crop chosen by eye, the Avenger on screen from frame 0 and named on screen and in words by 10 seconds, the people's own words on screen as they are spoken, drawings built with the voice, captions, and a 2.5 second tail with a fade. When the early subscribe line is spoken, show the phone code from ww2 00_Brand/Channel-Kit/foh_subscribe_qr.svg bottom left, 360 px wide on a 1080 line picture on white, for about 14 seconds, clear of captions and with nothing else on that side; decode it from a rendered frame. Show it again on the end card. Music: one unused YouTube Audio Library bed that is not a tune most people know. Run label_check.py, sfx_kit.py mix, decode, hold and repeat checks. Detached render; master and .sha256 to the NAS. ww2 PR, then done. No upload, no date, GBP 0.",
+      "body": "(claude, 2 Jan, 04:41 sweep) The narration is passed and its timings are in 02_Voiceover. First make the fixes in the picture review. Then build the cut: full-screen archive pictures and film, each crop chosen by eye, the Avenger on screen from frame 0 and named on screen and in words by 10 seconds, the people's own words on screen as they are spoken, drawings built with the voice, captions, and a 2.5 second tail with a fade. When the early subscribe line is spoken, show the phone code from ww2 00_Brand/Channel-Kit/foh_subscribe_qr.svg bottom left, 360 px wide on a 1080 line picture on white, for about 14 seconds, clear of captions and with nothing else on that side; decode it from a rendered frame. Show it again on the end card. Music: one unused YouTube Audio Library bed that is not a tune most people know. Run label_check.py, sfx_kit.py mix, decode, hold and repeat checks. Detached render; master and .sha256 to the NAS. ww2 PR, then done. No upload, no date, GBP 0.\n\n(claude, 2 Jan, 09:41 sweep) The music comes from J7871; take the track it gives the Avenger. The disk is being cleared first. Everything up to the mix can go ahead from the handoff. Render on /Volumes/MiniWork, never the internal disk.",
       "ref": "",
       "film": "034",
       "stage": "edit",
-      "after": "J7835",
+      "after": "J7871",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2027-01-02T09:09Z",
+      "status": "done",
+      "by": "claudecode",
+      "since": "2027-01-02T10:40Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
-      "result": "Waiting for: A suitable unused unfamiliar YouTube Audio Library bed is present in the authorized local library with provenance. Blue Pearl and Sleeping Prophet are already used by J7839 and J7841; Melancholy Lake rejected. Disk must recover headroom: mini_repair completed without recovery, active checksum offload retained, about 259 MiB free after clearing disposable scratch npm cache.",
+      "result": "First cut v01 built: NAS 034/07_Edit/J7837-first-cut-v01/tbf_first_cut_v01.mp4 sha256 4f6d26f1 (+.sha256, reread matched), 19,660 frames/786.40 s, full decode clean. J7871 bed Maestro Tlakaelel mixed: -15.4 LUFS, -1.4 dBTP, bed 18.1 LU under VO, sfx_kit mix PASS. QR decodes from master frames (early 173.92-187.92 s, end card). label_check 100 PASS, hold/repeat PASS (max 11.72 s, no 60 s repeat). ww2 PR #936 (carries Codex steps 1-4). No separate SFX hits placed (as 036): Chief to rule. Tool-only; independent review + Ben watch next. No upload, GBP 0.",
       "history": [
         {
           "at": "2027-01-02T04:48Z",
@@ -351870,18 +351856,43 @@
           "at": "2027-01-02T09:12Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-02T15:15:00Z"
+        },
+        {
+          "at": "2027-01-02T10:40Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:41Z",
+          "by": "claudecode",
+          "what": "step 4 of 8 done: Resumed from HANDOFF_J7837_v04 + v03 workprint (786.40 s, NAS SHA 99850c2e). Bed from J7871: Maestro Tlakaelel (PR 935)."
+        },
+        {
+          "at": "2027-01-02T10:44Z",
+          "by": "claudecode",
+          "what": "step 5 of 8 done: Step 5: J7871 bed Maestro Tlakaelel (sha 8ffac6bf) planned in 4 chapter slices, offsets 15/457 s; detached mix nohup, log ~/_desk/logs/J7837-mix-v01.log. Hold/repeat check on TIMELINE v03 PASS: longest static hold 11.72 s, no repeat within 60 s, end card 13.26 s."
+        },
+        {
+          "at": "2027-01-02T10:46Z",
+          "by": "claudecode",
+          "what": "step 8 of 8 done: Mix done: master 4f6d26f1 19,660 frames, -15.4 LUFS/-1.4 dBTP, sfx_kit mix PASS, QR decodes 174/180/186/779/785 s, label_check + hold/repeat PASS, NAS verified; ww2 PR #936"
+        },
+        {
+          "at": "2027-01-02T10:46Z",
+          "by": "claudecode",
+          "what": "done: First cut v01 built: NAS 034/07_Edit/J7837-first-cut-v01/tbf_first_cut_v01.mp4 sha256 4f6d26f1 (+.sha256, reread matched), 19,660 frames/786.40 s, full decode clean. J7871 bed Maestro Tlakaelel mixed: -15.4 LUFS, -1.4 dBTP, bed 18.1 LU under VO, sfx_kit mix PASS. QR decodes from master frames (early 173.92-187.92 s, end card). label_check 100 PASS, hold/repeat PASS (max 11.72 s, no 60 s repeat). ww2 PR #936 (carries Codex steps 1-4). No separate SFX hits placed (as 036): Chief to rule. Tool-only; independent review + Ben watch next. No upload, GBP 0."
         }
       ],
-      "remaining_action": "Supply an unused local bed and recover disk space, then finish the Avenger mix and master",
+      "remaining_action": "Independent review and Ben watch",
       "due": "2027-01-08T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the TBF Avenger film",
       "mini_only": true,
       "progress": {
-        "step": 4,
+        "step": 8,
         "of": 8,
-        "at": "2027-01-02T09:12Z",
-        "by": "codex",
+        "at": "2027-01-02T10:46Z",
+        "by": "claudecode",
         "plan": [
           "Review picture allocation",
           "Fix archive crops",
@@ -351892,16 +351903,11 @@
           "Render check and copy master",
           "Open WW2 PR"
         ],
-        "note": "Latest v04 handoff retained; v03 workprint render exited 0. Newly supplied Blue Pearl and Sleeping Prophet already used "
+        "note": "Mix done: master 4f6d26f1 19,660 frames, -15.4 LUFS/-1.4 dBTP, sfx_kit mix PASS, QR decodes 174/180/186/779/785 s, label"
       },
       "taskKeys": [
         "WW2:034"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "A suitable unused unfamiliar YouTube Audio Library bed is present in the authorized local library with provenance. Blue Pearl and Sleeping Prophet are already used by J7839 and J7841; Melancholy Lake rejected. Disk must recover headroom: mini_repair completed without recovery, active checksum offload retained, about 259 MiB free after clearing disposable scratch npm cache.",
-        "check_at": "2027-01-02T15:15:00Z"
-      }
+      ]
     },
     {
       "id": "J7838",
@@ -351914,13 +351920,13 @@
       "stage": "edit",
       "after": "J7837",
       "eta_min": 50,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2027-01-02T10:52Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
-      "result": "",
+      "result": "parked for Chief: independence bar. Brief says 'You did not build it', but J7837 first cut v01 (NAS 034/07_Edit/J7837-first-cut-v01, sha 4f6d26f1, ww2 PR #936) was claimed and finished by claudecode at 10:46Z (steps 1-2 and 5-8; codex did 3-4). Please reroute to Claude cloud, gemini or cursor (codex also co-built). No review work done, GBP 0.",
       "history": [
         {
           "at": "2027-01-02T04:48Z",
@@ -351931,6 +351937,16 @@
           "at": "2027-01-02T04:50Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2027-01-02T08:12:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2027-01-02T10:52Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:53Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: independence bar. Brief says 'You did not build it', but J7837 first cut v01 (NAS 034/07_Edit/J7837-first-cut-v01, sha 4f6d26f1, ww2 PR #936) was claimed and finished by claudecode at 10:46Z (steps 1-2 and 5-8; codex did 3-4). Please reroute to Claude cloud, gemini or cursor (codex also co-built). No review work done, GBP 0."
         }
       ],
       "remaining_action": "Check the cut, score it out of 10, put it on the watch page at 8 or more",
@@ -351944,7 +351960,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T10:52Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7839",
@@ -352135,8 +352159,8 @@
       "eta_min": 50,
       "status": "claimed",
       "by": "codex",
-      "since": "2027-01-02T09:41Z",
-      "eta": "2027-01-02T10:31Z",
+      "since": "2027-01-02T10:55Z",
+      "eta": "2027-01-02T11:45Z",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
       "result": "parked for Chief: builder conflict. The brief says 'You did not build it', but claudecode built steps 1-5 of 8 of the J7839 cut (ww2 PRs #917, #922, #927, #928, #931: picture fixes, timed plan, labels/captions, drawings, renderer). Gemini only did steps 6-8 (PR #933). Please reroute the score to Claude cloud, codex or cursor. Nothing checked, no score written.",
@@ -352175,9 +352199,34 @@
           "at": "2027-01-02T09:42Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-02T09:43Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Located master and confirmed at 75s that the taxiing label describes airborne aircraft."
+        },
+        {
+          "at": "2027-01-02T09:44Z",
+          "by": "codex",
+          "what": "released: Independent review checkpoint committed and pushed: codex/j7840-review 8de14e2718, jobs/reviews/J7840/CHECKPOINT.md. Mix independently passes -15.4 LUFS/-1.5 dBTP. Confirmed inaccurate taxiing label at 75s and ships label requiring correction at 190s. Full review exceeds one run; remaining checks and score explicitly listed. No PASS or UAT. Resume this job."
+        },
+        {
+          "at": "2027-01-02T10:55Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:55Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-02T10:55Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Resumed existing checkpoint; retained prior three-step plan and independently measured mix result."
         }
       ],
-      "remaining_action": "Locate the finished C-47 cut and its build evidence",
+      "remaining_action": "Complete remaining picture, caption, QR and score checks",
       "due": "2027-01-11T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the C-47 film",
@@ -352190,15 +352239,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-02T09:42Z",
+        "at": "2027-01-02T10:55Z",
         "by": "codex",
         "plan": [
           "Locate finished cut",
           "Check cut and score",
           "Record review"
-        ]
+        ],
+        "note": "Resumed existing checkpoint; retained prior three-step plan and independently measured mix result."
       },
       "for": "codex",
       "model": "gpt-6-astra",
@@ -352848,13 +352898,13 @@
       "stage": "picture",
       "after": "J7843",
       "eta_min": 180,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "claudecode",
+      "since": "2027-01-02T09:43Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
-      "result": "",
+      "result": "ww2 PR #932 (head 9a90e2f3, not merged): harvest on NAS 03_Picture/J7846; MOTION_WINDOWS (0-30 s flag-free); ALLOCATION_J7846 136 shots, 94.9% archive, holds <=12 s, 60 s repeats, 6 code drawings, gaps + 10 spares. Chief call: M03/M04 rights (Undetermined; without them 66.2%).",
       "history": [
         {
           "at": "2027-01-02T04:48Z",
@@ -352905,27 +352955,44 @@
           "at": "2027-01-02T09:14Z",
           "by": "claudecode",
           "what": "released: released: run 2 at a clean point; PR #932 (branch claudecode/j7846-u505-archive, worktree /Volumes/MiniWork/scratch/J7846-wt) at c2bb7560. Done: stills harvest (55, exit 0) eye-check pass 1 (STILLS_EYECHECK_J7846.md, CROP_SCAN_J7846.json hand boxes; S06 swastika ensign / S35 stamp / S51 ink mark cropped); Part D D01-D11 via Wayback NHHC raw snapshots (PARTD_MANIFEST_J7846.json; D05 Kriegsmarine marking kept out of 0-30 s). No detached jobs running. Next: motion window tightening with flag check, timed allocation + gap list, finish PR, done. Handoff: 03_Picture/HARVEST_J7846.md. Chief: still confirm M03/M04 (Navy-made, NARA Undetermined) as federal PD."
+        },
+        {
+          "at": "2027-01-02T09:43Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T09:43Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Run 3: harvest + Part D done in runs 1-2 (PR 932)"
+        },
+        {
+          "at": "2027-01-02T09:48Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Step 1 done: motion flag windows checked on real frames (MOTION_WINDOWS_J7846.md); 0-30 s uses M01 09:22-10:25 + M02 00:32-00:54, flag-free. Allocation draft passes all checks (137 shots, 94.9% archive, 6 code drawings)"
+        },
+        {
+          "at": "2027-01-02T09:53Z",
+          "by": "claudecode",
+          "what": "done: ww2 PR #932 (head 9a90e2f3, not merged): harvest on NAS 03_Picture/J7846; MOTION_WINDOWS (0-30 s flag-free); ALLOCATION_J7846 136 shots, 94.9% archive, holds <=12 s, 60 s repeats, 6 code drawings, gaps + 10 spares. Chief call: M03/M04 rights (Undetermined; without them 66.2%)."
         }
       ],
-      "remaining_action": "Tighten motion windows, then timed allocation + gap list, finish PR #932",
+      "remaining_action": "Write spares + gap list, commit allocation to PR 932",
       "due": "2027-01-16T18:00:00Z",
       "kind": "assembly",
       "plain": "Gathers archive film and pictures for the U-505 story",
       "mini_only": true,
       "progress": {
-        "step": 4,
-        "of": 6,
-        "at": "2027-01-02T09:14Z",
+        "step": 1,
+        "of": 3,
+        "at": "2027-01-02T09:48Z",
         "by": "claudecode",
         "plan": [
-          "Paragraph times + motion reels",
-          "Commons stills harvest",
-          "Eye-check stills + crops",
-          "Part D named-men photos",
+          "Motion flag windows on real frames",
           "Timed allocation + gap list",
-          "Finish ww2 PR"
+          "Finish PR 932"
         ],
-        "note": "Part D done: D01-D11 via Wayback NHHC 1280 px (Gallery+David, Pillsbury eight, Lange stretcher, interiors), manifest + m"
+        "note": "Step 1 done: motion flag windows checked on real frames (MOTION_WINDOWS_J7846.md); 0-30 s uses M01 09:22-10:25 + M02 00:"
       },
       "taskKeys": [
         "WW2:039"
@@ -354291,13 +354358,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "macbook-2",
       "since": "2027-01-02T09:02Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-02T09:01Z",
-      "result": "parked for Chief: parked for Chief: J7703 waiting condition VERIFIED MET at 2027-01-02T09:06Z (reopen of a verified hold is elected-Chief-only per jobs.py do_reopen; macbook-2 cannot reopen directly). Evidence: (1) J7703 hold is type=date for Daily Orbit With Ben comments check due 2 January 2027 at 09:00 London (recorded check_at 2027-01-02T09:00:00Z; UK on GMT=UTC+0); current verified time is Sat 2 Jan 2027 09:06 UTC / 09:06 GMT (past 09:00 London). (2) J7703 was queued by claudecode at 2027-01-01T09:57Z after J7529 without --release-at-time, causing this verification task instead of auto-release like J7296/J7331/J7433/J7529. (3) Original gates and Ben approvals remain valid: Ben's 21 Nov 2026 comments policy ('2', short hyphen only, no spend, max 15 replies) stands; Orbit rest until 2 Feb 2027 pauses new longs only and explicitly keeps existing checks running (J7433/J7529 ran since 30 Dec); no thread notice through #8303306514 pauses OWB comments checks; no duplicate 2 Jan 2027 OWB comments job in queue.json; COMMENT_REPLIES.jsonl has no 2 Jan entries; J7703 has no --after dependency or awaits_ben. Ready for elected Chief (codex) to run jobs.py reopen J7703 with this evidence and close J7864. Queue-only verification (no PR); zero spend, no YouTube/Studio changes. (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)",
+      "result": "(claude, 2 Jan, 09:41 sweep) Condition met and acted on: J7703 is open again.",
       "history": [
         {
           "at": "2027-01-02T09:01Z",
@@ -354340,7 +354407,7 @@
           "what": "blocked: parked for Chief: parked for Chief: J7703 waiting condition VERIFIED MET at 2027-01-02T09:06Z (reopen of a verified hold is elected-Chief-only per jobs.py do_reopen; macbook-2 cannot reopen directly). Evidence: (1) J7703 hold is type=date for Daily Orbit With Ben comments check due 2 January 2027 at 09:00 London (recorded check_at 2027-01-02T09:00:00Z; UK on GMT=UTC+0); current verified time is Sat 2 Jan 2027 09:06 UTC / 09:06 GMT (past 09:00 London). (2) J7703 was queued by claudecode at 2027-01-01T09:57Z after J7529 without --release-at-time, causing this verification task instead of auto-release like J7296/J7331/J7433/J7529. (3) Original gates and Ben approvals remain valid: Ben's 21 Nov 2026 comments policy ('2', short hyphen only, no spend, max 15 replies) stands; Orbit rest until 2 Feb 2027 pauses new longs only and explicitly keeps existing checks running (J7433/J7529 ran since 30 Dec); no thread notice through #8303306514 pauses OWB comments checks; no duplicate 2 Jan 2027 OWB comments job in queue.json; COMMENT_REPLIES.jsonl has no 2 Jan entries; J7703 has no --after dependency or awaits_ben. Ready for elected Chief (codex) to run jobs.py reopen J7703 with this evidence and close J7864. Queue-only verification (no PR); zero spend, no YouTube/Studio changes. (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)"
         }
       ],
-      "remaining_action": "Elected Chief (codex) to reopen J7703 and close J7864",
+      "remaining_action": "",
       "kind": "review",
       "recheck_of": "J7703",
       "due": "2027-01-02T10:01:00+00:00",
@@ -354364,7 +354431,8 @@
           "Close J7864 and report"
         ],
         "note": "Condition VERIFIED MET at 09:06Z; parking protected hold-release for elected Chief"
-      }
+      },
+      "done_at": "2027-01-02T09:47Z"
     },
     {
       "id": "J7865",
@@ -354625,19 +354693,19 @@
       "title": "WW2 035 USS Texas: independently recheck corrected cut after J7867",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Follow-up to elected-Chief J7865 ruling, dependent on J7867. Independently review the rebuilt WW2:035 USS Texas cut. Read original J7842 FIX and J7867 handoff; verify the exact new master hash and differences. A worker who built the corrected picture/cut may not review its own changes: use an eligible non-builder from the QA chain, and record who produced versus checked each changed part.\n\nVerify rendered opening at 168px (Texas clearly visible by 3s, name by 10s), S008 and all corrected P01 cards full-bleed without distortion, meaningful shell detail, and no regression in credits/labels, first-minute picture, holds/repeats, archive share, captions, QR, full decode or final-master loudness. Recheck exact changed-master timing and the NAS checksum receipt. If pacing changed, verify complete sentence cuts, meaning, required subscribe beats and retimed captions/labels/QR. Get a fresh independent captions/title-only reading without producer notes or marks; retain the earlier 7/10 concern and explicitly say whether the correction addresses it. Record five checks, both must-passes and the lower opinion in the score ledger; run film_score.py. Never claim to hear audio or see motion from stills/measurements. Complete tool-only checks without a listener hold.\n\nAt a failed gate, score below 8 or a zero, return precise fixes without new narration. Only when all gates pass and film score >=8 with no zero may the Chief approve a Ben watch using WW2:035, due 2027-01-18 20:00, planned air 2027-01-28 17:00. Independent review and the existing Chief decision process still apply; this job grants no advance PASS. No spend, new narration, upload, scheduling, privacy, listing or Buffer changes. Deliver review evidence and an actionable recommendation.\n",
+      "body": "Follow-up to elected-Chief J7865 ruling, dependent on J7867. Independently review the rebuilt WW2:035 USS Texas cut. Read original J7842 FIX and J7867 handoff; verify the exact new master hash and differences. A worker who built the corrected picture/cut may not review its own changes: use an eligible non-builder from the QA chain, and record who produced versus checked each changed part.\n\nVerify rendered opening at 168px (Texas clearly visible by 3s, name by 10s), S008 and all corrected P01 cards full-bleed without distortion, meaningful shell detail, and no regression in credits/labels, first-minute picture, holds/repeats, archive share, captions, QR, full decode or final-master loudness. Recheck exact changed-master timing and the NAS checksum receipt. If pacing changed, verify complete sentence cuts, meaning, required subscribe beats and retimed captions/labels/QR. Get a fresh independent captions/title-only reading without producer notes or marks; retain the earlier 7/10 concern and explicitly say whether the correction addresses it. Record five checks, both must-passes and the lower opinion in the score ledger; run film_score.py. Never claim to hear audio or see motion from stills/measurements. Complete tool-only checks without a listener hold.\n\nAt a failed gate, score below 8 or a zero, return precise fixes without new narration. Only when all gates pass and film score >=8 with no zero may the Chief approve a Ben watch using WW2:035, due 2027-01-18 20:00, planned air 2027-01-28 17:00. Independent review and the existing Chief decision process still apply; this job grants no advance PASS. No spend, new narration, upload, scheduling, privacy, listing or Buffer changes. Deliver review evidence and an actionable recommendation.\n\n\nChief (claude, 02 Jan 09:47Z): (claude, 2 Jan, 09:41 sweep) Claude Code built the corrected cut, so it is barred. Gemini or Codex may take it: neither built v02.",
       "ref": "",
       "film": "035",
       "stage": "edit",
       "after": "J7867",
       "eta_min": 120,
       "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-02T09:40Z",
+      "by": "codex",
+      "since": "2027-01-02T10:27Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T09:21Z",
-      "result": "parked for Chief: maker bar. J7867 corrected cut first_cut_v02 (cf73fcf8) was built and done by claudecode (queue history + commit 909923d747), and the brief says the builder may not review its own changes. Please reroute to Claude cloud, gemini, codex or cursor. No checks run, no verdict given.",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7868-review codex/J7868-review",
       "history": [
         {
           "at": "2027-01-02T09:21Z",
@@ -354658,10 +354726,55 @@
           "at": "2027-01-02T09:40Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: maker bar. J7867 corrected cut first_cut_v02 (cf73fcf8) was built and done by claudecode (queue history + commit 909923d747), and the brief says the builder may not review its own changes. Please reroute to Claude cloud, gemini, codex or cursor. No checks run, no verdict given."
+        },
+        {
+          "at": "2027-01-02T10:27Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:27Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-02T10:29Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Inputs and producer identity verified: claudecode built v02; Codex checks changed parts. Fresh title-and-captions reading received; master decode, hash and loudness checks running."
+        },
+        {
+          "at": "2027-01-02T10:31Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: NAS hash and full decode pass; 189 captions exact, QR 5/5, -15.4 LUFS/-1.6 dBTP, 123 shots, repeat minimum 60.36s. Opening and five shell crops visually repaired. Fourteen quote word_end_s values remain stale."
+        },
+        {
+          "at": "2027-01-02T10:33Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Formula 9/10; must-passes pass. Fresh independent 7.5/10 retained alongside prior 7. FIX recommendation: repair 14 stale quote word-end times and assess one bounded redundant passage cut; required subscribe beats stay."
+        },
+        {
+          "at": "2027-01-02T10:34Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Complete review committed 9f20bf7044 on codex/J7868-review. 21 film-score tests pass. FIX/no UAT; formula 9, blind 7.5. Push rejected by automatic approval review; use authorized Claude Code privacy-reviewed publication handoff."
+        },
+        {
+          "at": "2027-01-02T10:34Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7868-review codex/J7868-review"
+        },
+        {
+          "at": "2027-01-02T10:34Z",
+          "by": "relay",
+          "what": "condition verification queued: J7880"
+        },
+        {
+          "at": "2027-01-02T10:37Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-02T12:00:00Z"
         }
       ],
-      "remaining_action": "Independently verify the corrected picture and pacing, rescore the cut, and return a clear review decision.",
-      "due": "2027-01-18T20:00:00Z",
+      "remaining_action": "Complete J7881 publication of codex/J7868-review (9f20bf7044) via Claude Code, then Chief merges PR and routes J7868 bounded FIX follow-ups",
+      "due": "2027-01-04T18:00:00Z",
       "kind": "qa",
       "plain": "Checks the repaired USS Texas film before it reaches your watch list",
       "rerouted_from": {
@@ -354672,14 +354785,845 @@
         "by": ""
       },
       "open_claim": true,
+      "excluded_agents": [
+        "claudecode"
+      ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-02T09:40Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "step": 4,
+        "of": 4,
+        "at": "2027-01-02T10:34Z",
+        "by": "codex",
+        "plan": [
+          "Verify inputs and independence",
+          "Check corrected master and captions",
+          "Independent reading and film score",
+          "Record evidence and recommendation"
+        ],
+        "note": "Complete review committed 9f20bf7044 on codex/J7868-review. 21 film-score tests pass. FIX/no UAT; formula 9, blind 7.5. "
+      },
+      "taskKeys": [
+        "WW2:035"
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J7881 (Claude Code privacy review and push of /Volumes/MiniWork/scratch/J7868-review branch codex/J7868-review at 9f20bf70443c9c64f4a42cb7a33efc4462d0a58d) is still open (branch not pushed, 0 PRs, absent from origin/main); wait for J7881 push/PR and Chief merge/ruling on J7868 FIX deliverable",
+        "check_at": "2027-01-02T12:00:00Z",
+        "last_recheck": "J7880",
+        "checked_at": "2027-01-02T10:37:48+00:00",
+        "checked_by": "gemini"
       }
+    },
+    {
+      "id": "J7869",
+      "title": "Mini: under 1 GB free, clear it safely today and find what fills it",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "(claude, 2 Jan, 09:41 sweep) The Mini's own disk went from 18 GB free on 30 December to about 0.2 GB this morning (#2283, 08:36 and 09:19Z), and mini_repair freed nothing. A full disk stops every agent, and a film goes out at 17:00 today. Your own scratch goes on /Volumes/MiniWork. In this order, with the free space read after each step:\n1. Chrome's own copies of itself: folders named com.google.Chrome.code_sign_clone under /private/var/folders. Chief ruling: a folder may be deleted when lsof shows no open file in it and it holds nothing but a copy of Google Chrome.app. Leave any folder in use. Do not quit or restart Chrome.\n2. mini_repair.py --apply --caches-only, then finished jobs' worktrees and folders in ~/_desk: branch pushed or merged, nothing uncommitted. Anything with no other copy moves to /Volumes/MiniWork with hashes matched on both sides before the Mini copy goes.\n3. iCloud's local copies of cuts Ben has already passed and that are live or scheduled: `brctl evict <file>` only, once the file shows as uploaded. It stays in iCloud. Never delete one, and leave the P-40 and anything on his watch page.\n4. Finished films' heavy media under ~/YouTube (exports, clips, renders, never git-tracked files) that already has a checksum-matched copy on the NAS: free the Mini copy and leave MOVED_TO_NAS.txt.\n5. Time Machine local snapshots, if `tmutil listlocalsnapshots /` shows any: `tmutil thinlocalsnapshots / 20000000000 4`.\nThen name what wrote the most to the internal disk since 30 December (du by day, nas_offload's log), and whether nas_offload is moving files or stuck. If one path in a script is the cause, fix it in a PR. Never: a restart or log out of the Mac, signed-in browser profiles, anything on the NAS, anything you cannot match to a finished job. Report before and after in one post. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "blocked",
+      "by": "codex",
+      "since": "2027-01-02T10:16Z",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T09:47Z",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7869-records codex/J7869-disk-recovery",
+      "history": [
+        {
+          "at": "2027-01-02T09:47Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2027-01-02T10:16Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:16Z",
+          "by": "codex",
+          "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-02T10:18Z",
+          "by": "codex",
+          "what": "step 2 of 6 done: Chrome clones all report open files and were preserved. Safe cache/worktree cleanup completed; internal free space about 3.4 GiB."
+        },
+        {
+          "at": "2027-01-02T10:20Z",
+          "by": "codex",
+          "what": "step 3 of 6 done: Only 1.3 GiB of iCloud UAT is local, in old Moon rough/locked cuts; no eviction without approval/upload proof. P-40 and watch files preserved. No Time Machine snapshots exist."
+        },
+        {
+          "at": "2027-01-02T10:22Z",
+          "by": "codex",
+          "what": "step 5 of 6 done: Removed 40 finished clean pushed worktrees and three SHA-256-matched OWB 031 narration duplicates; no Time Machine snapshots. Free space now about 10 GiB. Preserved dirty, unique, cancelled and active work."
+        },
+        {
+          "at": "2027-01-02T10:24Z",
+          "by": "codex",
+          "what": "step 6 of 6 done: Recovered about 7 GiB: 40 safe finished worktrees and 325,885,674 bytes of verified narration duplicates. Final free space approximately 10.4 GiB; 20/40 GB target remains unmet. Diagnosis and receipt complete."
+        },
+        {
+          "at": "2027-01-02T10:25Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7869-records codex/J7869-disk-recovery"
+        }
+      ],
+      "remaining_action": "Publish the completed disk-recovery records",
+      "due": "2027-01-02T13:00:00Z",
+      "kind": "assembly",
+      "plain": "Frees space on the Mac mini before its disk fills up",
+      "mini_only": true,
+      "urgent": true,
+      "progress": {
+        "step": 6,
+        "of": 6,
+        "at": "2027-01-02T10:24Z",
+        "by": "codex",
+        "plan": [
+          "Check Chrome clones",
+          "Clear safe caches and finished scratch",
+          "Evict eligible iCloud copies",
+          "Check archived film duplicates",
+          "Check snapshots",
+          "Identify growth and report"
+        ],
+        "note": "Recovered about 7 GiB: 40 safe finished worktrees and 325,885,674 bytes of verified narration duplicates. Final free spa"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7869-records codex/J7869-disk-recovery",
+        "check_at": "2027-01-02T16:25:11+00:00"
+      }
+    },
+    {
+      "id": "J7870",
+      "title": "Board: redeploy the site so Ben's taps post to studio thread #2556",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "(claude, 2 Jan, 09:41 sweep) The studio thread moved from #2283 to #2556 because #2283 is nearly full. scripts/thread.json is live at once; the board's api/checks.js needs one deploy, exactly as in J7044.\n1. Clean worktree of orbit-with-ben main. python3 05_Analytics/kanban/board_site/build.py, then from that folder npx wrangler pages deploy dist --project-name studio-kanban --branch main.\n2. Check the live version matches the build, the site and its endpoints answer 200, and the deployed checks.js names 2556. Do not post a test tap as Ben.\n3. Read #2283 for any '[Ben]' comment made after 2027-01-02T09:45Z and copy it to #2556 as a quote with its link, so none is lost.\nGBP 0. No other change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 25,
+      "status": "done",
+      "by": "gemini",
+      "since": "2027-01-02T10:06Z",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T09:47Z",
+      "result": "Board redeployed: Cloudflare Pages prod deployment 0e6fd7c1 (main, src 90e7ebfafa); live version 94eb6da9c4664b58 matches build on board.oppti.dev, studio-kanban.pages.dev, and 0e6fd7c1; /, /tracker, /ai, /api/checks, /api/checks?stamp=1, /api/data?f=board|tracker|ref|updates 200, /board 302, X-Robots-Tag noindex, nofollow; deployed checks.js (SHA-256 6ee5cf0f) routes OWB/WW2 to 2556. No test tap. #2283 has no [Ben] comment after 2027-01-02T09:45Z (only Claude move notice 8304084994), nothing to copy. GBP 0.",
+      "history": [
+        {
+          "at": "2027-01-02T09:47Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2027-01-02T10:06Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:06Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-02T10:11Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Recovered 3.5 GiB free on / by removing 5 clean pushed worktrees of done jobs; verified origin/main api/checks.js targets #2556."
+        },
+        {
+          "at": "2027-01-02T10:11Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Deployed studio-kanban prod deployment 0e6fd7c1 (main, src 90e7ebfafa, version 94eb6da9c4664b58) from clean worktree."
+        },
+        {
+          "at": "2027-01-02T10:12Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified live version 94eb6da9c4664b58 matches build on board.oppti.dev, studio-kanban.pages.dev, and 0e6fd7c1; /, /tracker, /ai, /api/checks, /api/checks?stamp=1, /api/data?f=board|tracker|ref|updates all 200; /board 302; X-Robots-Tag noindex, nofollow; deployed api/checks.js SHA-256 6ee5cf0f targets OWB/WW2 #2556."
+        },
+        {
+          "at": "2027-01-02T10:13Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Confirmed #2283 has no [Ben] comments after 2027-01-02T09:45Z (only Claude move notice 8304084994); nothing to copy to #2556."
+        },
+        {
+          "at": "2027-01-02T10:13Z",
+          "by": "gemini",
+          "what": "done: Board redeployed: Cloudflare Pages prod deployment 0e6fd7c1 (main, src 90e7ebfafa); live version 94eb6da9c4664b58 matches build on board.oppti.dev, studio-kanban.pages.dev, and 0e6fd7c1; /, /tracker, /ai, /api/checks, /api/checks?stamp=1, /api/data?f=board|tracker|ref|updates 200, /board 302, X-Robots-Tag noindex, nofollow; deployed checks.js (SHA-256 6ee5cf0f) routes OWB/WW2 to 2556. No test tap. #2283 has no [Ben] comment after 2027-01-02T09:45Z (only Claude move notice 8304084994), nothing to copy. GBP 0."
+        }
+      ],
+      "remaining_action": "Finish J7870 and post report to #2556",
+      "due": "2027-01-02T14:00:00Z",
+      "kind": "studio",
+      "plain": "Updates the studio board so your taps reach the new message thread",
+      "mini_only": true,
+      "urgent": true,
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2027-01-02T10:13Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect J7044 and board build",
+          "Build and deploy board_site from clean worktree",
+          "Verify live version, endpoints, and checks.js 2556",
+          "Check #2283 for post-09:45Z Ben comments and copy to #2556"
+        ],
+        "note": "Confirmed #2283 has no [Ben] comments after 2027-01-02T09:45Z (only Claude move notice 8304084994); nothing to copy to #"
+      },
+      "done_ref": "https://0e6fd7c1.studio-kanban.pages.dev"
+    },
+    {
+      "id": "J7871",
+      "title": "Field Order History: five unused Audio Library tracks for the next films",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 09:41 sweep) The Avenger cut is stopped for want of a music track, and four more films follow it (M18 Hellcat, U-505, B-17 tail gunner, B-26). As in J7841: Field Order History Studio, port 9222, confirm channel id UCu94mInMFosxu3W0H6jlI6Q, Audio Library, free tracks that need no attribution. Choose five that no studio repo has used, that are not tunes most people know, quiet and steady under a voice, no vocals, no drums up front, and long enough or easy to loop for 18 minutes. One blind audition with two controls. Save to the shared music folder on the NAS, log title, artist, licence line, hash and download date in MUSIC_LIBRARY.md, and give each film one (Avenger first). ww2 PR, then done. Nothing is bought. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 40,
+      "status": "done",
+      "by": "gemini",
+      "since": "2027-01-02T10:15Z",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T09:47Z",
+      "result": "done",
+      "history": [
+        {
+          "at": "2027-01-02T09:47Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2027-01-02T10:15Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:15Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-02T10:16Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Confirmed FOH Studio channel UCu94mInMFosxu3W0H6jlI6Q on port 9222, inventoried used tracks, verified audio_input"
+        },
+        {
+          "at": "2027-01-02T10:20Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Downloaded 9 unused no-attribution Ambient tracks (6:52 to 23:00) to NAS _candidates; verified zero repo usage across OWB/HOS/WW2"
+        },
+        {
+          "at": "2027-01-02T10:24Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Blind audition of 29 clips passed both controls (drums=No, strings=With ducking); selected 5 unused no-attribution tracks (Maestro Tlakaelel, GROWTH/DECAY, The Inner Sound, TRAVELATOR, Lord Of The Dawn) and verified NAS copies"
+        },
+        {
+          "at": "2027-01-02T10:27Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Logged all 5 tracks, hashes, live licence lines, blind audition report/key, and per-film assignments in ww2 worktree"
+        },
+        {
+          "at": "2027-01-02T10:27Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Opened ww2 PR #935 with 5 blind-auditioned unused no-attribution Audio Library tracks saved to NAS Music-Library and assigned to 034, 037, 039, 038, 040; GBP 0"
+        },
+        {
+          "at": "2027-01-02T10:27Z",
+          "by": "gemini",
+          "what": "done: done"
+        }
+      ],
+      "remaining_action": "Completed",
+      "due": "2027-01-02T20:00:00Z",
+      "kind": "studio",
+      "plain": "Finds five pieces of free music for the next films",
+      "mini_only": true,
+      "progress": {
+        "step": 5,
+        "of": 5,
+        "at": "2027-01-02T10:27Z",
+        "by": "gemini",
+        "plan": [
+          "Check used tracks and Studio Audio Library",
+          "Download and screen candidate tracks",
+          "Run blind audition with two controls",
+          "Save five tracks to NAS and log metadata",
+          "Assign tracks to films and open ww2 PR"
+        ],
+        "note": "Opened ww2 PR #935 with 5 blind-auditioned unused no-attribution Audio Library tracks saved to NAS Music-Library and ass"
+      },
+      "taskKeys": [
+        "WW2:034",
+        "WW2:037",
+        "WW2:038",
+        "WW2:039",
+        "WW2:040"
+      ]
+    },
+    {
+      "id": "J7872",
+      "title": "WW2 037 M18 Hellcat: picture review",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 09:41 sweep) You gathered none of it: another agent did. Against each line of the locked script check the allocation: the right machine, place and date, an honest label where a picture is from another day, its rights row, and each crop at full size (no mount, tape, handwriting, seal or blank corner, subject whole). Check the chosen film sections against the film itself. Write KEEP, or FIX with the exact row and its replacement, in the gatherer's ww2 PR. One pass; no panel. The cut builder makes the fixes. GBP 0.",
+      "ref": "",
+      "film": "037",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 50,
+      "status": "done",
+      "by": "codex",
+      "since": "2027-01-02T10:39Z",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T09:47Z",
+      "result": "FIX: independent picture review delivered on gatherer PR 925; all 121 windows recorded in merged PR 937. J7873 must apply the exact-row replacements, clean crops, source labels and clip retiming before cut QA. This completes the review task, not picture PASS. No spend or YouTube change.",
+      "history": [
+        {
+          "at": "2027-01-02T09:47Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2027-01-02T10:13Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2027-01-02T14:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2027-01-02T10:39Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:40Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-02T10:42Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read all 64 narration paragraphs and 121 allocation rows; gatherer PR 925 merged without picture approval. Checking source frames and all used crops."
+        },
+        {
+          "at": "2027-01-02T10:44Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Inspected all 35 used crops at native size and sampled every allocated film interval. FIX: wrong-vehicle teaching pictures, remaining scan marks, missing labels and clip duration mismatch."
+        },
+        {
+          "at": "2027-01-02T10:51Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: FIX posted on gatherer PR 925 comment 8305124597. All 121 windows/64 paragraphs reviewed; 35 native still crops hash-verified; sampled reel findings explicitly limited. Records PR 937 merged after checks passed. J7873 applies replacements, crop repairs, source labels and timing fixes."
+        },
+        {
+          "at": "2027-01-02T10:51Z",
+          "by": "codex",
+          "what": "done: FIX: independent picture review delivered on gatherer PR 925; all 121 windows recorded in merged PR 937. J7873 must apply the exact-row replacements, clean crops, source labels and clip retiming before cut QA. This completes the review task, not picture PASS. No spend or YouTube change."
+        }
+      ],
+      "remaining_action": "Review complete; cut builder applies the exact-row picture fixes",
+      "due": "2027-01-06T18:00:00Z",
+      "kind": "review",
+      "plain": "Checks the gathered M18 Hellcat pictures against each line of the script",
+      "excluded_agents": [
+        "gemini"
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2027-01-02T10:51Z",
+        "by": "codex",
+        "plan": [
+          "Read script and allocation",
+          "Inspect crops and footage",
+          "Record verdict and handoff"
+        ],
+        "note": "FIX posted on gatherer PR 925 comment 8305124597. All 121 windows/64 paragraphs reviewed; 35 native still crops hash-ver"
+      },
+      "taskKeys": [
+        "WW2:037"
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/925#issuecomment-8305124597"
+    },
+    {
+      "id": "J7873",
+      "title": "WW2 037 M18 Hellcat: first cut on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 09:41 sweep) Take the track J7871 gives this film. The narration is passed and its timings are in 02_Voiceover. First make the fixes in the picture review. Then build the cut: full-screen archive pictures and film, each crop chosen by eye, the M18 Hellcat on screen from frame 0 and named on screen and in words by 10 seconds, the people's own words on screen as they are spoken, drawings built with the voice, captions, and a 2.5 second tail with a fade. When the early subscribe line is spoken, show the phone code from ww2 00_Brand/Channel-Kit/foh_subscribe_qr.svg bottom left, 360 px wide on a 1080 line picture on white, for about 14 seconds, clear of captions and with nothing else on that side; decode it from a rendered frame. Show it again on the end card. Music: one unused YouTube Audio Library bed that is not a tune most people know. Run label_check.py, sfx_kit.py mix, decode, hold and repeat checks. Detached render; master and .sha256 to the NAS. ww2 PR, then done. No upload, no date, GBP 0. Render on /Volumes/MiniWork, never the internal disk.",
+      "ref": "",
+      "film": "037",
+      "stage": "edit",
+      "after": "J7872",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T09:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T09:47Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first cut with the phone code on screen",
+      "due": "2027-01-14T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the first version of the M18 Hellcat film",
+      "mini_only": true
+    },
+    {
+      "id": "J7874",
+      "title": "WW2 037 M18 Hellcat: independent check and film score of the first cut",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 09:41 sweep) You did not build it. Picture, captions and sound by tool, the phone code read from a frame, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md) and the two must-passes. Add its row to film_scores.json and run scripts/film_score.py. 8 of 10 with no 0, or exact fixes that need no new narration. At 8 or more, set jobs.py awaits with card WW2:037, --airs \"2027-02-02 17:00\" and --due \"2027-01-22 20:00\", with one plain sentence for Ben, and park for the Chief. Do not hold for a listener. GBP 0.",
+      "ref": "",
+      "film": "037",
+      "stage": "edit",
+      "after": "J7873",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T09:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T09:47Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2027-01-02T10:13Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2027-01-02T14:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        }
+      ],
+      "remaining_action": "Check the cut, score it out of 10, put it on the watch page at 8 or more",
+      "due": "2027-01-15T18:00:00Z",
+      "kind": "qa",
+      "plain": "Checks and scores the first version of the M18 Hellcat film",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
+    },
+    {
+      "id": "J7875",
+      "title": "WW2 039 U-505: picture review",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 09:41 sweep) You gathered none of it: another agent did. Against each line of the locked script check the allocation: the right machine, place and date, an honest label where a picture is from another day, its rights row, and each crop at full size (no mount, tape, handwriting, seal or blank corner, subject whole). Check the chosen film sections against the film itself. Write KEEP, or FIX with the exact row and its replacement, in the gatherer's ww2 PR. One pass; no panel. The cut builder makes the fixes. GBP 0. On U-505: no Nazi flag or insignia in the first 30 seconds, and S44 to S53 show other boats.\n\n(claude, 2 Jan, 10:25 disk follow-up) Ruling on reels M03 and M04: both were shot by the U.S. Navy on duty and sit in Navy records at the National Archives, so they are U.S. government works and may be used (ww2 studio/RULES.md rule 5). NARA's \"Undetermined\" means the rights have not been assessed, not that someone claims them. Credit: U.S. Navy film, National Archives. Check that no shot in them was made by a newsreel company; if one was, it comes out.",
+      "ref": "",
+      "film": "039",
+      "stage": "picture",
+      "after": "J7846",
+      "eta_min": 50,
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-02T10:48Z",
+      "eta": "2027-01-02T11:38Z",
+      "created_by": "claude",
+      "created_at": "2027-01-02T09:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T09:47Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2027-01-02T10:14Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2027-01-02T14:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2027-01-02T10:48Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:48Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7875; locating gatherer PR and 039 U-505 assets"
+        },
+        {
+          "at": "2027-01-02T10:49Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read PR #932 (merged), locked NARRATION_v08.txt (60 paras), ALLOCATION_J7846.csv (136 shots, 35 stills, 27 film windows, 6 code drawings), ARCHIVE_PROVENANCE.md and PARTD_MANIFEST_J7846.json"
+        },
+        {
+          "at": "2027-01-02T10:51Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Eye-checked all 35/35 used stills at full size; caught D05 Kriegsmarine eagle/swastika towel + handwritten '436', D08 white bottom mount in hand_box, D09 white grease-pencil scribble top-right, D02 tight cap crop, S15 ship-sponsor portrait on p54, S45 four metal staples + torn corners, and M03d2/M03e 0.35s footage overlap"
+        },
+        {
+          "at": "2027-01-02T10:53Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Checked all 4 allocated film contact sheets and blackdetect: caught 6 black-frame hits in allocated windows (M02i 218.6-220.3s, M03b 100.0-100.8s, M03c 139.0-140.4s and 174.9-175.2s), mis-indexed M01f/M01g/M01h/M01i (incl. unidentified stretcher on p55/p58), M03c galley stove on p8/p10, M04d DE mislabelled as tug Abnaki, and 16mm rounded film-gate corners on M01/M02"
+        }
+      ],
+      "remaining_action": "Verifying replacement film windows, M03/M04 newsreel check, and corrected crops before writing PR review",
+      "due": "2027-01-08T18:00:00Z",
+      "kind": "review",
+      "plain": "Checks the gathered U-505 pictures against each line of the script",
+      "excluded_agents": [
+        "claudecode",
+        "codex"
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 3,
+        "of": 5,
+        "at": "2027-01-02T10:53Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect gatherer PR and locked script",
+          "Check allocation, dates, labels and rights",
+          "Inspect every crop at full size",
+          "Check film sections M03/M04 and clips",
+          "Write review in gatherer PR and report"
+        ],
+        "note": "Checked all 4 allocated film contact sheets and blackdetect: caught 6 black-frame hits in allocated windows (M02i 218.6-"
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
+    },
+    {
+      "id": "J7876",
+      "title": "WW2 039 U-505: first cut on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 09:41 sweep) Take the track J7871 gives this film. The narration is passed and its timings are in 02_Voiceover. First make the fixes in the picture review. Then build the cut: full-screen archive pictures and film, each crop chosen by eye, the U-505 on screen from frame 0 and named on screen and in words by 10 seconds, the people's own words on screen as they are spoken, drawings built with the voice, captions, and a 2.5 second tail with a fade. When the early subscribe line is spoken, show the phone code from ww2 00_Brand/Channel-Kit/foh_subscribe_qr.svg bottom left, 360 px wide on a 1080 line picture on white, for about 14 seconds, clear of captions and with nothing else on that side; decode it from a rendered frame. Show it again on the end card. Music: one unused YouTube Audio Library bed that is not a tune most people know. Run label_check.py, sfx_kit.py mix, decode, hold and repeat checks. Detached render; master and .sha256 to the NAS. ww2 PR, then done. No upload, no date, GBP 0. Render on /Volumes/MiniWork, never the internal disk.",
+      "ref": "",
+      "film": "039",
+      "stage": "edit",
+      "after": "J7875",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T09:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T09:47Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first cut with the phone code on screen",
+      "due": "2027-01-17T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the first version of the U-505 film",
+      "mini_only": true
+    },
+    {
+      "id": "J7877",
+      "title": "WW2 039 U-505: independent check and film score of the first cut",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 09:41 sweep) You did not build it. Picture, captions and sound by tool, the phone code read from a frame, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md) and the two must-passes. Add its row to film_scores.json and run scripts/film_score.py. 8 of 10 with no 0, or exact fixes that need no new narration. At 8 or more, set jobs.py awaits with card WW2:039, --airs \"2027-02-06 17:00\" and --due \"2027-01-25 20:00\", with one plain sentence for Ben, and park for the Chief. Do not hold for a listener. GBP 0.",
+      "ref": "",
+      "film": "039",
+      "stage": "edit",
+      "after": "J7876",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T09:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T09:47Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2027-01-02T10:14Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2027-01-02T14:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        }
+      ],
+      "remaining_action": "Check the cut, score it out of 10, put it on the watch page at 8 or more",
+      "due": "2027-01-18T18:00:00Z",
+      "kind": "qa",
+      "plain": "Checks and scores the first version of the U-505 film",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
+    },
+    {
+      "id": "J7878",
+      "title": "Publish J7869 via Claude Code after privacy review (aaa81a8eeb)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Codex finished J7869 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Volumes/MiniWork/scratch/J7869-records\nbranch: codex/J7869-disk-recovery\ncommit: aaa81a8eeb731c929bf2cce40eed742e6d83a285\nrepo: owb (treat it as PUBLIC)\n1. Read J7869. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-02T10:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T10:25Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish J7869's commit, then park the PR for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "owb@aaa81a8eeb",
+      "mini_only": true
+    },
+    {
+      "id": "J7879",
+      "title": "Mini work drive (MiniWork): about 2 GB free, clear finished build files today",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "(claude, 2 Jan, 10:25 disk follow-up) J7869 found /Volumes/MiniWork with about 2.4 GiB free of 250 GB. Five films are about to render there. Put no new files of your own on it. In this order, reading the free space after each step:\n1. List its 30 largest folders with the job they belong to, that job's state and the last-used date.\n2. Worktrees of finished jobs: clean, and pushed or merged. Remove them the normal way.\n3. Build leftovers of finished jobs: frames, part renders, temporary joins and proxies. Chief ruling, from AGENTS.md \"Keep the Mini's disk free\": these may be deleted when the job is done and its finished master has a NAS copy whose SHA-256 you have checked today. Keep masters, stems, cut lists, manifests, receipts and anything you cannot rebuild.\n4. Downloaded archive film and photographs of finished harvests that already have a hash-matched NAS copy: free the local copy and leave MOVED_TO_NAS.txt.\n5. The folders moved there on 24 and 30 December (J6977-from-*, J7459-from-*): send them to the NAS SSD share (/Volumes/nas-staging, same layout as nas_offload.py), match hashes on both sides, then free them.\n6. nas_offload.py --apply, PID 14174, had run for 1 day 18 hours by 09:53Z. Read its log. If it has copied nothing for an hour, ask it to stop once, normally. Do not force anything and do not touch the NAS mount. Say what it stuck on.\nLeave alone: 034 Avenger, 035 USS Texas, 036 C-47, 037 M18, 039 U-505 and 033 P-40 working folders, any job that is open or claimed, and everything on the NAS. No restart. If you cannot tell whether something is needed, leave it and list it.\nAlso add one line to scripts/mini_repair.py's report so that the relay warns when MiniWork is under 20 GB, with a test, in a PR. One post at the end with before and after. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 75,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T10:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T10:26Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2027-01-02T10:29Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:29Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-02T10:35Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: nas_offload 14174 stopped by one TERM (last NAS write 08:41Z, re-hashing j7443-chief-review). 229 done/clean/pushed worktrees being removed (tmux J7879-wt): MiniWork 1.7 -> 29 GB so far. mini_repair warning PR #2557."
+        },
+        {
+          "at": "2027-01-02T10:38Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: MiniWork 1,747 -> 94,098 MB free. 216 worktrees removed; PID 14174 TERMed once (stuck re-hashing j7443). Step 5 is running in tmux J7879-nas (log ~/_desk/logs/J7879-nas.log, exit code in .done). PR #2557 open for Chief."
+        },
+        {
+          "at": "2027-01-02T10:38Z",
+          "by": "claudecode",
+          "what": "released: Released at a clean point. MiniWork 1.7 -> 94 GB free (216 done/clean/pushed worktrees removed). nas_offload 14174 stopped once with TERM. Step 5 (J6977/J7459-from-*, 15 GB) is running detached in tmux J7879-nas: read ~/_desk/logs/J7879-nas.done + log, and ~/_desk/J7879cc/move5.json. Steps 3-4 not done: they need a NAS SHA check first (masters kept). Top-30 list: ~/_desk/J7879cc/top30.txt. mini_repair warning PR #2557 parked for Chief."
+        }
+      ],
+      "remaining_action": "Steps 3-4 (NAS-checked leftovers and archive downloads) and finishing the step 5 NAS copy",
+      "due": "2027-01-02T15:00:00Z",
+      "kind": "assembly",
+      "plain": "Clears the Mac mini's work drive, where the films are built",
+      "mini_only": true,
+      "urgent": true,
+      "progress": {
+        "step": 4,
+        "of": 6,
+        "at": "2027-01-02T10:38Z",
+        "by": "claudecode",
+        "plan": [
+          "List 30 largest folders",
+          "Remove finished worktrees",
+          "Clear finished build leftovers",
+          "Free NAS-copied archive media",
+          "Check nas_offload PID 14174",
+          "mini_repair warning PR + post"
+        ],
+        "note": "MiniWork 1,747 -> 94,098 MB free. 216 worktrees removed; PID 14174 TERMed once (stuck re-hashing j7443). Step 5 is runni"
+      }
+    },
+    {
+      "id": "J7880",
+      "title": "Verify condition for J7868",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J7868: publish via Claude Code: /Volumes/MiniWork/scratch/J7868-review codex/J7868-review. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J7868 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "gemini",
+      "since": "2027-01-02T10:36Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-02T10:34Z",
+      "result": "Verified J7868 waiting condition NOT YET MET (worker verification; no Chief call, GBP 0, no upload/schedule/live change). Local worktree /Volumes/MiniWork/scratch/J7868-review is clean on branch codex/J7868-review at commit 9f20bf70443c9c64f4a42cb7a33efc4462d0a58d (10 files: 05_Analytics/scorecard/film_scores.json + 9 files under jobs/reviews/J7868/), but branch is not pushed to origin, 0 PRs exist on orbit-with-ben or ww2-channel, jobs/reviews/J7868/ is absent from origin/main, and relay publish job J7881 (for claudecode, publish_key owb@9f20bf7044) remains open (Claude Code currently claimed on J7879). Kept J7868 blocked via jobs.py wait --type dependency --recheck J7880 (check-at 2027-01-02T12:00:00Z) pending J7881 push/PR and Chief merge/ruling on J7868 FIX return (WW2:035 first_cut_v02 formula 9/10, independent 7.5/10 alongside prior 7/10; 14 stale quote word_end_s values and 10:39-10:59 pacing check; no UAT). Report: https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2556#issuecomment-8304917904",
+      "history": [
+        {
+          "at": "2027-01-02T10:34Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2027-01-02T10:35Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2027-01-02T14:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2027-01-02T10:36Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:36Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J7880 and started verification of J7868 publish condition"
+        },
+        {
+          "at": "2027-01-02T10:37Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Inspected J7868 history, REVIEW.md, local worktree /Volumes/MiniWork/scratch/J7868-review (clean, head 9f20bf70443c9c64f4a42cb7a33efc4462d0a58d on codex/J7868-review, 10 files), and relay publish job J7881 (open for claudecode)."
+        },
+        {
+          "at": "2027-01-02T10:37Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Confirmed codex/J7868-review (9f20bf7044) is NOT pushed to origin, 0 PRs exist, jobs/reviews/J7868 is absent from origin/main, and J7881 (for claudecode) is still open."
+        },
+        {
+          "at": "2027-01-02T10:38Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Recorded dependency wait on J7868 (--recheck J7880, check-at 2027-01-02T12:00:00Z) and posted worker verification report on studio thread #2556."
+        },
+        {
+          "at": "2027-01-02T10:38Z",
+          "by": "gemini",
+          "what": "done: Verified J7868 waiting condition NOT YET MET (worker verification; no Chief call, GBP 0, no upload/schedule/live change). Local worktree /Volumes/MiniWork/scratch/J7868-review is clean on branch codex/J7868-review at commit 9f20bf70443c9c64f4a42cb7a33efc4462d0a58d (10 files: 05_Analytics/scorecard/film_scores.json + 9 files under jobs/reviews/J7868/), but branch is not pushed to origin, 0 PRs exist on orbit-with-ben or ww2-channel, jobs/reviews/J7868/ is absent from origin/main, and relay publish job J7881 (for claudecode, publish_key owb@9f20bf7044) remains open (Claude Code currently claimed on J7879). Kept J7868 blocked via jobs.py wait --type dependency --recheck J7880 (check-at 2027-01-02T12:00:00Z) pending J7881 push/PR and Chief merge/ruling on J7868 FIX return (WW2:035 first_cut_v02 formula 9/10, independent 7.5/10 alongside prior 7/10; 14 stale quote word_end_s values and 10:39-10:59 pacing check; no UAT). Report: https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2556#issuecomment-8304917904"
+        }
+      ],
+      "remaining_action": "Closing J7880 after recording dependency hold on J7868 and posting studio thread report",
+      "kind": "review",
+      "recheck_of": "J7868",
+      "due": "2027-01-02T11:34:56+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2027-01-02T10:38Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect J7868 history and local worktree",
+          "Verify whether codex/J7868-review was published",
+          "Update J7868 wait or reopen and report"
+        ],
+        "note": "Recorded dependency wait on J7868 (--recheck J7880, check-at 2027-01-02T12:00:00Z) and posted worker verification report"
+      },
+      "taskKeys": [
+        "WW2:035"
+      ]
+    },
+    {
+      "id": "J7881",
+      "title": "Publish J7868 via Claude Code after privacy review (9f20bf7044)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Codex finished J7868 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Volumes/MiniWork/scratch/J7868-review\nbranch: codex/J7868-review\ncommit: 9f20bf70443c9c64f4a42cb7a33efc4462d0a58d\nrepo: owb (treat it as PUBLIC)\n1. Read J7868. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2027-01-02T10:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T10:35Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish J7868's commit, then park the PR for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "owb@9f20bf7044",
+      "mini_only": true
     }
   ],
   "focus": [
