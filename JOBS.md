@@ -115,10 +115,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7803 | mini | open (after J7802) | – | – | 034 vo · vo · WW2 034 TBF Avenger: narration in Ben's voice from the locked script |  |
 | J7804 | mini | claimed | claudecode | 2027-01-02T03:39Z | 034 picture · assembly · WW2 034 TBF Avenger: archive film and photographs for the locked script |  |
 | J7805 | mini | claimed | codex | 2027-01-02T01:57Z | 034 thumbs · thumb · WW2 034 TBF Avenger: three thumbnails for the locked title |  |
-| J7807 | mini | blocked | – | – | 035 vo · vo · WW2 035 USS Texas: narration in Ben's voice from the locked script |  |
+| J7807 | mini | open (after J7806) | – | – | 035 vo · vo · WW2 035 USS Texas: narration in Ben's voice from the locked script |  |
 | J7808 | mini | open (after J7806) | – | – | 035 picture · assembly · WW2 035 USS Texas: archive film and photographs for the locked script |  |
 | J7809 | mini | open | – | – | 035 thumbs · thumb · WW2 035 USS Texas: three thumbnails for the locked title |  |
-| J7811 | mini | blocked | – | – | 036 vo · vo · WW2 036 C-47: narration in Ben's voice from the locked script |  |
+| J7811 | mini | open (after J7810) | – | – | 036 vo · vo · WW2 036 C-47: narration in Ben's voice from the locked script |  |
 | J7812 | mini | open (after J7810) | – | – | 036 picture · assembly · WW2 036 C-47: archive film and photographs for the locked script |  |
 | J7813 | mini | open | – | – | 036 thumbs · thumb · WW2 036 C-47: three thumbnails for the locked title |  |
 | J7816 | mini | claimed | macbook | 2027-01-02T02:19Z | 038 script · script · WW2 038 B-17 tail gunner: script v05, the cold sooner |  |
@@ -127,6 +127,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7819 | mini | open (after J7818) | – | – | 039 script · facts · WW2 039 U-505: facts check of changed lines and script mark |  |
 | J7820 | mini | open | – | – | 040 script · facts · WW2 040 B-26: independent facts check of script v01 |  |
 | J7821 | mini | open (after J7820) | – | – | 040 script · for gemini · review · WW2 040 B-26: first score and script mark |  |
+| J7822 | mini | open (after J7803) | – | – | 034 vo · vo · WW2 034 TBF Avenger: record the one subscribe line on its own and join it in |  |
+| J7823 | mini | open | – | – | listing · Field Order History, next seven scheduled films: link the subscribe line in descriptions and pinned comments |  |
+| J7824 | mini | open | – | – | thumb · Field Order History channel page: three banner designs that match the promise and the days |  |
+| J7825 | mini | open (after J7824) | – | – | studio · Field Order History channel page: set the chosen banner and the About text |  |
 
 Recently finished:
 
