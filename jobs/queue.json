@@ -349930,17 +349930,22 @@
           "at": "2027-01-02T03:15Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J7822 after J7803 merged to ww2 main (b0450eb9); verified NARRATION_v06.txt SHA-256 c6e12a40"
+        },
+        {
+          "at": "2027-01-02T03:16Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified J7803 v05 base (773.54s), exact v06 diff (160 chars), silence window 173.15-174.05s, and vo_take.py dry-run (est 78 cr, reserve 10000)"
         }
       ],
-      "remaining_action": "Inspect base VO splice gap and run vo_take.py dry-run",
+      "remaining_action": "Record the one subscribe line via vo_take.py (Ben Orbit Narrator, eleven_v3, natural)",
       "due": "2027-01-04T18:00:00Z",
       "kind": "vo",
       "plain": "Records one extra sentence for the Midway torpedo plane film",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-02T03:15Z",
+        "at": "2027-01-02T03:16Z",
         "by": "gemini",
         "plan": [
           "Inspect base VO & dry-run subscribe take",
@@ -349949,7 +349954,7 @@
           "Run decode, loudness, boundary & dual-ASR checks",
           "Copy to NAS, open ww2 PR & park for Chief"
         ],
-        "note": "Claimed J7822 after J7803 merged to ww2 main (b0450eb9); verified NARRATION_v06.txt SHA-256 c6e12a40"
+        "note": "Verified J7803 v05 base (773.54s), exact v06 diff (160 chars), silence window 173.15-174.05s, and vo_take.py dry-run (es"
       },
       "taskKeys": [
         "WW2:034"
