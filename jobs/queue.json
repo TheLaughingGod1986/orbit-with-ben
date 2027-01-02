@@ -1,5 +1,5 @@
 {
-  "next_id": 7893,
+  "next_id": 7894,
   "jobs": [
     {
       "id": "J0886",
@@ -356782,6 +356782,37 @@
       "due": "2027-01-09T18:00:00Z",
       "kind": "assembly",
       "plain": "Corrects the pilot name and two caption errors in the Avenger film"
+    },
+    {
+      "id": "J7893",
+      "title": "WW2 034: independently recheck corrected captions and stage Ben watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up to Chief ruling J7838 and repair J7892. Independent non-builder review of the new WW2 034 caption-corrected v02, GBP 0. Gemini is the original independent reviewer and must not build the repair it checks. If Gemini built repair J7892, route to an eligible independent reviewer by part, not back to that builder.\n\nRead J7838 review in OWB PR 2562, Chief ruling on J7838 and J7892 output. Original v01 scored 10/10 with both must-passes but failed captions. Keep v01 evidence; record exact v02 path/hash. Compare all burn events and serving/embedded captions to locked NARRATION_v06.txt. Confirm Bert Earnest everywhere, sentence boundary after screen at about 183.24s, hinged strip about 377.7s, no overlaps, no new omissions, timestamp drift or quote collisions. Inspect encoded corrected frames and changed boundary shots. Recheck full decode, frame count/duration, unchanged audio hash or decoded equality, loudness and true peak, QR decode in early and ending windows, phone opening, labels, repeats and holds. Do not claim hearing or moving-video perception. This is a focused changed-parts recheck, not a fresh script/whole-story scoring loop.\n\nUpdate WW2:034 film-score row to exact v02 while retaining v01 findings in REVIEW.md and run film_score.py. Retain 10/10 only if unchanged story/picture evidence still applies; record remaining defects and do not waive failures. Resolve OWB PR 2562 records with elected Chief (merge only after local/privacy checks and Chief authority; no film approval merely from merge). At all gates passing, stage checksum-verified v02 on board watch store and set awaits on this QA job, card WW2:034, due 2027-01-16 20:00 London, airs 2027-01-26 17:00 London, plain sentence: Please watch the Avenger film with its corrected captions. Verify Play link and card. Obtain/record ordinary elected Chief acceptance; then close parent J7838 with exact evidence and linked follow-up. If still defective, name fixes and keep parent dependency hold with a real retry check. No upload, schedule change, new narration/music, spend or unsupported media claims. Ben final watch supplies listening/motion.\n",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "J7892",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T12:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T12:18Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Verify the corrected cut after the caption repair",
+      "due": "2027-01-09T18:00:00Z",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Checks the corrected Avenger captions before Ben watches the film"
     }
   ],
   "focus": [
