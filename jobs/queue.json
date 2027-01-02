@@ -353196,13 +353196,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-02T07:09Z",
-      "eta": "2027-01-02T09:09Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2027-01-02T07:03Z",
-      "result": "",
+      "result": "KEEP (tool-only, no listening claimed; non-binding worker recommendation). Parent J7843 review ref: OWB PR #2552 jobs/reviews/J7858/REVIEW.md @ 8fe96f30bd (J7843 hold owned by Chief codex, untouched by worker). Independently verified WW2 PR #916 @ 0bd169ab (v03; v02 superseded): quiet head cut 433.650s (-91.46 dB) & pickup trim 0.030s (-83.52 dB), 1 LSB splice step, zero old onset; exact +1.748s (+83,904 frames) delta; byte-identical prefix/suffix PCM & middle match ex-10ms qsin fades; exact TIMINGS_v03 (parts, closing ask 1048.008-1060.676, 2376 monotonic words); clean decode; Scribe v2 + independent faster-whisper small.en & small 21/21 exact; ebur128 -18.9/-19.1/-19.5 LUFS (max 0.40 LU); 5/5 local/NAS J7855_final_v03 SHA-256 matches. All 19 raw gate FAILs audited (0 in splice, all byte-identical v01 PCM: 12 inherited J7830/J7843 + 7 canonical_dates double-the bug; lay/laid context/model-sensitive, Scribe v01 lay -0.04, does not justify FIX; none waived). Handed to elected Chief via J7859 (VO acceptance, merges PR #916 & #2548, close J7843). No TTS, credits, picture release, or YouTube changes.",
       "history": [
         {
           "at": "2027-01-02T07:03Z",
@@ -353243,6 +353243,11 @@
           "at": "2027-01-02T07:16Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Published OWB PR #2552 (jobs/reviews/J7858/REVIEW.md @ 8fe96f30bd, verdict KEEP); J7843 hold owned by Chief codex, ref recorded for J7859"
+        },
+        {
+          "at": "2027-01-02T07:16Z",
+          "by": "gemini",
+          "what": "done: KEEP (tool-only, no listening claimed; non-binding worker recommendation). Parent J7843 review ref: OWB PR #2552 jobs/reviews/J7858/REVIEW.md @ 8fe96f30bd (J7843 hold owned by Chief codex, untouched by worker). Independently verified WW2 PR #916 @ 0bd169ab (v03; v02 superseded): quiet head cut 433.650s (-91.46 dB) & pickup trim 0.030s (-83.52 dB), 1 LSB splice step, zero old onset; exact +1.748s (+83,904 frames) delta; byte-identical prefix/suffix PCM & middle match ex-10ms qsin fades; exact TIMINGS_v03 (parts, closing ask 1048.008-1060.676, 2376 monotonic words); clean decode; Scribe v2 + independent faster-whisper small.en & small 21/21 exact; ebur128 -18.9/-19.1/-19.5 LUFS (max 0.40 LU); 5/5 local/NAS J7855_final_v03 SHA-256 matches. All 19 raw gate FAILs audited (0 in splice, all byte-identical v01 PCM: 12 inherited J7830/J7843 + 7 canonical_dates double-the bug; lay/laid context/model-sensitive, Scribe v01 lay -0.04, does not justify FIX; none waived). Handed to elected Chief via J7859 (VO acceptance, merges PR #916 & #2548, close J7843). No TTS, credits, picture release, or YouTube changes."
         }
       ],
       "remaining_action": "Done: handed VO acceptance and merges to elected Chief via J7859",
@@ -353265,7 +353270,8 @@
       },
       "taskKeys": [
         "WW2:039"
-      ]
+      ],
+      "done_ref": "OWB PR #2552"
     },
     {
       "id": "J7859",
