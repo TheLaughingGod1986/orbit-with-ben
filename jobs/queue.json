@@ -350576,9 +350576,14 @@
           "at": "2027-01-02T03:44Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J7829; starting verification of J7822 waiting condition"
+        },
+        {
+          "at": "2027-01-02T03:44Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Read J7822, J7828, thread #8298055343, WW2 PR #912 (OPEN), OWB PR #2545 (OPEN), and ww2 034 status.json (vo=review)"
         }
       ],
-      "remaining_action": "Inspecting J7822, J7828, studio thread, PR #912 and PR #2545 to verify waiting condition",
+      "remaining_action": "Verifying J7828 completion status, PR #912 / PR #2545 state, and exact unmet dependency condition for J7822",
       "kind": "review",
       "recheck_of": "J7822",
       "mini_only": true,
@@ -350593,7 +350598,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2027-01-02T03:44Z",
         "by": "gemini",
@@ -350602,7 +350607,7 @@
           "Verify waiting condition & gates",
           "Update J7822 hold/status and finish J7829"
         ],
-        "note": "Claimed J7829; starting verification of J7822 waiting condition"
+        "note": "Read J7822, J7828, thread #8298055343, WW2 PR #912 (OPEN), OWB PR #2545 (OPEN), and ww2 034 status.json (vo=review)"
       },
       "taskKeys": [
         "WW2:034"
