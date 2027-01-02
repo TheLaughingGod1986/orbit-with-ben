@@ -355051,13 +355051,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 50,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T10:39Z",
-      "eta": "2027-01-02T11:29Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T09:47Z",
-      "result": "",
+      "result": "FIX: independent picture review delivered on gatherer PR 925; all 121 windows recorded in merged PR 937. J7873 must apply the exact-row replacements, clean crops, source labels and clip retiming before cut QA. This completes the review task, not picture PASS. No spend or YouTube change.",
       "history": [
         {
           "at": "2027-01-02T09:47Z",
@@ -355093,6 +355093,11 @@
           "at": "2027-01-02T10:51Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX posted on gatherer PR 925 comment 8305124597. All 121 windows/64 paragraphs reviewed; 35 native still crops hash-verified; sampled reel findings explicitly limited. Records PR 937 merged after checks passed. J7873 applies replacements, crop repairs, source labels and timing fixes."
+        },
+        {
+          "at": "2027-01-02T10:51Z",
+          "by": "codex",
+          "what": "done: FIX: independent picture review delivered on gatherer PR 925; all 121 windows recorded in merged PR 937. J7873 must apply the exact-row replacements, clean crops, source labels and clip retiming before cut QA. This completes the review task, not picture PASS. No spend or YouTube change."
         }
       ],
       "remaining_action": "Review complete; cut builder applies the exact-row picture fixes",
@@ -355124,7 +355129,8 @@
       },
       "taskKeys": [
         "WW2:037"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/925#issuecomment-8305124597"
     },
     {
       "id": "J7873",
