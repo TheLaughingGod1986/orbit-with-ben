@@ -352210,9 +352210,19 @@
           "at": "2027-01-02T08:18Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: maker bar. The brief says 'You did not build it', but J7841 (the 035 first cut, ww2 PR #929, master 82dfe8a9) was done by claudecode, so claudecode cannot give this independent check and film score. Please reroute to Claude cloud, gemini, codex or cursor. Handoff with what to look at first: 07_Edit/J7841/HANDOFF.md on branch claudecode/J7841-texas-cut (P01 dark matte at 43 s, bed 18.7 LU under VO, bed 220-417 s unsampled). No work done, GBP 0."
+        },
+        {
+          "at": "2027-01-02T08:26Z",
+          "by": "codex",
+          "what": "remaining action: Independent checker: verify the exact USS Texas cut, resolve picture and sound concerns, score it, and send it to Ben only if every check passes."
+        },
+        {
+          "at": "2027-01-02T08:26Z",
+          "by": "codex",
+          "what": "excluded agents: claudecode"
         }
       ],
-      "remaining_action": "Check the cut, score it out of 10, put it on the watch page at 8 or more",
+      "remaining_action": "Independent checker: verify the exact USS Texas cut, resolve picture and sound concerns, score it, and send it to Ben only if every check passes.",
       "due": "2027-01-13T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the USS Texas film",
@@ -352231,7 +352241,10 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "excluded_agents": [
+        "claudecode"
+      ]
     },
     {
       "id": "J7843",
