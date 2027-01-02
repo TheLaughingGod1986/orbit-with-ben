@@ -348887,10 +348887,10 @@
       "stage": "vo",
       "after": "J7810",
       "eta_min": 90,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-02T02:46Z",
+      "eta": "2027-01-02T04:16Z",
       "created_by": "claude",
       "created_at": "2027-01-02T00:52Z",
       "result": "",
@@ -348899,13 +348899,26 @@
           "at": "2027-01-02T00:52Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2027-01-02T02:46Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Record the locked script once and check it by tool",
       "due": "2027-01-06T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the D-Day transport pilots in Ben's voice",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T02:46Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7812",
