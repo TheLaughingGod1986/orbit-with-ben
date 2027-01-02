@@ -1329,46 +1329,46 @@
     },
     {
       "id": "WW2:035",
-      "cut": "first_cut_v01",
-      "seconds": 867.8,
+      "cut": "first_cut_v02",
+      "seconds": 846.8,
       "markedAt": "2027-01-02",
-      "markedBy": "codex (J7842, non-builder of finished cut)",
+      "markedBy": "codex (J7868, independent checker of claudecode corrections)",
       "knewResult": false,
       "measured": {
         "storyStarts": 3.94,
         "answerGivenAway": false,
         "questionAsked": true,
-        "answeredAt": 659.384,
+        "answeredAt": 601.324,
         "followed": "all through",
         "payoffs": [
-          "Second shell planted 0:43; discovered 8:33 and disposed of 13:43",
-          "Lost paint at 2:49 returns as possible penetration at 8:01-9:38",
-          "Bridge visibility versus armored protection at 1:25-1:54 returns in steering and telephone navigation"
+          "Second shell planted 0:43; disposal and explanation at 13:10-13:22",
+          "Lost-paint report at 2:28 returns as the hidden shell",
+          "Bridge visibility versus armored controls at 1:04-1:33 returns in steering and telephone navigation",
+          "Christensen at the wheel becomes the human cost"
         ],
-        "longestPicture": 9.84,
-        "subjectSeen": 5.32,
+        "longestPicture": 9.8,
+        "subjectSeen": 0,
         "subjectNamed": 6.5,
         "loudness": -15.4
       },
       "why": {
         "opening": "Concrete Texas engagement at 3.94s; survival question asked 36.94s. Hit revealed, survival mechanism withheld.",
-        "question": "Independent captions-only reader puts full answer at 659.384s (75.98%), not the later repeated answer.",
+        "question": "Blind title-and-captions reader: literal escape question answered by 601.324s (71.01%); fuller telephone navigation at 638.384s. Earlier, less generous reading counts.",
         "people": "Texas is the object at stake throughout. Spear is followed only partly; this is not a claim of one human viewpoint throughout.",
         "payoff": "Second shell, lost-paint report and armored-room contrast all return later.",
-        "pictures": "Recomputed render-input hold/repeat check: max 9.84s, minimum repeat gap 61.12s. This timing score does not waive the opening identity or pillarbox failures.",
-        "firstLook": "FAIL: frame 0 and 2s show Arkansas prominently with Texas tiny in background at 168x94. First solo Texas shot begins 5.32s. Name spoken about 6.5s per captions/Scribe, no listening claim."
+        "pictures": "123 rendered shots; max including faded tail 9.8s, minimum source repeat gap 60.36s. All archive. Sampled first-minute and changed-shot frames full-bleed.",
+        "firstLook": "PASS: extracted frame 0 at 168px shows Texas clearly. Name at about 6.5s from existing aligned captions/voice evidence, no listening claim."
       },
       "fixes": [
-        "Replace S001 (0-5.32s) with a clear full-screen Texas shot; swap A18 and P21 between S001/S002, verify at 168px and re-run repeat checks.",
-        "Replace S008 (43.14-51.70s) pillarboxed P01 card with a full-bleed 16:9 shell-detail crop or a sourced matching archive photograph; keep narration and timing.",
-        "Independent keep-watching mark is 7 versus formula 10: consider cutting whole scene-setting sentences at 1:04.36-1:24.04 before rechecking pacing; preserve Spear and Christensen introductions, locked words and all required asks."
+        "Correct all 14 stale word_end_s values in QUOTE_CUES_v02.json (subtract 21s); displayed start_s/end_s are already correct.",
+        "Lower independent opinion remains 7.5/10 (prior 7 retained): assess one bounded whole-sentence removal of redundant deck-log quotation/time explanation at 10:39.184-10:58.764; preserve preceding telephone solution, all required subscribe beats, facts and new-word prohibition. Retiming and independent recheck required if cut."
       ],
       "second": {
-        "mark": 7,
-        "by": "separate Codex captions-and-title-only reader",
+        "mark": 7.5,
+        "by": "separate Codex reader: exact locked title and captions only, no producer notes or prior scores",
         "at": "2027-01-02"
       },
-      "note": "FIX, no UAT or film PASS. Exact master SHA-256 82dfe8a98f25454028eeb69b5a62a202560fd2e42b78cda4fc6fdcef4b090580; independent full decode exit 0, 193 muxed captions exactly match sidecar, QR decoded from five master frames, mix -15.4 LUFS/-1.6 dBTP. Tool-only sound and extracted-still picture review. Producer of finished cut was claudecode; Codex previously contributed archive preparation, not the finished picture corrections/assembly. Numeric five-check score cannot override failed first-look and first-minute full-bleed gates or the lower keep-watching opinion. Full report jobs/reviews/J7842/REVIEW.md."
+      "note": "J7868 FIX / no UAT: picture corrections and measured sound pass; timing metadata requires correction and pacing concern remains. Formula 9/10, lower independent 7.5/10; prior 7/10 not erased (PREVIOUS_SCORE_J7842.json). Exact master cf73fcf8c05c4652b85e7eaa434b30b38432352d244d98b68f1594fc4a7c204e. 189 muxed captions exact, full decode passed, QR 5/5, -15.4 LUFS/-1.6 dBTP. Tool-only sound and sampled stills; no hearing or moving-picture claim. Producer claudecode; reviewer codex; blind reader independent fresh context. See jobs/reviews/J7868/REVIEW.md."
     }
   ]
 }
