@@ -356492,9 +356492,14 @@
           "at": "2027-01-02T11:46Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T11:46Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief FIX: J7888 corrects opening/Lange; J7889 independently rechecks then resolves hold and PR 2561 missing checks.",
+      "remaining_action": "Inspecting J7877, J7888, J7889 queue state and PR 2561 checks",
       "kind": "review",
       "recheck_of": "J7877",
       "due": "2027-01-02T12:43:06+00:00",
@@ -356508,12 +356513,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2027-01-02T11:46Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check J7877/J7888/J7889 & PR 2561",
+          "Update J7877 hold or reopen",
+          "Close J7890 and post thread report"
+        ]
       }
     }
   ],
