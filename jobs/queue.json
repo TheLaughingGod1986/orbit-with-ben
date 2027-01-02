@@ -349945,17 +349945,22 @@
           "at": "2027-01-02T03:18Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Recorded tbf_avenger_subscribe_v01 (160 chars, 9.92s, -20.0 LUFS, Scribe 100.0%, 70 billed cr settled)"
+        },
+        {
+          "at": "2027-01-02T03:21Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Spliced v02 WAV/MP3 (783.92s, +10.380s shift, 0.84s gaps each side, -20.18 LUFS / -3.96 dBTP, Scribe 97.42% vs v06)"
         }
       ],
-      "remaining_action": "Splice subscribe take into base VO in silence and shift word timings",
+      "remaining_action": "Run independent local faster-whisper verification on subscribe take, join window, and full v02",
       "due": "2027-01-04T18:00:00Z",
       "kind": "vo",
       "plain": "Records one extra sentence for the Midway torpedo plane film",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2027-01-02T03:18Z",
+        "at": "2027-01-02T03:21Z",
         "by": "gemini",
         "plan": [
           "Inspect base VO & dry-run subscribe take",
@@ -349964,7 +349969,7 @@
           "Run decode, loudness, boundary & dual-ASR checks",
           "Copy to NAS, open ww2 PR & park for Chief"
         ],
-        "note": "Recorded tbf_avenger_subscribe_v01 (160 chars, 9.92s, -20.0 LUFS, Scribe 100.0%, 70 billed cr settled)"
+        "note": "Spliced v02 WAV/MP3 (783.92s, +10.380s shift, 0.84s gaps each side, -20.18 LUFS / -3.96 dBTP, Scribe 97.42% vs v06)"
       },
       "taskKeys": [
         "WW2:034"
