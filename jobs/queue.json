@@ -352244,9 +352244,14 @@
           "at": "2027-01-02T11:00Z",
           "by": "relay",
           "what": "condition verification queued: J7882"
+        },
+        {
+          "at": "2027-01-02T11:03Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-02T12:30:00Z"
         }
       ],
-      "remaining_action": "Publish the completed review through Claude Code, then repair and recheck the cut before UAT",
+      "remaining_action": "Wait for J7883 (Claude Code privacy review/push of codex/j7840-review @ 696c826bd5) and Chief merge/ruling on J7840 FIX return, then repair and recheck WW2 036 cut before UAT",
       "due": "2027-01-11T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the C-47 film",
@@ -352277,9 +352282,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/j7840-review codex/j7840-review",
-        "check_at": "2027-01-02T12:00:46+00:00",
-        "recheck_task": "J7882"
+        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/j7840-review codex/j7840-review @ 696c826bd5 (J7883 open for claudecode; origin/codex/j7840-review still at checkpoint 8de14e2718; 0 PRs exist; Chief merge/ruling pending)",
+        "check_at": "2027-01-02T12:30:00Z",
+        "last_recheck": "J7882",
+        "checked_at": "2027-01-02T11:03:57+00:00",
+        "checked_by": "gemini"
       }
     },
     {
