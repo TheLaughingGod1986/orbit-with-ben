@@ -356238,15 +356238,20 @@
           "at": "2027-01-02T11:43Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: v02 word_end_s: all 14 moved -21 s, start<=word_end<=end asserted. v03 plan built: 188 captions, 14 quotes (3 times each from v03 timeline), chapters, QR shifted -4.40 s; label_check PASS 122; plan repeat/hold PASS (closest 60.34 s, max hold 9.8 s). Render chain in tmux J7885-render, log ~/_desk/logs/J7885-render.log."
+        },
+        {
+          "at": "2027-01-02T11:49Z",
+          "by": "claudecode",
+          "what": "step 5 of 6 done: first_cut_v03 79c8c7c4 on NAS 07_Edit/J7885/first_cut_v03, 842.4 s: decode, captions 188 =, QR, repeat/hold, labels, -15.4 LUFS/-1.6 dBTP all PASS; NAS SHA match. WW2 PR #940."
         }
       ],
-      "remaining_action": "Render picture v04 + mix first_cut_v03, then decode/loudness/QR/NAS checks",
+      "remaining_action": "Hand back for independent review",
       "kind": "assembly",
       "plain": "Repairs quote timing records and assesses one repeated navigation explanation",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 6,
-        "at": "2027-01-02T11:43Z",
+        "at": "2027-01-02T11:49Z",
         "by": "claudecode",
         "plan": [
           "Read review and cut records",
@@ -356256,7 +356261,7 @@
           "Verify decode, loudness, NAS",
           "Hand back for review"
         ],
-        "note": "v02 word_end_s: all 14 moved -21 s, start<=word_end<=end asserted. v03 plan built: 188 captions, 14 quotes (3 times each"
+        "note": "first_cut_v03 79c8c7c4 on NAS 07_Edit/J7885/first_cut_v03, 842.4 s: decode, captions 188 =, QR, repeat/hold, labels, -15"
       },
       "taskKeys": [
         "WW2:035"
