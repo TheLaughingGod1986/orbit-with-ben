@@ -345234,9 +345234,14 @@
           "at": "2027-01-02T01:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:01Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the two repaired drawings in v03, carry the score over and set the watch card",
+      "remaining_action": "Inspecting PRs #856 and #2524 and locating WW2 033 v02/v03 cuts",
       "due": "2027-01-02T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
@@ -345244,12 +345249,19 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-02T01:01Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Locate v02/v03 and inspect PRs #856 & #2524",
+          "Verify 4:16 & 9:13 frames, v02 parity, loudness, decode, captions",
+          "Update PR #2524 scorecard and set Ben watch awaits",
+          "Post report and park for Chief merge"
+        ]
+      },
+      "taskKeys": [
+        "WW2:033"
+      ]
     },
     {
       "id": "J7768",
