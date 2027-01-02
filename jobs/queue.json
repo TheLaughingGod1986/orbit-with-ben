@@ -348200,24 +348200,29 @@
           "at": "2027-01-02T01:44Z",
           "by": "codex",
           "what": "step 2 of 3 done: Scribe and local faster-whisper completed; exact locked v05 text verified, full/chapter decode clean, chapter levels -19.78 to -20.45 LUFS, all four final phrases present in both transcripts. No shared meaning-changing error found; zero pickups. J7822 separately owns v06 subscribe insertion."
+        },
+        {
+          "at": "2027-01-02T01:47Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: All 25 NAS files match source sizes and SHA-256. Eight sanitized records committed as ww2 230367a2 and pushed on codex/J7803-034-vo. Local PR/privacy checks clean; no stage PASS. v06 subscribe insert remains solely J7822."
         }
       ],
-      "remaining_action": "Verify the NAS copy and submit sanitized narration records for independent review",
+      "remaining_action": "Independent reviewer to rule on the checked v05 base, then release J7822 for the v06 insert",
       "due": "2027-01-04T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the Midway torpedo plane in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2027-01-02T01:44Z",
+        "at": "2027-01-02T01:47Z",
         "by": "codex",
         "plan": [
           "Verify lock and recording guards",
           "Record and check narration",
           "Preserve media and submit records"
         ],
-        "note": "Scribe and local faster-whisper completed; exact locked v05 text verified, full/chapter decode clean, chapter levels -19"
+        "note": "All 25 NAS files match source sizes and SHA-256. Eight sanitized records committed as ww2 230367a2 and pushed on codex/J"
       },
       "taskKeys": [
         "WW2:034"
