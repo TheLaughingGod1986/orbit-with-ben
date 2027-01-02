@@ -352028,17 +352028,22 @@
           "at": "2027-01-02T08:37Z",
           "by": "claudecode",
           "what": "step 4 of 8 done: Run 5 started; steps 1-4 done (PRs #917, #922, #927, #928)"
+        },
+        {
+          "at": "2027-01-02T08:43Z",
+          "by": "claudecode",
+          "what": "step 5 of 8 done: Step 5 done: renderer render_picture_v01.py (175 pieces: 85 still, 63 film, 27 diagram stages), QR decodes from piece frames at 426.7 s and 772.8 s; M02 in-points fixed by eye+scdet (shots 5 and 19); label_check PASS. Render started in tmux J7839-render"
         }
       ],
-      "remaining_action": "Build the renderer (crops, quote cards, labels, QR), then the detached render",
+      "remaining_action": "Detached render running; then checks (QR decode, holds, repeats, sfx), music, NAS master, ww2 PR",
       "due": "2027-01-10T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the C-47 film",
       "mini_only": true,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 8,
-        "at": "2027-01-02T08:37Z",
+        "at": "2027-01-02T08:43Z",
         "by": "claudecode",
         "plan": [
           "Picture-review fixes",
@@ -352050,7 +352055,7 @@
           "Checks (labels, sfx, decode, holds, QR)",
           "Music mix, NAS master + ww2 PR"
         ],
-        "note": "Run 5 started; steps 1-4 done (PRs #917, #922, #927, #928)"
+        "note": "Step 5 done: renderer render_picture_v01.py (175 pieces: 85 still, 63 film, 27 diagram stages), QR decodes from piece fr"
       },
       "taskKeys": [
         "WW2:036"
