@@ -1369,6 +1369,49 @@
         "at": "2027-01-02"
       },
       "note": "FIX, no UAT or film PASS. Exact master SHA-256 82dfe8a98f25454028eeb69b5a62a202560fd2e42b78cda4fc6fdcef4b090580; independent full decode exit 0, 193 muxed captions exactly match sidecar, QR decoded from five master frames, mix -15.4 LUFS/-1.6 dBTP. Tool-only sound and extracted-still picture review. Producer of finished cut was claudecode; Codex previously contributed archive preparation, not the finished picture corrections/assembly. Numeric five-check score cannot override failed first-look and first-minute full-bleed gates or the lower keep-watching opinion. Full report jobs/reviews/J7842/REVIEW.md."
+    },
+    {
+      "id": "WW2:039",
+      "cut": "first_cut_v01",
+      "seconds": 1063.24,
+      "markedAt": "2027-01-02",
+      "markedBy": "claudecode (J7877, non-builder; cut built by gemini J7876)",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 0.16,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 867.0,
+        "followed": "partly",
+        "payoffs": [
+          "Booby-trap fear at 2:50-3:12 returns with the fuse-box cover at 10:12-12:08",
+          "Rudder jammed hard right at 0:08 and 3:43 returns as hand steering centres it at 13:13-13:18",
+          "Stern riding low at 0:09 returns when the stern sinks on 7 June and Abnaki's headway lifts it at 12:47-13:15",
+          "Lange's three cheers for the sinking boat at 4:50 returns in sickbay at 15:23-15:57"
+        ],
+        "longestPicture": 11.2,
+        "subjectSeen": 22.08,
+        "subjectNamed": 0.0,
+        "loudness": -15.4
+      },
+      "why": {
+        "opening": "Story starts 0.16 s (4 June 1944, U-505 circling abandoned); question asked 36.1 s; survival only hinted by 'tow her home' inside the question.",
+        "question": "Independent captions-and-title-only reader: the 'what was it like' half lands at about 3:07, the 'keep her afloat to tow her home' half only at 867 s (81.5%); the later half settles the full question.",
+        "people": "Reader: Zenon Lukosius carries 0:23-3:07, then the story moves to Gallery, David and Trosino, returning to him at intervals and the close. Partly.",
+        "payoff": "Reader found four planted details that return late (listed).",
+        "pictures": "Independent scene-cut scan of the master (ffmpeg scene>0.18, 216 cuts): longest picture 11.2 s at 7:23.68, matching the builder's repeat/hold receipt.",
+        "firstLook": "FAIL: 0-22.06 s are three distant 16mm sea shots (M01d, M01c, M02). U-505 is only a faint sliver on the horizon at 2-5 s, unreadable at phone width (168 px); first readable U-505 is D03 at 22.08 s. Named on screen from frame 0 (label) and spoken about 3.4 s."
+      },
+      "fixes": [
+        "First look: open on D03 (Pillsbury whaleboat approaching U-505, 4 June 1944) at 0.00-7.35 with its label; then M01c 7.35-14.71, M02 14.71-22.06, M01d 22.06-29.07 (keep 'U-505 \u2014 Atlantic Ocean, 4 June 1944' on M01d); D01 29.07-36.08 unchanged. Confirm D03 at full size has no Nazi flag or insignia (first 30 s rule), re-read U-505 at 168 px by 0:03, and re-run label_check, repeat/hold and decode. Picture order only; no narration change.",
+        "Optional, from the independent reader's keep-watching mark of 7: the Lange flashback 3:55-4:56 stalls straight after the new question at 3:47-3:54; a whole-sentence trim to the shrapnel and the three cheers would tighten it. Only by whole sentences from the locked v03 take, and only if the Chief wants it; the score does not depend on it."
+      ],
+      "second": {
+        "mark": 7,
+        "by": "separate Claude captions-and-title-only reader (fresh subagent)",
+        "at": "2027-01-02"
+      },
+      "note": "FIX, no PASS. Five checks 9/10, no 0, but the first-look must-pass fails (U-505 readable only from 22.08 s), so not ready for Ben's watch. Master SHA-256 3c5a124a01d0ea4da7640b9e134981a47e2f51aabb8b05a9cc41248c292b0e86 re-hashed on the NAS; independent ffmpeg -xerror decode exit 0 (26,581 frames, 1063.24 s); 233 muxed mov_text captions = 233 sidecar cues; phone code decoded (zxing-cpp) from master frames at 205, 210, 215, 1050 and 1060 s to the @FieldOrderHistory sub_confirmation link, none at 0 or 60 s; sfx_kit.py mix PASS -15.4 LUFS / -1.3 dBTP. Tool-only sound and still-frame picture review; no listening or motion viewing claimed. Full report jobs/reviews/J7877/REVIEW.md."
     }
   ]
 }
