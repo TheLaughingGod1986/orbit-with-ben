@@ -354708,9 +354708,14 @@
           "at": "2027-01-02T10:34Z",
           "by": "relay",
           "what": "condition verification queued: J7880"
+        },
+        {
+          "at": "2027-01-02T10:37Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-02T12:00:00Z"
         }
       ],
-      "remaining_action": "Publish the completed review through Claude Code, then check the deliverable and route its bounded fixes",
+      "remaining_action": "Complete J7881 publication of codex/J7868-review (9f20bf7044) via Claude Code, then Chief merges PR and routes J7868 bounded FIX follow-ups",
       "due": "2027-01-04T18:00:00Z",
       "kind": "qa",
       "plain": "Checks the repaired USS Texas film before it reaches your watch list",
@@ -354743,9 +354748,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7868-review codex/J7868-review",
-        "check_at": "2027-01-02T11:34:56+00:00",
-        "recheck_task": "J7880"
+        "condition": "J7881 (Claude Code privacy review and push of /Volumes/MiniWork/scratch/J7868-review branch codex/J7868-review at 9f20bf70443c9c64f4a42cb7a33efc4462d0a58d) is still open (branch not pushed, 0 PRs, absent from origin/main); wait for J7881 push/PR and Chief merge/ruling on J7868 FIX deliverable",
+        "check_at": "2027-01-02T12:00:00Z",
+        "last_recheck": "J7880",
+        "checked_at": "2027-01-02T10:37:48+00:00",
+        "checked_by": "gemini"
       }
     },
     {
