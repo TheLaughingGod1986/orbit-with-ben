@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7736 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J7767 | mini | blocked | gemini | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
 | J7803 | mini | open (after J7802) | – | – | 034 vo · vo · WW2 034 TBF Avenger: narration in Ben's voice from the locked script |  |
-| J7804 | mini | claimed | claudecode | 2027-01-02T03:39Z | 034 picture · assembly · WW2 034 TBF Avenger: archive film and photographs for the locked script |  |
+| J7804 | mini | open (after J7802) | – | – | 034 picture · assembly · WW2 034 TBF Avenger: archive film and photographs for the locked script |  |
 | J7805 | mini | claimed | codex | 2027-01-02T01:57Z | 034 thumbs · thumb · WW2 034 TBF Avenger: three thumbnails for the locked title |  |
 | J7807 | mini | open (after J7806) | – | – | 035 vo · vo · WW2 035 USS Texas: narration in Ben's voice from the locked script |  |
 | J7808 | mini | open (after J7806) | – | – | 035 picture · assembly · WW2 035 USS Texas: archive film and photographs for the locked script |  |
