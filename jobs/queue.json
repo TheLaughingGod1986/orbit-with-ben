@@ -352304,13 +352304,13 @@
       "stage": "edit",
       "after": "J7841",
       "eta_min": 50,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2027-01-02T08:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7842-owb codex/J7842-film-score",
+      "result": "",
       "history": [
         {
           "at": "2027-01-02T04:48Z",
@@ -352386,6 +352386,11 @@
           "at": "2027-01-02T09:06Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2027-01-02T11:15:00Z"
+        },
+        {
+          "at": "2027-01-02T09:21Z",
+          "by": "codex",
+          "what": "reopened: Publication condition verified met: GitHub PR 2555 is MERGED at f50a40f03efabeb90561a408a020f61498bf56df. J7865 Chief ruling accepted the completed independent FIX return; no film PASS. Corrections J7867 and independent recheck J7868 are recorded. Reopen solely to close completed review, preserving the original three-step completion in history; no new film work or UAT."
         }
       ],
       "remaining_action": "Chief to review and merge OWB PR #2555 (J7865), then close J7842 and queue the WW2:035 opening/S008 picture-fix rebuild.",
@@ -352400,18 +352405,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2027-01-02T09:01Z",
-        "by": "codex",
-        "plan": [
-          "Locate cut and evidence",
-          "Check picture captions and sound",
-          "Score and record review"
-        ],
-        "note": "Review and score committed as 6ea38a6140. Formula 10/10 but first-look FAIL; independent keep-watching 7/10. No UAT. 34 "
-      },
       "excluded_agents": [
         "claudecode"
       ],
@@ -352419,15 +352412,7 @@
       "model": "gpt-6-astra",
       "taskKeys": [
         "WW2:035"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "PR #2555 (head 6ea38a6140, pushed by Claude Code in J7865 after privacy review) is OPEN and not yet merged to origin/main (0 CI runs recorded; WW2:035 row not yet on main). J7865 is parked for Chief to merge PR #2555 and dispose of J7842's completed FIX return (first-look FAIL at 5.32s, S008 full-bleed FAIL, captions-only mark 7/10; no UAT/Ben watch).",
-        "check_at": "2027-01-02T11:15:00Z",
-        "last_recheck": "J7866",
-        "checked_at": "2027-01-02T09:06:54+00:00",
-        "checked_by": "gemini"
-      }
+      ]
     },
     {
       "id": "J7843",
