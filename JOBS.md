@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7803 | mini | claimed | codex | 2027-01-02T02:33Z | 034 vo · vo · WW2 034 TBF Avenger: narration in Ben's voice from the locked script |  |
 | J7804 | mini | open (after J7802) | – | – | 034 picture · assembly · WW2 034 TBF Avenger: archive film and photographs for the locked script |  |
 | J7805 | mini | open | – | – | 034 thumbs · thumb · WW2 034 TBF Avenger: three thumbnails for the locked title |  |
-| J7807 | mini | open (after J7806) | – | – | 035 vo · vo · WW2 035 USS Texas: narration in Ben's voice from the locked script |  |
+| J7807 | mini | blocked | – | – | 035 vo · vo · WW2 035 USS Texas: narration in Ben's voice from the locked script |  |
 | J7808 | mini | open (after J7806) | – | – | 035 picture · assembly · WW2 035 USS Texas: archive film and photographs for the locked script |  |
 | J7809 | mini | open | – | – | 035 thumbs · thumb · WW2 035 USS Texas: three thumbnails for the locked title |  |
 | J7811 | mini | open (after J7810) | – | – | 036 vo · vo · WW2 036 C-47: narration in Ben's voice from the locked script |  |

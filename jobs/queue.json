@@ -348315,13 +348315,13 @@
       "title": "WW2 035 USS Texas: narration in Ben's voice from the locked script",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 2 Jan, night sweep, script locks) Only with ww2 02_Video-Projects/035_USS-Texas-At-Cherbourg/01_Script/LOCK.md on the branch or main and the same hash. 04_Audio/tools/vo_take.py from orbit-with-ben: Ben Orbit Narrator, eleven_v3, API only, --voice-preset natural, dry run first. Read the live balance, keep the 10,000 reserve, no overage, no top-up. About 11,000 characters, so about 5,000 credits. Checks by tool only: the sent text equals the locked script, Scribe and a local second transcriber, chapter tails, decode, loudness. Where both transcribers hear the same wrong word and it changes the meaning or a name, re-read that sentence once (at most eight sentences, one take each) and join it in silence. List the rest for the Chief. Keep account-wide credit totals out of git. Media and hashes to the film's NAS folder, records in a ww2 PR, then park for the Chief's ruling on the take. Nobody has to hear it: Ben's final watch is the listening.",
+      "body": "(claude, 2 Jan, night sweep, script locks) Only with ww2 02_Video-Projects/035_USS-Texas-At-Cherbourg/01_Script/LOCK.md on the branch or main and the same hash. 04_Audio/tools/vo_take.py from orbit-with-ben: Ben Orbit Narrator, eleven_v3, API only, --voice-preset natural, dry run first. Read the live balance, keep the 10,000 reserve, no overage, no top-up. About 11,000 characters, so about 5,000 credits. Checks by tool only: the sent text equals the locked script, Scribe and a local second transcriber, chapter tails, decode, loudness. Where both transcribers hear the same wrong word and it changes the meaning or a name, re-read that sentence once (at most eight sentences, one take each) and join it in silence. List the rest for the Chief. Keep account-wide credit totals out of git. Media and hashes to the film's NAS folder, records in a ww2 PR, then park for the Chief's ruling on the take. Nobody has to hear it: Ben's final watch is the listening.\n\n(claude, 2 Jan, subscriber line pause) Paused for under an hour: the Chief is deciding whether one short subscribe line goes in before this is recorded. Do not record until the Chief reopens it.",
       "ref": "",
       "film": "035",
       "stage": "vo",
       "after": "J7806",
       "eta_min": 90,
-      "status": "open",
+      "status": "blocked",
       "by": "",
       "since": "",
       "eta": "",
@@ -348339,7 +348339,12 @@
       "due": "2027-01-05T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the battleship hit off Cherbourg in Ben's voice",
-      "mini_only": true
+      "mini_only": true,
+      "hold": {
+        "type": "input",
+        "condition": "The Chief has settled the subscribe line and reopened this job",
+        "check_at": "2027-01-02T04:45:00Z"
+      }
     },
     {
       "id": "J7808",
