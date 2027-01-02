@@ -1,5 +1,5 @@
 {
-  "next_id": 7892,
+  "next_id": 7894,
   "jobs": [
     {
       "id": "J0886",
@@ -356273,10 +356273,10 @@
       "stage": "",
       "after": "J7878",
       "eta_min": 20,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2027-01-02T12:17Z",
+      "eta": "2027-01-02T12:37Z",
       "created_by": "codex",
       "created_at": "2027-01-02T11:25Z",
       "result": "",
@@ -356285,12 +356285,25 @@
           "at": "2027-01-02T11:25Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2027-01-02T12:17Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Measure real offload progress and recover eligible internal space",
       "kind": "assembly",
       "plain": "Checks the slow archive copy and safely frees more working space",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T12:17Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7885",
@@ -356739,6 +356752,67 @@
       "kind": "assembly",
       "publish_key": "owb@9a486c559b",
       "mini_only": true
+    },
+    {
+      "id": "J7892",
+      "title": "WW2 034: correct first-cut captions and deliver v02",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling on J7838, Codex, 2 January 2027: FIX REQUIRED before Ben watch. Accept Gemini independent rubric 10/10 and reported must-passes as v01 evidence, not a film PASS. No caption waiver. GBP 0, no new narration or music, no upload or schedule change.\n\nWork in WW2 034_TBF-Avenger-At-Midway. WW2 PR 936 is now merged (head dd6b32bf); use current main. J7838 evidence is OWB PR 2562 at 9a5e8325d1. Exact v01 master 4f6d26f1fc3ae16cbd59cdc41376cd17613874f8eab18b63a1d9f9ee624c41c6, 786.4 seconds, NAS studio-live/ww2/02_Video-Projects/034_TBF-Avenger-At-Midway/07_Edit/J7837-first-cut-v01/tbf_first_cut_v01.mp4.\n\nRepair only caption transcription to locked NARRATION_v06.txt: Burt -> Bert; Ernest (including punctuation/possessives) -> Earnest; screen -> screen. at about 183.24s; thin hinge strip -> thin hinged strip about 377.7s. Chief counted 5 Burt and 30 Ernest word occurrences in serving SRT; review claim of 32 is not a reliable token count. Verify all burn events, serving and embedded cues; correct all affected occurrences without modifying raw Scribe timing evidence. Preserve word timestamps; sentence chunk boundaries may change for the missing period and must be audited. Preserve v01 files/receipts and output new v02 names.\n\nImportant correction to Gemini repair estimate: render_picture_J7837.py hashes the ENTIRE caps JSON and renderer source in every shot signature. A direct rerun invalidates all 100 shots, not just the predicted 38. Determine changed-shot coverage from old/new caption events after normalization/chunking. Reuse immutable prior shot files only after proving each reused slot has identical inputs, frame range and overlays; otherwise render detached in tmux with log and done marker. Do not falsify cache signatures. Use new scratch/output directories and preserve v01. No parallel second render. Low disk offload is already running; use STUDIO_SCRATCH, not internal disk.\n\nKeep passed audio unchanged: use existing tbf_mix_v01.wav (SHA prefix 6d9047d1) or stream-copy exact v01 AAC; record hashes and no retiming. Keep frames 19660, duration 786.4s, diagrams/quotes/QR and picture allocation unchanged apart from corrected captions. Run full decode, embedded/external caption comparison, no overlaps, corrected-string checks, full caption-to-locked-text comparison, label/hold/repeat checks, encoded QR decode in both windows, loudness -16 to -13 LUFS and <= -1 dBTP. Inspect corrected encoded frames at 4.2, 184.5, 378.0 and 734.0 seconds and any changed chunk-boundary shots. NAS safety copy plus matching SHA before handoff.\n\nDeliver exact v02 path/hash, correction diff and changed-shot list, tool receipts and named-file PR. Do not set awaits or self-score the repaired parts: independent Gemini QA follows as a dependency job. No requirement for new SFX merely to meet a count. Ben watch due 16 January 20:00 London, planned air 26 January 17:00 remain unchanged. Existing review deadline 9 January 18:00 UTC. No new generation, spend, or public action.\n",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T12:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T12:17Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair captions and verify the corrected Avenger cut",
+      "due": "2027-01-09T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Corrects the pilot name and two caption errors in the Avenger film"
+    },
+    {
+      "id": "J7893",
+      "title": "WW2 034: independently recheck corrected captions and stage Ben watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up to Chief ruling J7838 and repair J7892. Independent non-builder review of the new WW2 034 caption-corrected v02, GBP 0. Gemini is the original independent reviewer and must not build the repair it checks. If Gemini built repair J7892, route to an eligible independent reviewer by part, not back to that builder.\n\nRead J7838 review in OWB PR 2562, Chief ruling on J7838 and J7892 output. Original v01 scored 10/10 with both must-passes but failed captions. Keep v01 evidence; record exact v02 path/hash. Compare all burn events and serving/embedded captions to locked NARRATION_v06.txt. Confirm Bert Earnest everywhere, sentence boundary after screen at about 183.24s, hinged strip about 377.7s, no overlaps, no new omissions, timestamp drift or quote collisions. Inspect encoded corrected frames and changed boundary shots. Recheck full decode, frame count/duration, unchanged audio hash or decoded equality, loudness and true peak, QR decode in early and ending windows, phone opening, labels, repeats and holds. Do not claim hearing or moving-video perception. This is a focused changed-parts recheck, not a fresh script/whole-story scoring loop.\n\nUpdate WW2:034 film-score row to exact v02 while retaining v01 findings in REVIEW.md and run film_score.py. Retain 10/10 only if unchanged story/picture evidence still applies; record remaining defects and do not waive failures. Resolve OWB PR 2562 records with elected Chief (merge only after local/privacy checks and Chief authority; no film approval merely from merge). At all gates passing, stage checksum-verified v02 on board watch store and set awaits on this QA job, card WW2:034, due 2027-01-16 20:00 London, airs 2027-01-26 17:00 London, plain sentence: Please watch the Avenger film with its corrected captions. Verify Play link and card. Obtain/record ordinary elected Chief acceptance; then close parent J7838 with exact evidence and linked follow-up. If still defective, name fixes and keep parent dependency hold with a real retry check. No upload, schedule change, new narration/music, spend or unsupported media claims. Ben final watch supplies listening/motion.\n",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "J7892",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T12:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T12:18Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Verify the corrected cut after the caption repair",
+      "due": "2027-01-09T18:00:00Z",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Checks the corrected Avenger captions before Ben watches the film"
     }
   ],
   "focus": [
