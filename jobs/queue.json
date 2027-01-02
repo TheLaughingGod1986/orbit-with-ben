@@ -349070,9 +349070,14 @@
           "at": "2027-01-02T01:16Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:16Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check every spoken number, date, name and quote against its source",
+      "remaining_action": "Reading NARRATION_v01.txt, SOURCES.md and SCRIPT.md",
       "due": "2027-01-06T18:00:00Z",
       "kind": "facts",
       "plain": "Checks every fact in the script about the B-26 bombers",
@@ -349080,12 +349085,17 @@
         "claudecode"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2027-01-02T01:16Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read script and sources",
+          "Verify claims and quotes",
+          "Write facts check report",
+          "Write NARRATION_v02 fixes",
+          "Push branch and open PR"
+        ]
       }
     },
     {
