@@ -354697,10 +354697,10 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-02T10:16Z",
+      "eta": "2027-01-02T11:16Z",
       "created_by": "claude",
       "created_at": "2027-01-02T09:47Z",
       "result": "",
@@ -354709,6 +354709,11 @@
           "at": "2027-01-02T09:47Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2027-01-02T10:16Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Get the Mini from under 1 GB to 20 GB free, safely",
@@ -354716,7 +354721,15 @@
       "kind": "assembly",
       "plain": "Frees space on the Mac mini before its disk fills up",
       "mini_only": true,
-      "urgent": true
+      "urgent": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T10:16Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7870",
