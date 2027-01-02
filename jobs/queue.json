@@ -348935,6 +348935,11 @@
           "at": "2027-01-02T05:33Z",
           "by": "relay",
           "what": "condition verification queued: J7852"
+        },
+        {
+          "at": "2027-01-02T05:35Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-02T08:30:00Z"
         }
       ],
       "remaining_action": "Publish the completed local branch through Claude Code and run existing independent picture review J7836",
@@ -348961,10 +348966,12 @@
         "WW2:035"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7808-ww2 codex/J7808-texas-archive",
-        "check_at": "2027-01-02T06:33:56+00:00",
-        "recheck_task": "J7852"
+        "type": "input",
+        "condition": "NOT MET (claudecode J7852, 2027-01-02T05:37Z): ww2 origin codex/J7808-texas-archive is at bfdf733f; scratch worktree tip 2f68ea5e (4471264b allocation + 2f68ea5e NAS delivery record) is not on origin; no PR for the branch (gh pr list --head, all states: none). Paired publish job J7853 (Publish J7808 via Claude Code after privacy review, 2f68ea5eb4) is open and unclaimed. MET once J7853 has pushed 2f68ea5e and opened the ww2 PR; then Chief reopens/closes J7808 (picture review J7836 already queued, do not queue another).",
+        "check_at": "2027-01-02T08:30:00Z",
+        "last_recheck": "J7852",
+        "checked_at": "2027-01-02T05:35:25+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
