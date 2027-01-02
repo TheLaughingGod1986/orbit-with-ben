@@ -355048,9 +355048,14 @@
           "at": "2027-01-02T10:39Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:40Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Check every picture against its line; KEEP or exact fixes",
+      "remaining_action": "Check every allocated picture and film section against the locked narration",
       "due": "2027-01-06T18:00:00Z",
       "kind": "review",
       "plain": "Checks the gathered M18 Hellcat pictures against each line of the script",
@@ -355068,11 +355073,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2027-01-02T10:39Z",
+        "at": "2027-01-02T10:40Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read script and allocation",
+          "Inspect crops and footage",
+          "Record verdict and handoff"
+        ]
+      },
+      "taskKeys": [
+        "WW2:037"
+      ]
     },
     {
       "id": "J7873",
