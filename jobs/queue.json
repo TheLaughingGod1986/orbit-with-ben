@@ -350008,15 +350008,20 @@
           "at": "2027-01-02T02:26Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Captured fresh live identity via YouTube Data API v3 (02:24:33Z) and Studio Customisation CDP 9222 (02:25:16Z): live banner matches stored baseline (r=0.99896), but live profile picture is profile_drawn_800x800.png (r=0.99963), NOT profile_photo_800x800.png (r=-0.02369) used in J7824 — comparison sheets will be rebuilt with the real live avatar"
+        },
+        {
+          "at": "2027-01-02T02:33Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Corrected inset phone metrics (390px->366px: 15.15/10.42px; 360px->336px: 13.91/9.56px), rebuilt synthetic UI comparison sheets with verified live drawn FO avatar and explicit mockup labels, visually inspected 390px and 360px sheets (pass, no banner redesign needed; all 6 banner SHA-256 hashes preserved unchanged)"
         }
       ],
-      "remaining_action": "Verifying official federal archive record URLs/rights and artifact hashes, then fixing phone typography metrics and rebuilding comparison sheets",
+      "remaining_action": "Updating BANNERS_2027-01_J7824.md with official archive links, M18->U-505 reconciliation, and full verified SHA-256 hash table; syncing iCloud mirror",
       "kind": "thumb",
       "plain": "Checks the current banner and corrects the phone preview measurements",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2027-01-02T02:26Z",
+        "at": "2027-01-02T02:33Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 908 and artifacts",
@@ -350025,7 +350030,7 @@
           "Reconcile archive links and hashes",
           "Push PR 908 and report"
         ],
-        "note": "Captured fresh live identity via YouTube Data API v3 (02:24:33Z) and Studio Customisation CDP 9222 (02:25:16Z): live ban"
+        "note": "Corrected inset phone metrics (390px->366px: 15.15/10.42px; 360px->336px: 13.91/9.56px), rebuilt synthetic UI comparison"
       }
     }
   ],
