@@ -348865,10 +348865,10 @@
       "stage": "picture",
       "after": "J7810",
       "eta_min": 150,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2027-01-02T02:20Z",
-      "eta": "2027-01-02T04:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T00:52Z",
       "result": "",
@@ -348927,6 +348927,11 @@
           "at": "2027-01-02T02:35Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Run 2: 24 of 49 stills saved as Wikimedia 1920px standard thumbnails before another 429; auto-retry running. Tighter static triage of D-Day Minus One windows committed (MOTION_TRIAGE_J7812cc.md, six NAS TRIAGE_cc sheets). PR 907 head 4ac17d39."
+        },
+        {
+          "at": "2027-01-02T02:35Z",
+          "by": "claudecode",
+          "what": "released: Resume this same job. Stills: tmux J7812-archive runs run_v2_j7812.sh (waits out the Wikimedia cooldown, 30 s spacing, up to 4 retries, then contact sheets); log ~/_desk/logs/J7812-archive-v2.log, marker ~/_desk/logs/J7812-archive-v2.done (0 = done; 75 = still limited, rerun run_v2_j7812.sh). 24 of 49 saved. Motion: tmux J7812-motion still running (156 of 403 MB at 02:35 UTC), marker ~/_desk/logs/J7812-motion.done; never duplicate. Tighter motion windows in MOTION_TRIAGE_J7812cc.md (static-only). Worktree /Volumes/MiniWork/scratch/J7812-wt, draft WW2 PR 907 head 4ac17d39. Still to do: M02 receipt check, crops, timed allocation (>=50% archive, aim 2/3, 10 spares), then queue one review excluding codex and claudecode."
         }
       ],
       "remaining_action": "Finish stills download (24 of 49 saved), crops, timed allocation, then queue one independent review",
