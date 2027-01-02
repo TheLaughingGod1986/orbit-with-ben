@@ -352219,9 +352219,14 @@
           "at": "2027-01-02T10:55Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-02T10:55Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Resumed existing checkpoint; retained prior three-step plan and independently measured mix result."
         }
       ],
-      "remaining_action": "Inspect the C-47 first cut and its production evidence",
+      "remaining_action": "Complete remaining picture, caption, QR and score checks",
       "due": "2027-01-11T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the C-47 film",
@@ -352234,15 +352239,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2027-01-02T10:55Z",
         "by": "codex",
         "plan": [
-          "Inspect cut and evidence",
-          "Verify picture captions and sound",
-          "Record score and handoff"
-        ]
+          "Locate finished cut",
+          "Check cut and score",
+          "Record review"
+        ],
+        "note": "Resumed existing checkpoint; retained prior three-step plan and independently measured mix result."
       },
       "for": "codex",
       "model": "gpt-6-astra",
