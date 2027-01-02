@@ -125,6 +125,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7884 | mini | open (after J7878) | – | – | assembly · Mini: resolve remaining disk pressure and verify offload progress |  |
 | J7885 | mini | open | – | – | 035 edit · assembly · WW2 035: repair quote timing records and assess one redundant passage |  |
 | J7886 | mini | open (after J7885) | – | – | 035 edit · qa · WW2 035: independently review J7885 repair and pacing decision |  |
+| J7887 | mini | open | – | – | review · Verify condition for J7868 |  |
 
 Recently finished:
 
