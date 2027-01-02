@@ -123,7 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7846 | mini | open (after J7843) | – | – | 039 picture · assembly · WW2 039 U-505: archive film and photographs for the locked script |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
-| J7855 | mini | open | – | – | 039 vo · assembly · WW2 039: correct pickup head splice using existing recording |  |
+| J7855 | mini | claimed | claudecode | 2027-01-02T08:56Z | 039 vo · assembly · WW2 039: correct pickup head splice using existing recording |  |
 | J7856 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2027-01-02 |  |
 
 Recently finished:
