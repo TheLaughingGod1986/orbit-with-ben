@@ -352133,10 +352133,10 @@
       "stage": "edit",
       "after": "J7839",
       "eta_min": 50,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-02T09:41Z",
+      "eta": "2027-01-02T10:31Z",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
       "result": "parked for Chief: builder conflict. The brief says 'You did not build it', but claudecode built steps 1-5 of 8 of the J7839 cut (ww2 PRs #917, #922, #927, #928, #931: picture fixes, timed plan, labels/captions, drawings, renderer). Gemini only did steps 6-8 (PR #933). Please reroute the score to Claude cloud, codex or cursor. Nothing checked, no score written.",
@@ -352165,6 +352165,11 @@
           "at": "2027-01-02T09:15Z",
           "by": "codex",
           "what": "rerouted to codex on gpt-6-astra"
+        },
+        {
+          "at": "2027-01-02T09:41Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Check the cut, score it out of 10, put it on the watch page at 8 or more",
