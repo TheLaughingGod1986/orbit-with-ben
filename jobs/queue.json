@@ -353730,6 +353730,11 @@
           "at": "2027-01-02T08:43Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T08:43Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: J7859 reopened with verified publication evidence and completed after all merges."
         }
       ],
       "remaining_action": "Elected Chief: reopen J7859 (condition MET) and close J7860, then merge WW2 #930 (includes #916) and OWB #2548/#2552 and close J7843/J7859",
@@ -353749,12 +353754,16 @@
         "WW2:039"
       ],
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
         "at": "2027-01-02T08:43Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J7859 and companion job history",
+          "Verify OWB and WW2 PRs and published heads",
+          "Reopen or re-wait J7859 and finish J7860"
+        ],
+        "note": "J7859 reopened with verified publication evidence and completed after all merges."
       }
     },
     {
