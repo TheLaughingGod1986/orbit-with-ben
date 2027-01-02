@@ -353918,19 +353918,30 @@
           "at": "2027-01-02T08:35Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T08:36Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Release J7859 hold, close J7860, merge WW2 #930 (incl. #916) and OWB #2548/#2552, and close J7843/J7859",
+      "remaining_action": "Verify the approved voice checks and merge evidence",
       "kind": "chief",
       "plain": "Chief releases J7859 hold after WW2 PR #930 published, closes J7860, and merges U-505 voice records",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2027-01-02T08:35Z",
+        "at": "2027-01-02T08:36Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify evidence and authority",
+          "Complete approved merges",
+          "Release holds and record handoff"
+        ]
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     }
   ],
   "focus": [
