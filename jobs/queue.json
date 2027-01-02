@@ -1,5 +1,5 @@
 {
-  "next_id": 7892,
+  "next_id": 7893,
   "jobs": [
     {
       "id": "J0886",
@@ -356739,6 +356739,36 @@
       "kind": "assembly",
       "publish_key": "owb@9a486c559b",
       "mini_only": true
+    },
+    {
+      "id": "J7892",
+      "title": "WW2 034: correct first-cut captions and deliver v02",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling on J7838, Codex, 2 January 2027: FIX REQUIRED before Ben watch. Accept Gemini independent rubric 10/10 and reported must-passes as v01 evidence, not a film PASS. No caption waiver. GBP 0, no new narration or music, no upload or schedule change.\n\nWork in WW2 034_TBF-Avenger-At-Midway. WW2 PR 936 is now merged (head dd6b32bf); use current main. J7838 evidence is OWB PR 2562 at 9a5e8325d1. Exact v01 master 4f6d26f1fc3ae16cbd59cdc41376cd17613874f8eab18b63a1d9f9ee624c41c6, 786.4 seconds, NAS studio-live/ww2/02_Video-Projects/034_TBF-Avenger-At-Midway/07_Edit/J7837-first-cut-v01/tbf_first_cut_v01.mp4.\n\nRepair only caption transcription to locked NARRATION_v06.txt: Burt -> Bert; Ernest (including punctuation/possessives) -> Earnest; screen -> screen. at about 183.24s; thin hinge strip -> thin hinged strip about 377.7s. Chief counted 5 Burt and 30 Ernest word occurrences in serving SRT; review claim of 32 is not a reliable token count. Verify all burn events, serving and embedded cues; correct all affected occurrences without modifying raw Scribe timing evidence. Preserve word timestamps; sentence chunk boundaries may change for the missing period and must be audited. Preserve v01 files/receipts and output new v02 names.\n\nImportant correction to Gemini repair estimate: render_picture_J7837.py hashes the ENTIRE caps JSON and renderer source in every shot signature. A direct rerun invalidates all 100 shots, not just the predicted 38. Determine changed-shot coverage from old/new caption events after normalization/chunking. Reuse immutable prior shot files only after proving each reused slot has identical inputs, frame range and overlays; otherwise render detached in tmux with log and done marker. Do not falsify cache signatures. Use new scratch/output directories and preserve v01. No parallel second render. Low disk offload is already running; use STUDIO_SCRATCH, not internal disk.\n\nKeep passed audio unchanged: use existing tbf_mix_v01.wav (SHA prefix 6d9047d1) or stream-copy exact v01 AAC; record hashes and no retiming. Keep frames 19660, duration 786.4s, diagrams/quotes/QR and picture allocation unchanged apart from corrected captions. Run full decode, embedded/external caption comparison, no overlaps, corrected-string checks, full caption-to-locked-text comparison, label/hold/repeat checks, encoded QR decode in both windows, loudness -16 to -13 LUFS and <= -1 dBTP. Inspect corrected encoded frames at 4.2, 184.5, 378.0 and 734.0 seconds and any changed chunk-boundary shots. NAS safety copy plus matching SHA before handoff.\n\nDeliver exact v02 path/hash, correction diff and changed-shot list, tool receipts and named-file PR. Do not set awaits or self-score the repaired parts: independent Gemini QA follows as a dependency job. No requirement for new SFX merely to meet a count. Ben watch due 16 January 20:00 London, planned air 26 January 17:00 remain unchanged. Existing review deadline 9 January 18:00 UTC. No new generation, spend, or public action.\n",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T12:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T12:17Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair captions and verify the corrected Avenger cut",
+      "due": "2027-01-09T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Corrects the pilot name and two caption errors in the Avenger film"
     }
   ],
   "focus": [

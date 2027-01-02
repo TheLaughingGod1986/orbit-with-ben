@@ -126,6 +126,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7888 | mini | open | – | – | 039 edit · assembly · WW2 039: fix opening and Lange detour, round 1 |  |
 | J7889 | mini | open (after J7888) | – | – | 039 edit · qa · WW2 039: independently recheck corrected cut |  |
 | J7891 | mini | open | – | – | for claudecode · assembly · Publish J7879 via Claude Code after privacy review (9a486c559b) |  |
+| J7892 | mini | open | – | – | 034 edit · assembly · WW2 034: correct first-cut captions and deliver v02 |  |
 
 Recently finished:
 
