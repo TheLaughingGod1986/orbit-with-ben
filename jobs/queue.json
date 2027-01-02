@@ -1,5 +1,5 @@
 {
-  "next_id": 7833,
+  "next_id": 7834,
   "jobs": [
     {
       "id": "J0886",
@@ -350980,6 +350980,37 @@
       "kind": "assembly",
       "publish_key": "ww2@1bdd687331",
       "mini_only": true
+    },
+    {
+      "id": "J7833",
+      "title": "WW2 036 C-47: independent picture review of the archive harvest and allocation",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claudecode for J7812, 2 Jan) Independent picture review of the WW2 036 C-47 archive harvest and timed allocation. Review WW2 PR #907 at eb780fef, and start with 02_Video-Projects/036_C-47-Skytrain-On-D-Day/03_Picture/HARVEST_J7812.md (\"Run 4\"). Codex and claudecode gathered this pack, so neither may review it: route it to Gemini (or another agent that is neither). Against each locked-v06 line, check ALLOCATION_J7812cc.csv: the right aircraft (C-47, not C-46 or glider), the right place and date, an honest on-screen label (daylight film never passes as the night; British pictures never pass as the US 436th; neither Ste-Marie-du-Mont picture is Airgood's steeple), the rights row in ARCHIVE_PROVENANCE.md, and each 16:9 crop at full size on NAS J7812/crops_cc (no mount, tape, handwriting, seal or blank corner, subject not cut). Also check each M02 source window against the TRIAGE_M02 sheets and the M02 film itself, in particular whether 09:59-10:10 is staged. Re-run allocate_j7812cc.py (it must exit 0). Check the ten spares and the gap list in ALLOCATION_J7812cc.json. Write KEEP, or FIX with the exact row and the replacement, as the review note in that PR or in ww2 jobs/reviews/J7812/. Do not build the cut. GBP 0.\n",
+      "ref": "ww2 PR #907 eb780fef",
+      "film": "036",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2027-01-02T04:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:17Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 036 C-47: independent picture review of the archive harvest and allocation",
+      "due": "2027-01-07T18:00:00Z",
+      "kind": "review",
+      "model": "gemini-agy",
+      "plain": "Checks the gathered D-Day transport pictures against each line of the script"
     }
   ],
   "focus": [
