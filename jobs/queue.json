@@ -338732,13 +338732,13 @@
       "stage": "",
       "after": "J7253",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2027-01-02T08:19Z",
-      "eta": "2027-01-02T10:19Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T08:28Z",
-      "result": "",
+      "result": "Waiting for: Pacific day 2027-01-02 topic_wave quota is 1,621/3,000 (1,379 left after J7253 506 + WW2:idea-p40 --pages 5 1,114 + 1-unit videos.list description check). Remaining 3 subjects need >1,379 preflight (WW2:idea-willowrun --pages 3 = 2,552; WW2:idea-fw190 --pages 5 = 2,144; WW2:idea-mig15 --pages 5 = 2,144). Verify Pacific quota reset after 2027-01-03T08:00:00Z via topic_wave.py --quota, then resume origin/gemini/J7685-february-waves (9d1a60ff69) with WW2:idea-willowrun --pages 3 first on clean 2027-01-03 day.",
       "history": [
         {
           "at": "2027-01-01T08:28Z",
@@ -338764,9 +338764,19 @@
           "at": "2027-01-02T08:25Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Part 1 pushed on gemini/J7685-february-waves (9d1a60ff69): WW2:idea-p40 --pages 5 complete (wave/rivals/gap complete; 7 clean 828,343/5 small, +48ehfxOZB3U = 8/1,043,492/5 small); 1,621/3,000 used today (1,379 left); 153 tests pass; scores.json untouched"
+        },
+        {
+          "at": "2027-01-02T08:25Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Pacific day 2027-01-02 topic_wave quota is 1,621/3,000 (1,379 left after J7253 506 + WW2:idea-p40 --pages 5 1,114 + 1-unit videos.list description check). Remaining 3 subjects need >1,379 preflight (WW2:idea-willowrun --pages 3 = 2,552; WW2:idea-fw190 --pages 5 = 2,144; WW2:idea-mig15 --pages 5 = 2,144). Verify Pacific quota reset after 2027-01-03T08:00:00Z via topic_wave.py --quota, then resume origin/gemini/J7685-february-waves (9d1a60ff69) with WW2:idea-willowrun --pages 3 first on clean 2027-01-03 day."
+        },
+        {
+          "at": "2027-01-02T08:25Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-03T08:05:00Z"
         }
       ],
-      "remaining_action": "Wait for 2027-01-03T08:00Z Pacific quota reset, then run WW2:idea-willowrun (--pages 3), idea-fw190 (--pages 5), idea-mig15 (--pages 5)",
+      "remaining_action": "Verify 2027-01-03 Pacific quota reset, then resume origin/gemini/J7685-february-waves for willowrun (--pages 3), fw190 (--pages 5), mig15 (--pages 5)",
       "kind": "facts",
       "plain": "Finishes the recent popular-video counts after the ball turret launch check",
       "progress": {
@@ -338781,6 +338791,11 @@
           "Update PR/tests or record Pacific quota wait"
         ],
         "note": "Part 1 pushed on gemini/J7685-february-waves (9d1a60ff69): WW2:idea-p40 --pages 5 complete (wave/rivals/gap complete; 7 "
+      },
+      "hold": {
+        "type": "credits",
+        "condition": "Pacific day 2027-01-02 topic_wave quota is 1,621/3,000 (1,379 left after J7253 506 + WW2:idea-p40 --pages 5 1,114 + 1-unit videos.list description check). Remaining 3 subjects need >1,379 preflight (WW2:idea-willowrun --pages 3 = 2,552; WW2:idea-fw190 --pages 5 = 2,144; WW2:idea-mig15 --pages 5 = 2,144). Verify Pacific quota reset after 2027-01-03T08:00:00Z via topic_wave.py --quota, then resume origin/gemini/J7685-february-waves (9d1a60ff69) with WW2:idea-willowrun --pages 3 first on clean 2027-01-03 day.",
+        "check_at": "2027-01-03T08:05:00Z"
       }
     },
     {
