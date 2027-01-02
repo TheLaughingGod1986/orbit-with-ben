@@ -114,7 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7767 | mini | blocked | gemini | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
 | J7804 | mini | open (after J7802) | – | – | 034 picture · assembly · WW2 034 TBF Avenger: archive film and photographs for the locked script |  |
 | J7807 | mini | blocked | gemini | – | 035 vo · vo · WW2 035 USS Texas: narration in Ben's voice from the locked script |  |
-| J7808 | mini | open (after J7806) | – | – | 035 picture · assembly · WW2 035 USS Texas: archive film and photographs for the locked script |  |
+| J7808 | mini | claimed | claudecode | 2027-01-02T06:22Z | 035 picture · assembly · WW2 035 USS Texas: archive film and photographs for the locked script |  |
 | J7811 | mini | blocked | gemini | – | 036 vo · vo · WW2 036 C-47: narration in Ben's voice from the locked script |  |
 | J7812 | mini | open (after J7810) | – | – | 036 picture · assembly · WW2 036 C-47: archive film and photographs for the locked script |  |
 | J7822 | mini | blocked | gemini | – | 034 vo · vo · WW2 034 TBF Avenger: record the one subscribe line on its own and join it in |  |
