@@ -348272,13 +348272,13 @@
       "stage": "picture",
       "after": "J7802",
       "eta_min": 150,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T05:42Z",
-      "eta": "2027-01-02T08:12Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T00:52Z",
-      "result": "",
+      "result": "Completed timed gathering handoff under Claude 04:41 amendment: WW2 PR 915, ba7045fb. 71 paragraphs/783.92s; 411.830s photo candidates (52.53%), 328.522s explicit gaps, five drawing requests and ten contextual spares. All 59 originals hash/size verified; seven probes clean. J7835 owns independent picture review and exact fixes; no cut or picture PASS.",
       "history": [
         {
           "at": "2027-01-02T00:52Z",
@@ -348469,6 +348469,11 @@
           "at": "2027-01-02T05:47Z",
           "by": "codex",
           "what": "step 4 of 4 done: Published ba7045fb to PR 915. All 59 originals match NAS hashes and sizes; seven probes pass. Final handoff and 44-gap CSV copied to NAS with matching hashes. Gathering handoff complete under 04:41 amendment; no cut, film-stage PASS or accepted archive share."
+        },
+        {
+          "at": "2027-01-02T05:47Z",
+          "by": "codex",
+          "what": "done: Completed timed gathering handoff under Claude 04:41 amendment: WW2 PR 915, ba7045fb. 71 paragraphs/783.92s; 411.830s photo candidates (52.53%), 328.522s explicit gaps, five drawing requests and ten contextual spares. All 59 originals hash/size verified; seven probes clean. J7835 owns independent picture review and exact fixes; no cut or picture PASS."
         }
       ],
       "remaining_action": "J7835 independently reviews PR 915 and names exact picture fixes",
@@ -348491,7 +348496,8 @@
       },
       "taskKeys": [
         "WW2:034"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/915"
     },
     {
       "id": "J7805",
