@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7836 | mini | claimed | gemini | 2027-01-02T07:17Z | 035 picture · for gemini · review · WW2 035 USS Texas: picture review |  |
 | J7837 | mini | open (after J7835) | – | – | 034 edit · assembly · WW2 034 TBF Avenger: first cut on the passed narration |  |
 | J7838 | mini | open (after J7837) | – | – | 034 edit · qa · WW2 034 TBF Avenger: independent check and film score of the first cut |  |
-| J7839 | mini | open (after J7833) | – | – | 036 edit · assembly · WW2 036 C-47: first cut on the passed narration |  |
+| J7839 | mini | claimed | claudecode | 2027-01-02T08:36Z | 036 edit · assembly · WW2 036 C-47: first cut on the passed narration |  |
 | J7840 | mini | open (after J7839) | – | – | 036 edit · qa · WW2 036 C-47: independent check and film score of the first cut |  |
 | J7841 | mini | open (after J7836) | – | – | 035 edit · assembly · WW2 035 USS Texas: first cut on the passed narration |  |
 | J7842 | mini | open (after J7841) | – | – | 035 edit · qa · WW2 035 USS Texas: independent check and film score of the first cut |  |
