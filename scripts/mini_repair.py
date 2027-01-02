@@ -83,6 +83,17 @@ def free_mb(path: pathlib.Path = HOME) -> int:
     return shutil.disk_usage(str(path)).free // (1024 * 1024)
 
 
+def miniwork_report() -> str:
+    path = pathlib.Path("/Volumes/MiniWork")
+    try:
+        if not path.is_mount():
+            return "MiniWork: not mounted; free space unavailable"
+        mb = free_mb(path)
+    except OSError:
+        return "MiniWork: free space unavailable"
+    return f"MiniWork: {mb:,} MB free" + ("; WARNING under 20 GB" if mb < 20 * 1024 else "")
+
+
 def run(cmd: list, cwd=None, timeout: int = 600) -> subprocess.CompletedProcess:
     try:
         return subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=timeout)
@@ -650,7 +661,7 @@ def prune_worktrees(apply: bool, repos, *, include_tmp: bool = True,
 def repair(apply: bool, repos=None, do_caches: bool = True, scan: bool = True,
            do_checkouts: bool = True, queue_path: pathlib.Path | None = None) -> dict:
     today = dt.date.today().isoformat()
-    report = {"before_mb": free_mb(), "caches": [], "sessions": [], "worktrees": [], "checkouts": [], "biggest": []}
+    report = {"miniwork": miniwork_report(), "before_mb": free_mb(), "caches": [], "sessions": [], "worktrees": [], "checkouts": [], "biggest": []}
     if do_caches:
         for name, cmd in cache_steps():
             if apply:
@@ -691,6 +702,7 @@ def main(argv=None) -> int:
         print(json.dumps(rep, indent=1))
         return 0
     print(f"{'Done' if a.apply else 'Dry run'}: {rep['before_mb']:,} MB free before, {rep['after_mb']:,} MB after.")
+    print(rep["miniwork"])
     for k in ("caches", "sessions", "worktrees"):
         for line in rep[k]:
             print(f"  {k[:-1]}: {line}")
