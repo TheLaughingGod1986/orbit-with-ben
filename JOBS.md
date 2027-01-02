@@ -125,7 +125,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
 | J7855 | mini | claimed | claudecode | 2027-01-02T08:56Z | 039 vo · assembly · WW2 039: correct pickup head splice using existing recording |  |
 | J7856 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2027-01-02 |  |
-| J7857 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J7857 | mini | claimed | gemini | 2027-01-02T07:47Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
