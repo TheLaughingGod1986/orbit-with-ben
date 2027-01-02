@@ -348631,9 +348631,14 @@
           "at": "2027-01-02T01:01Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:02Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Check changed lines against sources and mark the script",
+      "remaining_action": "Reading v03 diff, SOURCES.md, and prior checks",
       "due": "2027-01-05T12:00:00Z",
       "kind": "facts",
       "plain": "Checks the facts and marks the rewritten script about the M18 Hellcat crew",
@@ -348641,12 +348646,17 @@
         "claudecode"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-02T01:01Z",
+        "step": 1,
+        "of": 5,
+        "at": "2027-01-02T01:02Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read v03 diff and sources",
+          "Verify every changed line and quote against source pages",
+          "Write next narration version and claims report",
+          "Mark script and run checks",
+          "Open PR and park for Chief"
+        ]
       }
     },
     {
