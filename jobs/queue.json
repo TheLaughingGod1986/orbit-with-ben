@@ -348743,9 +348743,14 @@
           "at": "2027-01-02T01:04Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:04Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Rewrite the script exactly as the ruling says",
+      "remaining_action": "Reading NARRATION_v04, SCRIPT, SOURCES, FORMULA and 038 history",
       "due": "2027-01-06T12:00:00Z",
       "kind": "script",
       "plain": "Rewrites the script about the B-17 tail gunners",
@@ -348762,12 +348767,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2027-01-02T01:04Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read v04 script and sources",
+          "Write v05 script and update project files",
+          "Verify sources, rules and word count",
+          "Push PR and report"
+        ]
       }
     },
     {
