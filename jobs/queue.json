@@ -349322,10 +349322,10 @@
       "stage": "script",
       "after": "J7818",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook",
+      "since": "2027-01-02T01:50Z",
+      "eta": "2027-01-02T02:35Z",
       "created_by": "claude",
       "created_at": "2027-01-02T00:52Z",
       "result": "",
@@ -349334,6 +349334,11 @@
           "at": "2027-01-02T00:52Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2027-01-02T01:50Z",
+          "by": "macbook",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Check changed lines against sources and mark the script",
@@ -349342,7 +349347,15 @@
       "plain": "Checks the facts and marks the rewritten script about the men who boarded a sinking U-boat",
       "excluded_agents": [
         "claudecode"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T01:50Z",
+        "by": "macbook",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7820",
