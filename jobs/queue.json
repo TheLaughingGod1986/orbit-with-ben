@@ -345244,18 +345244,23 @@
           "at": "2027-01-02T01:02Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Located v02/v03 on NAS; confirmed ww2 #856 & #876 merged and OWB PR #2524 open"
+        },
+        {
+          "at": "2027-01-02T01:03Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: All checks PASS on v03 (eafac44f): p044 & p086 frames clean, 23907/23914 video packets + 100% audio/subtitle packets identical to v02, decode clean, -15.5 LUFS / -1.5 dBTP, 218/218 captions match"
         }
       ],
-      "remaining_action": "Verifying repaired frames at 4:16 and 9:13, v02 parity, loudness, decode, and captions",
+      "remaining_action": "Updating PR #2524 film score for v03, staging cut in WW2 UAT, and setting Ben watch awaits",
       "due": "2027-01-02T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the repaired P-40 film and sends it to Ben to watch",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2027-01-02T01:02Z",
+        "at": "2027-01-02T01:03Z",
         "by": "gemini",
         "plan": [
           "Locate v02/v03 and inspect PRs #856 & #2524",
@@ -345263,7 +345268,7 @@
           "Update PR #2524 scorecard and set Ben watch awaits",
           "Post report and park for Chief merge"
         ],
-        "note": "Located v02/v03 on NAS; confirmed ww2 #856 & #876 merged and OWB PR #2524 open"
+        "note": "All checks PASS on v03 (eafac44f): p044 & p086 frames clean, 23907/23914 video packets + 100% audio/subtitle packets ide"
       },
       "taskKeys": [
         "WW2:033"
