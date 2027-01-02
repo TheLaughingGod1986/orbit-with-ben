@@ -350040,9 +350040,14 @@
           "at": "2027-01-02T03:28Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: unified WW2 034 TBF Avenger NARRATION_v06 VO ruling (ww2 PR #912 head 59018605, OWB sanitized ledger PR #2545 head 645bbb210b; J7803 v05 base preserved + J7822 subscribe take 160 chars / 70 settled cr / 9.92 s / 100.0% Scribe & faster-whisper small.en, spliced in silence at 173.600 s with 0.84 s gaps each side -> v02 783.92 s, -20.18 LUFS / -3.96 dBTP, Scribe 97.42% / Whisper 96.83%, zero clipped words, 22 NAS files SHA-256 verified; tool-only, no listening or VO PASS claimed)"
+        },
+        {
+          "at": "2027-01-02T03:41Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T05:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief ruling on WW2 034 NARRATION_v06 VO (WW2 PR #912, OWB ledger PR #2545)",
+      "remaining_action": "Complete J7828 saved-media verification and record final tool-only VO ruling",
       "due": "2027-01-04T18:00:00Z",
       "kind": "vo",
       "plain": "Records one extra sentence for the Midway torpedo plane film",
@@ -350063,7 +350068,12 @@
       },
       "taskKeys": [
         "WW2:034"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief review: documentary splice checks accepted; final VO acceptance and PR merges require J7828 independent saved-media verification. NAS read probe stalled; no independent hash claim. No rerecording.",
+        "check_at": "2027-01-02T05:00:00Z"
+      }
     },
     {
       "id": "J7823",
