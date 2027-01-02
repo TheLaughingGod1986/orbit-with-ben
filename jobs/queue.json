@@ -354845,17 +354845,22 @@
           "at": "2027-01-02T10:15Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-02T10:16Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Confirmed FOH Studio channel UCu94mInMFosxu3W0H6jlI6Q on port 9222, inventoried used tracks, verified audio_input"
         }
       ],
-      "remaining_action": "Inspecting existing music logs and opening Field Order History Studio Audio Library on port 9222",
+      "remaining_action": "Filtering FOH Studio Audio Library for unused no-attribution ambient/calm/dark tracks and downloading candidates",
       "due": "2027-01-02T20:00:00Z",
       "kind": "studio",
       "plain": "Finds five pieces of free music for the next films",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-02T10:15Z",
+        "at": "2027-01-02T10:16Z",
         "by": "gemini",
         "plan": [
           "Check used tracks and Studio Audio Library",
@@ -354863,7 +354868,8 @@
           "Run blind audition with two controls",
           "Save five tracks to NAS and log metadata",
           "Assign tracks to films and open ww2 PR"
-        ]
+        ],
+        "note": "Confirmed FOH Studio channel UCu94mInMFosxu3W0H6jlI6Q on port 9222, inventoried used tracks, verified audio_input"
       },
       "taskKeys": [
         "WW2:034",
