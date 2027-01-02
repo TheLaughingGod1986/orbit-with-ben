@@ -119,7 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7811 | mini | open (after J7810) | – | – | 036 vo · vo · WW2 036 C-47: narration in Ben's voice from the locked script |  |
 | J7812 | mini | open (after J7810) | – | – | 036 picture · assembly · WW2 036 C-47: archive film and photographs for the locked script |  |
 | J7813 | mini | claimed | gemini | 2027-01-02T02:35Z | 036 thumbs · thumb · WW2 036 C-47: three thumbnails for the locked title |  |
-| J7819 | mini | claimed | macbook | 2027-01-02T02:35Z | 039 script · facts · WW2 039 U-505: facts check of changed lines and script mark |  |
+| J7819 | mini | blocked | macbook | – | 039 script · facts · WW2 039 U-505: facts check of changed lines and script mark |  |
 | J7822 | mini | open (after J7803) | – | – | 034 vo · vo · WW2 034 TBF Avenger: record the one subscribe line on its own and join it in |  |
 | J7824 | mini | open | – | – | thumb · Field Order History channel page: three banner designs that match the promise and the days |  |
 | J7825 | mini | open (after J7824) | – | – | studio · Field Order History channel page: set the chosen banner and the About text |  |
