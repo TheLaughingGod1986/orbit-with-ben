@@ -351528,9 +351528,14 @@
           "at": "2027-01-02T06:27Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T06:28Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check every picture against its line; KEEP or exact fixes",
+      "remaining_action": "Reading locked script, allocation, provenance, and locating PR #921",
       "due": "2027-01-08T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -351541,12 +351546,20 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T06:27Z",
+        "of": 5,
+        "at": "2027-01-02T06:28Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read script, allocation, and provenance",
+          "Verify every archive rights row and subject/date accuracy",
+          "Inspect every crop at full size",
+          "Verify chosen film sections against actual films",
+          "Write KEEP/FIX review in ww2 PR and finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:035"
+      ]
     },
     {
       "id": "J7837",
