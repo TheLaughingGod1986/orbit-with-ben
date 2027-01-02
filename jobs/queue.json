@@ -345254,6 +345254,11 @@
           "at": "2027-01-02T01:07Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Updated OWB PR #2524 (adeee18608, CLEAN/MERGEABLE, 88 tests PASS) and staged v03 (eafac44f) to iCloud WW2 UAT"
+        },
+        {
+          "at": "2027-01-02T01:07Z",
+          "by": "gemini",
+          "what": "waits on Ben: Watch P-40 Warhawk cut v03 (15:57, 10/10 ready — first look and loudness both pass; both diagram masks at 4:16 and 9:13 repaired, Spanish Moss acoustic bed, Charles Hall cockpit quotes, exact SHA-256 eafac44f). OK means the Chief prepares the upload for Sat 23 Jan 17:00 London if its market check is green. (by 2027-01-10 20:00 London)"
         }
       ],
       "remaining_action": "Registering Ben's watch card, posting report, and parking J7767 for Chief merge",
@@ -345277,7 +345282,17 @@
       },
       "taskKeys": [
         "WW2:033"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch P-40 Warhawk cut v03 (15:57, 10/10 ready — first look and loudness both pass; both diagram masks at 4:16 and 9:13 repaired, Spanish Moss acoustic bed, Charles Hall cockpit quotes, exact SHA-256 eafac44f). OK means the Chief prepares the upload for Sat 23 Jan 17:00 London if its market check is green.",
+        "file": "WW2 UAT/033_P-40-Desert-Fighter/p40_first_cut_v03.mp4",
+        "version": "v03",
+        "due": "2027-01-10T20:00Z",
+        "airs": "2027-01-23T17:00Z",
+        "ifNot": "Film stays held; Sat 23 Jan 17:00 slot stays open or goes to the next ready film.",
+        "card": "WW2:033",
+        "type": "long"
+      }
     },
     {
       "id": "J7768",
