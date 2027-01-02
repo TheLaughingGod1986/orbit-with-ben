@@ -120,7 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7811 | mini | open (after J7810) | – | – | 036 vo · vo · WW2 036 C-47: narration in Ben's voice from the locked script |  |
 | J7812 | mini | open (after J7810) | – | – | 036 picture · assembly · WW2 036 C-47: archive film and photographs for the locked script |  |
 | J7813 | mini | open | – | – | 036 thumbs · thumb · WW2 036 C-47: three thumbnails for the locked title |  |
-| J7817 | mini | open (after J7816) | – | – | 038 script · facts · WW2 038 B-17 tail gunner: facts check of changed lines and script mark |  |
+| J7817 | mini | claimed | macbook-2 | 2027-01-02T02:15Z | 038 script · facts · WW2 038 B-17 tail gunner: facts check of changed lines and script mark |  |
 | J7818 | mini | open | – | – | 039 script · script · WW2 039 U-505: script v06, one short flashback |  |
 | J7819 | mini | open (after J7818) | – | – | 039 script · facts · WW2 039 U-505: facts check of changed lines and script mark |  |
 | J7821 | mini | open (after J7820) | – | – | 040 script · for gemini · review · WW2 040 B-26: first score and script mark |  |
