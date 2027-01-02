@@ -352048,17 +352048,22 @@
           "at": "2027-01-02T08:50Z",
           "by": "gemini",
           "what": "step 6 of 8 done: Step 6 done: detached render tmux J7839-render exited 0; c47_picture_v01.mp4 (525 MB, 19549 frames, sha256 a059ffe3...) verified on NAS"
+        },
+        {
+          "at": "2027-01-02T08:55Z",
+          "by": "gemini",
+          "what": "step 7 of 8 done: Step 7 done: label_check PASS (108 edit list, 142 pieces), REPEAT_HOLD_picture_v01 PASS (max static hold 11.32 s, min repeat gap 74.68 s, 89.01% archive, first 60 s 100% archive, 0 last-20 s or QR labels), QR_DECODE_picture_v01 PASS (9/9 frames); CHAPTERS_v01.json built (8 chapters)"
         }
       ],
-      "remaining_action": "Run rendered-video checks (QR decode, decode/duration, holds, repeats, labels), select unused Audio Library bed, mix VO+SFX+music, deliver master + .sha256 to NAS, open ww2 PR",
+      "remaining_action": "Mix unused Audio Library bed (The Blue Pearl) under VO, mux captions, run sfx_kit.py mix and post-mix QR/decode checks, deliver master + .sha256 to NAS, open ww2 PR",
       "due": "2027-01-10T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the C-47 film",
       "mini_only": true,
       "progress": {
-        "step": 6,
+        "step": 7,
         "of": 8,
-        "at": "2027-01-02T08:50Z",
+        "at": "2027-01-02T08:55Z",
         "by": "gemini",
         "plan": [
           "Picture-review fixes",
@@ -352070,7 +352075,7 @@
           "Checks (labels, sfx, decode, holds, QR)",
           "Music mix, NAS master + ww2 PR"
         ],
-        "note": "Step 6 done: detached render tmux J7839-render exited 0; c47_picture_v01.mp4 (525 MB, 19549 frames, sha256 a059ffe3...) "
+        "note": "Step 7 done: label_check PASS (108 edit list, 142 pieces), REPEAT_HOLD_picture_v01 PASS (max static hold 11.32 s, min re"
       },
       "taskKeys": [
         "WW2:036"
