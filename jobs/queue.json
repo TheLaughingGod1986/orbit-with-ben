@@ -351438,9 +351438,14 @@
           "at": "2027-01-02T05:51Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Audited all 100 timed slots, 44 gaps, 5 diagrams, provenance, and script constraints; found P53 missing from ARCHIVE_PROVENANCE, D4 next to GAP, D1 8.04s inside first 60s, P03 unsplit crop ref, P22 on 'seventy holes' quote, P69/P70 bookend GAP, zero per-slot labels/crop paths"
+        },
+        {
+          "at": "2027-01-02T05:53Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Inspected all 10 crops at full size and all 20 uncropped allocated masters; caught P25 front view (no tail wheel/tunnel gun visible), P28 portrait wheels-down 1943 on opening attack run, P38 Wildcat on Avenger landing-gear and cockpit lines, P03a/b severed sleeves, P30 corner notch + clipped tire, P39 clipped sailor, P51 white borders, P17 bottom artifact, P12 uncropped portrait"
         }
       ],
-      "remaining_action": "Inspect all 10 full-size crops and allocated full-frame masters by eye",
+      "remaining_action": "Inspect candidate replacement masters and verify film reels F1-F7 plus extra reels against the films themselves",
       "due": "2027-01-06T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -351450,9 +351455,9 @@
         "claudecode"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2027-01-02T05:51Z",
+        "at": "2027-01-02T05:53Z",
         "by": "gemini",
         "plan": [
           "Read handoff, script, provenance, and allocation",
@@ -351461,7 +351466,7 @@
           "Verify chosen film reels and sections",
           "Write review to PR 915 and report"
         ],
-        "note": "Audited all 100 timed slots, 44 gaps, 5 diagrams, provenance, and script constraints; found P53 missing from ARCHIVE_PRO"
+        "note": "Inspected all 10 crops at full size and all 20 uncropped allocated masters; caught P25 front view (no tail wheel/tunnel "
       },
       "taskKeys": [
         "WW2:034"
