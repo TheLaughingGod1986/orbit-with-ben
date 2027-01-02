@@ -126,7 +126,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7876 | mini | open (after J7875) | – | – | 039 edit · assembly · WW2 039 U-505: first cut on the passed narration |  |
 | J7877 | mini | open (after J7876) | – | – | 039 edit · qa · WW2 039 U-505: independent check and film score of the first cut |  |
 | J7878 | mini | open | – | – | for claudecode · assembly · Publish J7869 via Claude Code after privacy review (aaa81a8eeb) |  |
-| J7879 | mini | claimed | claudecode | 2027-01-02T11:44Z | assembly · Mini work drive (MiniWork): about 2 GB free, clear finished build files today |  |
+| J7879 | mini | open | – | – | assembly · Mini work drive (MiniWork): about 2 GB free, clear finished build files today |  |
 | J7881 | mini | open | – | – | for claudecode · assembly · Publish J7868 via Claude Code after privacy review (9f20bf7044) |  |
 
 Recently finished:

@@ -355298,10 +355298,10 @@
       "stage": "",
       "after": "",
       "eta_min": 75,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2027-01-02T10:29Z",
-      "eta": "2027-01-02T11:44Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T10:26Z",
       "result": "",
@@ -355330,6 +355330,11 @@
           "at": "2027-01-02T10:38Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: MiniWork 1,747 -> 94,098 MB free. 216 worktrees removed; PID 14174 TERMed once (stuck re-hashing j7443). Step 5 is running in tmux J7879-nas (log ~/_desk/logs/J7879-nas.log, exit code in .done). PR #2557 open for Chief."
+        },
+        {
+          "at": "2027-01-02T10:38Z",
+          "by": "claudecode",
+          "what": "released: Released at a clean point. MiniWork 1.7 -> 94 GB free (216 done/clean/pushed worktrees removed). nas_offload 14174 stopped once with TERM. Step 5 (J6977/J7459-from-*, 15 GB) is running detached in tmux J7879-nas: read ~/_desk/logs/J7879-nas.done + log, and ~/_desk/J7879cc/move5.json. Steps 3-4 not done: they need a NAS SHA check first (masters kept). Top-30 list: ~/_desk/J7879cc/top30.txt. mini_repair warning PR #2557 parked for Chief."
         }
       ],
       "remaining_action": "Steps 3-4 (NAS-checked leftovers and archive downloads) and finishing the step 5 NAS copy",
