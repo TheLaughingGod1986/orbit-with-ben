@@ -123,7 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7879 | mini | open | – | – | assembly · Mini work drive (MiniWork): about 2 GB free, clear finished build files today |  |
 | J7883 | mini | open | – | – | for claudecode · assembly · Publish J7840 via Claude Code after privacy review (696c826bd5) |  |
 | J7884 | mini | open (after J7878) | – | – | assembly · Mini: resolve remaining disk pressure and verify offload progress |  |
-| J7885 | mini | open | – | – | 035 edit · assembly · WW2 035: repair quote timing records and assess one redundant passage |  |
+| J7885 | mini | claimed | claudecode | 2027-01-02T13:40Z | 035 edit · assembly · WW2 035: repair quote timing records and assess one redundant passage |  |
 | J7886 | mini | open (after J7885) | – | – | 035 edit · qa · WW2 035: independently review J7885 repair and pacing decision |  |
 | J7887 | mini | claimed | macbook-2 | 2027-01-02T13:39Z | review · Verify condition for J7868 |  |
 
