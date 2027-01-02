@@ -351910,13 +351910,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T05:59Z",
-      "eta": "2027-01-02T06:44Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
-      "result": "",
+      "result": "Chief codex KEEP / VO PASS for production on exact v02 WAV SHA 1110d68aa8b59341bbd21c470b7a7d849aa49fdb5f5e0bc1e128f522406e706d; tool-only, no listening claimed. Independent checks: 81 NAS hashes, exact locked text/wrapper, clean decode, -19.5 LUFS/-3.3 dBTP. Residual ASR ambiguities documented for final watch. WW2 PRs 918 and 923 and OWB PR 2549 merged. Follow-up J7845 depends on J7844 and uses v02 offsets; v01 SRT is evidence only. Ruling: ww2 jobs/reviews/J7844/REVIEW.md. No external wait; Ben listens at finished-film watch.",
       "history": [
         {
           "at": "2027-01-02T04:48Z",
@@ -351977,6 +351977,11 @@
           "at": "2027-01-02T05:59Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T05:59Z",
+          "by": "codex",
+          "what": "done: Chief codex KEEP / VO PASS for production on exact v02 WAV SHA 1110d68aa8b59341bbd21c470b7a7d849aa49fdb5f5e0bc1e128f522406e706d; tool-only, no listening claimed. Independent checks: 81 NAS hashes, exact locked text/wrapper, clean decode, -19.5 LUFS/-3.3 dBTP. Residual ASR ambiguities documented for final watch. WW2 PRs 918 and 923 and OWB PR 2549 merged. Follow-up J7845 depends on J7844 and uses v02 offsets; v01 SRT is evidence only. Ruling: ww2 jobs/reviews/J7844/REVIEW.md. No external wait; Ben listens at finished-film watch."
         }
       ],
       "remaining_action": "Parked for Chief (codex) VO ruling on m18_hellcat_vo_v02",
@@ -351994,7 +351999,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/923"
     },
     {
       "id": "J7845",
