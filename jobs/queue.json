@@ -355231,9 +355231,14 @@
           "at": "2027-01-02T11:00Z",
           "by": "claudecode",
           "what": "step 0 of 6 done: Claimed; reading J7872 FIX list and the 034 cut kit"
+        },
+        {
+          "at": "2027-01-02T11:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: J7872 swaps applied (branch claudecode/J7873-037-first-cut, draft v03). Opening 0-136 s cannot meet the 60 s rule with the 6 kept M18 stills; found a new genuine M18 clip in spare reel CB-22 at 145-153 s (Brest, Sep 1944) and adding F01 73-81.5 s; solver running"
         }
       ],
-      "remaining_action": "Patching the picture allocation with the J7872 review fixes",
+      "remaining_action": "Re-sequencing M18 stills so no picture repeats within 60 s after the review swaps",
       "due": "2027-01-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the M18 Hellcat film",
@@ -355241,7 +355246,7 @@
       "progress": {
         "step": 0,
         "of": 6,
-        "at": "2027-01-02T11:00Z",
+        "at": "2027-01-02T11:06Z",
         "by": "claudecode",
         "plan": [
           "Patch allocation for review fixes",
@@ -355251,7 +355256,7 @@
           "Checks (label, mix, decode, hold, repeat)",
           "NAS master + ww2 PR"
         ],
-        "note": "Claimed; reading J7872 FIX list and the 034 cut kit"
+        "note": "J7872 swaps applied (branch claudecode/J7873-037-first-cut, draft v03). Opening 0-136 s cannot meet the 60 s rule with t"
       },
       "taskKeys": [
         "WW2:037"
