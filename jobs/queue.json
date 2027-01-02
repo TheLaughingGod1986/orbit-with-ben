@@ -350999,21 +350999,34 @@
           "at": "2027-01-02T04:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T04:21Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: J7827 blocked (not cancelled); branch local only, no PR; diff clean except 7 /Users home paths"
         }
       ],
-      "remaining_action": "Privacy-review and publish J7827's commit, then park the PR for merge",
+      "remaining_action": "Strip /Users home paths, push branch, open PR",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@1bdd687331",
       "mini_only": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2027-01-02T04:21Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Privacy review diff",
+          "Strip home paths",
+          "Push + open PR",
+          "Park for Chief"
+        ],
+        "note": "J7827 blocked (not cancelled); branch local only, no PR; diff clean except 7 /Users home paths"
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     },
     {
       "id": "J7833",
