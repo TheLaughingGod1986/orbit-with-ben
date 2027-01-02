@@ -338749,18 +338749,28 @@
           "at": "2027-01-02T08:19Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T08:21Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Confirmed J7253 done (506/3000 units used on Pacific day 2027-01-02, 2494 remaining); reviewed configs checked for WW2:idea-fw190, idea-p40, idea-mig15, idea-willowrun; Film 007 excluded"
         }
       ],
-      "remaining_action": "After the launch check, complete the four subject searches within the daily allowance",
+      "remaining_action": "Run paginated topic_wave reads within remaining 2027-01-02 quota (2494/3000 left)",
       "kind": "facts",
       "plain": "Finishes the recent popular-video counts after the ball turret launch check",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T08:19Z",
+        "of": 4,
+        "at": "2027-01-02T08:21Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify J7253 completion, configs and quota",
+          "Run paginated topic_wave reads within 3000-unit guard",
+          "Audit counted/excluded IDs and descriptions",
+          "Update PR/tests or record Pacific quota wait"
+        ],
+        "note": "Confirmed J7253 done (506/3000 units used on Pacific day 2027-01-02, 2494 remaining); reviewed configs checked for WW2:i"
       }
     },
     {
