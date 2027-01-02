@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7735 | cloud | open | – | – | review · Field Order History: second February subject search (seven films, 13 to 27 February) |  |
 | J7736 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J7767 | mini | open (after J7702) | – | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
-| J7802 | mini | open | – | – | 034 script · facts · WW2 034 TBF Avenger: check the changed lines, then release the script to be recorded |  |
+| J7802 | mini | claimed | gemini | 2027-01-02T01:23Z | 034 script · facts · WW2 034 TBF Avenger: check the changed lines, then release the script to be recorded |  |
 | J7803 | mini | open (after J7802) | – | – | 034 vo · vo · WW2 034 TBF Avenger: narration in Ben's voice from the locked script |  |
 | J7804 | mini | open (after J7802) | – | – | 034 picture · assembly · WW2 034 TBF Avenger: archive film and photographs for the locked script |  |
 | J7805 | mini | open | – | – | 034 thumbs · thumb · WW2 034 TBF Avenger: three thumbnails for the locked title |  |
