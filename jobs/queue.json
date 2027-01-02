@@ -354376,13 +354376,25 @@
           "at": "2027-01-02T09:19Z",
           "by": "codex",
           "what": "reopened: Chief review: PR 2555 merged by role-identity safe_merge at f50a40f03efabeb90561a408a020f61498bf56df. Exact reviewed head 6ea38a6140; privacy clean, 34 local tests passed. No-CI exception applies only to data-only paths excluded by workflows. Existing FIX decision upheld. Claim to record picture-correction and independent-QA follow-up; no film PASS."
+        },
+        {
+          "at": "2027-01-02T09:20Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication already merged by elected Chief; route this job to Codex solely to record and close its reviewed publication outcome and dependent correction tasks."
         }
       ],
       "remaining_action": "Privacy-review and publish J7842's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@6ea38a6140",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J7866",
