@@ -121,6 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7825 | mini | blocked | claudecode | – | studio · Field Order History channel page: set the chosen banner and the About text |  |
 | J7827 | mini | open (after J7819) | – | – | 039 vo · vo · WW2 039 U-505: record locked v07 and verify the voice take |  |
 | J7828 | mini | open | – | – | 034 vo · chief · J7822: verify saved splice media and finalize narration ruling |  |
+| J7829 | mini | open | – | – | review · Verify condition for J7822 |  |
 
 Recently finished:
 
