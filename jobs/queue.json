@@ -1,5 +1,5 @@
 {
-  "next_id": 7884,
+  "next_id": 7885,
   "jobs": [
     {
       "id": "J0886",
@@ -355943,6 +355943,36 @@
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@696c826bd5",
+      "mini_only": true
+    },
+    {
+      "id": "J7884",
+      "title": "Mini: resolve remaining disk pressure and verify offload progress",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling from J7878, 2 January 2027: J7869 recovery evidence accepted and PR2558 merged at 7db55e35183310aa383b45b4deb60681db2db618. About 7 GiB recovered, but latest review read is 8,710 MiB internal free; the 20/40 GB target is not met.\nDo one bounded 20-minute disk-pressure follow-up. Read J7869 report/receipt first. Measure internal and MiniWork free space, identify the live nas_offload process and its current source/destination, and compare actual transferred bytes/file sizes over two samples (CPU time alone is not proof of copy progress). Read completion/checksum results and determine whether the serialized external-SSD copy is preventing eligible internal scratch offload. Do not launch a duplicate, kill the active copy, or remove its lock.\nUse only already authorized safe cleanup: mini_repair caches and finished clean pushed/merged worktrees after verifying no unique/ignored data or open handles; scratch offload through nas_offload only when no copy holds its lock. Retain current/previous renders, active work, recent unique agent state, watch files and all NAS contents. No browser restart or profile deletion, database pruning, spend or live-video change. Record before/after and preserved items. If a path or script causes internal growth, demonstrate the writer and propose a small fix in a PR; do not speculate.\nIf the existing copy is still genuinely progressing and prevents work, record its process, path category and byte/time evidence with a typed dependency hold and a concrete UTC recheck within two hours. If stalled or capacity exhausted, return an exact recovery proposal to the elected Chief in the same run; no repeated generic six-hour retry. Keep report public-safe. New scratch stays on MiniWork only if capacity permits; never start a large internal render under the retained J7869 restriction.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J7878",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T11:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T11:25Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Measure real offload progress and recover eligible internal space",
+      "kind": "assembly",
+      "plain": "Checks the slow archive copy and safely frees more working space",
       "mini_only": true
     }
   ],
