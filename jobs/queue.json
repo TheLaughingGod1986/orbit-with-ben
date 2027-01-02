@@ -350013,13 +350013,13 @@
       "stage": "vo",
       "after": "J7803",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2027-01-02T03:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T01:09Z",
-      "result": "parked for Chief: unified WW2 034 TBF Avenger NARRATION_v06 VO ruling (ww2 PR #912 head 59018605, OWB sanitized ledger PR #2545 head 645bbb210b; J7803 v05 base preserved + J7822 subscribe take 160 chars / 70 settled cr / 9.92 s / 100.0% Scribe & faster-whisper small.en, spliced in silence at 173.600 s with 0.84 s gaps each side -> v02 783.92 s, -20.18 LUFS / -3.96 dBTP, Scribe 97.42% / Whisper 96.83%, zero clipped words, 22 NAS files SHA-256 verified; tool-only, no listening or VO PASS claimed)",
+      "result": "",
       "history": [
         {
           "at": "2027-01-02T01:09Z",
@@ -350085,6 +350085,11 @@
           "at": "2027-01-02T03:45Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2027-01-02T05:00:00Z"
+        },
+        {
+          "at": "2027-01-02T03:55Z",
+          "by": "codex",
+          "what": "reopened: J7828 verified hold satisfied: 22/22 NAS hashes, base hash and retained PCM, exact v06 lock and all shifted timings verified. Tool-only VO PASS and status done merged in WW2 913; WW2 912 and OWB 2545 merged. Reopen solely for administrative completion, no new recording."
         }
       ],
       "remaining_action": "J7828: finish lock/timing validation, final tool-only ruling, safe merges (WW2 PR #912, OWB PR #2545) and 034 status update",
@@ -350092,31 +350097,9 @@
       "kind": "vo",
       "plain": "Records one extra sentence for the Midway torpedo plane film",
       "mini_only": true,
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2027-01-02T03:28Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect base VO & dry-run subscribe take",
-          "Record subscribe line via vo_take.py",
-          "Splice into base VO in silence & shift timings",
-          "Run decode, loudness, boundary & dual-ASR checks",
-          "Copy to NAS, open ww2 PR & park for Chief"
-        ],
-        "note": "22 NAS files SHA-256 verified under J7822_v02; WW2 PR #912 (59018605) & OWB sanitized ledger PR #2545 (645bbb210b) opene"
-      },
       "taskKeys": [
         "WW2:034"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Dependency J7828 (kind=chief) is still open/unclaimed: elected Chief must finish exact v06 lock/shifted-timing validation, record final tool-only VO ruling, safely merge WW2 PR #912 (59018605, OPEN/CLEAN) and OWB PR #2545 (645bbb21, OPEN), update ww2 034 status.json (vo=review), and close J7822. Prior independent NAS 22-file hash & PCM verification (#8298055343) and LOCK.md v06 hash (c6e12a40) remain intact.",
-        "check_at": "2027-01-02T05:00:00Z",
-        "last_recheck": "J7829",
-        "checked_at": "2027-01-02T03:45:43+00:00",
-        "checked_by": "gemini"
-      }
+      ]
     },
     {
       "id": "J7823",
