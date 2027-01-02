@@ -132,6 +132,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7848 | mini | open | – | – | 039 thumbs · thumb · WW2 039 U-505: three thumbnails for the locked title |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
+| J7851 | any | open | – | – | 039 vo · review · WW2 039 U-505: independently check the repaired one-sentence take |  |
 
 Recently finished:
 

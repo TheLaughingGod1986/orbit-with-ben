@@ -1,5 +1,5 @@
 {
-  "next_id": 7851,
+  "next_id": 7852,
   "jobs": [
     {
       "id": "J0886",
@@ -351864,6 +351864,35 @@
         "condition": "The Chief has checked its rivals again on 9 January and they are green",
         "check_at": "2027-01-09T09:00:00Z"
       }
+    },
+    {
+      "id": "J7851",
+      "title": "WW2 039 U-505: independently check the repaired one-sentence take",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Independently review J7843’s U-505 single-sentence narration repair; Codex produced it and must not be its independent reviewer. WW2 PR #916 at 9438b47a, branch codex/J7843-u505-pickup in /Users/benjaminoats/_desk/J7843/ww2. Companion sanitized spend: OWB PR #2548 at 095e7887a5.\n\nRead RECORDING_v02.md and all referenced records in 02_Video-Projects/039_U-505-Boarding-Party/02_Voiceover. Locked v08 SHA-256 184a1c187e5ac24d315ec0306d6ebc38427b5ae18e9d25667d640040c5870ba5; only one approved sentence changed. One pickup, 125 characters, 55 settled prepaid credits, original long settings, reserve preserved. Local media in the main WW2 film voice folder; NAS J7843_final_v02 contains verified safety copies.\n\nConfirm exact pickup words in Scribe and independent Whisper, splice identity (all other PCM identical), retained gaps/tails, +1.800s shift, monotonic composed timings, loudness within 1 LU, decode/endpoints and local/NAS hashes. Full standard gate remains raw FAIL (14 ASR flags outside replacement). Prior J7830 disposition plus PCM identity and new GATE_CROPS_v02.json support inherited phonetic/normalization and recognition-context findings; independently assess them, never silently waive a failed gate. No listening claimed. Ben listens during finished-film UAT.\n\nWrite KEEP/FIX with exact remaining issues and hand the ordinary Chief VO acceptance/merge decision to the elected Chief. Update parent J7843 with the review reference. No additional TTS or whole-film recording, no picture release before VO acceptance, no YouTube/social changes. This is immediately ready review work, not a timed hold or a Ben request.\n",
+      "ref": "",
+      "film": "039",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T05:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T05:01Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently verify the v02 pickup, unchanged audio and raw gate findings, then return KEEP or FIX to the Chief",
+      "kind": "review",
+      "plain": "Check the repaired narration and its timing before the voice is accepted"
     }
   ],
   "focus": [
