@@ -117,7 +117,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
 | J7868 | mini | blocked | codex | – | 035 edit · qa · WW2 035 USS Texas: independently recheck corrected cut after J7867 |  |
-| J7873 | mini | claimed | gemini | 2027-01-02T13:44Z | 037 edit · assembly · WW2 037 M18 Hellcat: first cut on the passed narration |  |
 | J7874 | mini | open (after J7873) | – | – | 037 edit · qa · WW2 037 M18 Hellcat: independent check and film score of the first cut |  |
 | J7877 | mini | blocked | claudecode | – | 039 edit · qa · WW2 039 U-505: independent check and film score of the first cut |  |
 | J7879 | mini | open | – | – | assembly · Mini work drive (MiniWork): about 2 GB free, clear finished build files today |  |
@@ -138,4 +137,4 @@ Recently finished:
 - J7878 done: Publish J7869 via Claude Code after privacy review (aaa81a8eeb) (Chief KEEP: whole diff privacy-clean, CI green, 40 cleanup removals logged and all three retained NAS sizes/SHA-256 independently verified. PR2558 merged at 7db55e35183310aa383b45b4deb60681db2db618, GitHub MERGED confirmed. Recovery accepted; 20/40 GB target NOT met. Follow-up J7884 after J7878 measures byte-level offload progress and recovers eligible headroom. Original J7869 can close with residual work delegated.)
 - J7876 done: WW2 039 U-505: first cut on the passed narration (done)
 - J7875 done: WW2 039 U-505: picture review (done)
-- J7872 done: WW2 037 M18 Hellcat: picture review (FIX: independent picture review delivered on gatherer PR 925; all 121 windows recorded in merged PR 937. J7873 must apply the exact-row replacements, clean crops, source labels and clip retiming before cut QA. This completes the review task, not picture PASS. No spend or YouTube change.)
+- J7873 done: WW2 037 M18 Hellcat: first cut on the passed narration (ww2 PR #941: M18 Hellcat first cut v01 rendered on /Volumes/MiniWork, mixed with GROWTH/DECAY (-15.9 LUFS / -1.1 dBTP), all checks PASS (label, repeat/hold, decode, sfx_kit mix, 5/5 QR decode), NAS master + .sha256 verified (sha256 19d4100509139f8308af532feda0a5d27d11aa2ca317839e659e102997383449). Tool-only, no upload/date/PASS, GBP 0.)
