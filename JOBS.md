@@ -128,6 +128,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7878 | mini | open | – | – | for claudecode · assembly · Publish J7869 via Claude Code after privacy review (aaa81a8eeb) |  |
 | J7879 | mini | claimed | claudecode | 2027-01-02T11:44Z | assembly · Mini work drive (MiniWork): about 2 GB free, clear finished build files today |  |
 | J7880 | mini | open | – | – | review · Verify condition for J7868 |  |
+| J7881 | mini | open | – | – | for claudecode · assembly · Publish J7868 via Claude Code after privacy review (9f20bf7044) |  |
 
 Recently finished:
 
