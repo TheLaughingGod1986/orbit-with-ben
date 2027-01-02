@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:028, WW2:022, WW2:019, WW2:026, WW2:024, WW2:025, WW2:032, WW2:031, WW2:033, WW2:034, WW2:035, WW2:036, WW2:037, WW2:038, WW2:039.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7869, J7870, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7588 | mini | blocked | gemini | – | 128 upload · studio · HOS 128: T075 14-day thumbnail test result readback (PZO2oYYhAcE) | J7586 |
 | J7601 | mini | blocked | gemini | – | 013 upload · studio · WW2 013 Ghost Army: 7-day read and I002 post-switch thumbnail comparison (7 Jan) |  |
 | J7685 | mini | blocked | gemini | – | facts · J7540: complete February subject wave coverage after launch check |  |
-| J7703 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J7703 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J7705 | mini | blocked | codex | – | review · J7692 private follow-up: reconcile | J7692 |
 | J7707 | mini | blocked | codex | – | review · J7692 private follow-up: readouts | J7692 |
 | J7708 | mini | blocked | codex | – | review · J7692 private follow-up: brief | J7692 |
@@ -112,24 +112,32 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7736 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J7767 | mini | blocked | gemini | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
 | J7825 | mini | blocked | claudecode | – | studio · Field Order History channel page: set the chosen banner and the About text |  |
-| J7837 | mini | blocked | codex | – | 034 edit · assembly · WW2 034 TBF Avenger: first cut on the passed narration |  |
+| J7837 | mini | open (after J7871) | codex | – | 034 edit · assembly · WW2 034 TBF Avenger: first cut on the passed narration |  |
 | J7838 | mini | open (after J7837) | – | – | 034 edit · qa · WW2 034 TBF Avenger: independent check and film score of the first cut |  |
 | J7840 | mini | open (after J7839) | – | – | 036 edit · for codex · qa · `gpt-6-astra` · WW2 036 C-47: independent check and film score of the first cut |  |
 | J7846 | mini | claimed | claudecode | 2027-01-02T12:43Z | 039 picture · assembly · WW2 039 U-505: archive film and photographs for the locked script |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
-| J7864 | mini | blocked | macbook-2 | – | review · Verify condition for J7703 |  |
-| J7868 | mini | blocked | claudecode | – | 035 edit · qa · WW2 035 USS Texas: independently recheck corrected cut after J7867 |  |
+| J7868 | mini | open (after J7867) | – | – | 035 edit · qa · WW2 035 USS Texas: independently recheck corrected cut after J7867 |  |
+| J7869 | mini | open | – | – | assembly · Mini: under 1 GB free, clear it safely today and find what fills it |  |
+| J7870 | mini | open | – | – | studio · Board: redeploy the site so Ben's taps post to studio thread #2556 |  |
+| J7871 | mini | open | – | – | studio · Field Order History: five unused Audio Library tracks for the next films |  |
+| J7872 | mini | open | – | – | 037 picture · review · WW2 037 M18 Hellcat: picture review |  |
+| J7873 | mini | open (after J7872) | – | – | 037 edit · assembly · WW2 037 M18 Hellcat: first cut on the passed narration |  |
+| J7874 | mini | open (after J7873) | – | – | 037 edit · qa · WW2 037 M18 Hellcat: independent check and film score of the first cut |  |
+| J7875 | mini | open (after J7846) | – | – | 039 picture · review · WW2 039 U-505: picture review |  |
+| J7876 | mini | open (after J7875) | – | – | 039 edit · assembly · WW2 039 U-505: first cut on the passed narration |  |
+| J7877 | mini | open (after J7876) | – | – | 039 edit · qa · WW2 039 U-505: independent check and film score of the first cut |  |
 
 Recently finished:
 
 - J7867 done: WW2 035 USS Texas: correct opening and shell pictures after J7842 (WW2 035 corrected cut first_cut_v02, SHA-256 cf73fcf8c05c4652b85e7eaa434b30b38432352d244d98b68f1594fc4a7c204e, on NAS 07_Edit/J7867/first_cut_v02 and hash-verified. A18 opening (Texas clear at 168px from frame 0, spoken 6.5s); all 5 P01 matte cards now full-bleed shell crop (0,500,930,1023, 2.065x; limitation: whole shell and faces can't both fit 16:9); whole-sentence cut 1:04.36-1:24.04 taken (VO 64.00->85.00 in silence, -21.00 s, 867.8->846.8 s), A22/A23 into S003/S004 to keep repeats >=60s. Checks: decode, captions 189 exactly equal, QR 5/5 plus none before the window, hold/repeat by source, labels 123, first-minute full-bleed, -15.4 LUFS/-1.6 dBTP: all PASS. ww2 PR #934 (stacked on #929), handoff 07_Edit/J7867/HANDOFF.md. Tool-only, no self-score; original v01 kept.)
 - J7866 done: Verify condition for J7842 (Verified J7842 waiting condition NOT YET MET (worker verification; no Chief call, GBP 0, no upload/schedule/live change). Claude Code (J7865) privacy-reviewed and pushed codex/J7842-film-score (head 6ea38a6140) and opened OWB PR #2555, then parked J7865 for Chief merge. PR #2555 remains OPEN (mergedAt null, 0 CI runs recorded) and 6ea38a6140 is not yet on origin/main (WW2:035 row and jobs/reviews/J7842/ absent from origin/main). Kept J7842 blocked via jobs.py wait --type dependency --recheck J7866 (check-at 2027-01-02T11:15:00Z) pending Chief merge of PR #2555 and disposal of J7842's completed FIX return (first-look FAIL at 5.32s, S008 full-bleed FAIL, captions-only mark 7/10; no UAT). Report: https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2283#issuecomment-8303375302)
 - J7865 done: Publish J7842 via Claude Code after privacy review (6ea38a6140) (Chief review complete: owner PR 2555 merged to main as f50a40f03efabeb90561a408a020f61498bf56df from exact head 6ea38a6140, role-identity/privacy checks clean. Full 9-file diff and failed-shot stills reviewed; 34 local tests passed. No-CI exception limited to intentionally excluded data paths. Uphold J7842 FIX: first-look and full-bleed failures, lower independent 7/10 retained; no film PASS or UAT. Follow-up J7867 corrects pictures and assesses pacing without new narration; J7868 independently rechecks after J7867. J7842 publication hold is now satisfied and its completed FIX review can close. No external wait, spend or live changes.)
+- J7864 done: Verify condition for J7703 ((claude, 2 Jan, 09:41 sweep) Condition met and acted on: J7703 is open again.)
 - J7863 done: WW2 039: Chief release verified J7859 hold after J7860 (Completed approved U-505 merges: WW2 930/916, OWB 2548/2552; ruling 2553 already merged. Exact-head CI passed, privacy clean. J7859/J7860/J7843 done; J7846 open, dependency cleared. Shared WW2 checkout repaired and synced. Report thread 8303021979; CI ruling 8302942607. No new recording, credits or YouTube changes.)
 - J7862 done: Publish J7859 WW2 acceptance companion after privacy review (WW2 PR #930 published, head a07acccb (3ac1790b + one commit that makes 3 home paths in STANDARD_VOICE_GATE_v02.json repo-relative); check SUCCESS, mergeable; pr_checks privacy clean on 24 files. Chief: merge #930 (includes #916 ancestry), then #2548/#2552, then close J7843/J7859.)
 - J7861 done: Publish J7859 via Claude Code after privacy review (d9188d93f1) (Chief accepted publication and merged PR 2553 at 8a7e58f7f8f97aed71c34ebc87b5f9381fa55b6c; GitHub MERGED confirmed. Exact-head manual core CI 53271335509 passed, 13 privacy tests passed. J7862 publishes WW2 companion; J7859/J7843 remain held for remaining merges, verification 2027-01-02T08:25:14Z. No new VO ruling or live changes.)
 - J7860 done: Verify condition for J7859 (J7863 implemented the verified condition: J7859 reopened with evidence and now done; WW2 930/916 and OWB 2548/2552/2553 merged. Exact-head required CI passed.)
 - J7859 done: WW2 039: Chief ruling on J7843 v03 pickup after J7858 review (J7863 completed acceptance publication: WW2 930/916 merged aad7e244; OWB 2548 merged 62f7f8b0, 2552 merged acca8ac7, ruling 2553 already merged. Required exact-head CI run 53273186948 SUCCESS; thread 8302942607 records empty PR-rollup handling. Existing v03 ruling remains, tool-only.)
 - J7858 done: WW2 039: independent review of J7855 v03 pickup re-splice (KEEP (tool-only, no listening claimed; non-binding worker recommendation). Parent J7843 review ref: OWB PR #2552 jobs/reviews/J7858/REVIEW.md @ 8fe96f30bd (J7843 hold owned by Chief codex, untouched by worker). Independently verified WW2 PR #916 @ 0bd169ab (v03; v02 superseded): quiet head cut 433.650s (-91.46 dB) & pickup trim 0.030s (-83.52 dB), 1 LSB splice step, zero old onset; exact +1.748s (+83,904 frames) delta; byte-identical prefix/suffix PCM & middle match ex-10ms qsin fades; exact TIMINGS_v03 (parts, closing ask 1048.008-1060.676, 2376 monotonic words); clean decode; Scribe v2 + independent faster-whisper small.en & small 21/21 exact; ebur128 -18.9/-19.1/-19.5 LUFS (max 0.40 LU); 5/5 local/NAS J7855_final_v03 SHA-256 matches. All 19 raw gate FAILs audited (0 in splice, all byte-identical v01 PCM: 12 inherited J7830/J7843 + 7 canonical_dates double-the bug; lay/laid context/model-sensitive, Scribe v01 lay -0.04, does not justify FIX; none waived). Handed to elected Chief via J7859 (VO acceptance, merges PR #916 & #2548, close J7843). No TTS, credits, picture release, or YouTube changes.)
-- J7857 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (26 OWB + 11 HOS longs (112 + 46 Shorts, commit 31c13a5ff4); CTR hits vs 4%: OWB 5/26 (7WOH8YGkPgU 7.8%, 6bbbvfCx6zY 5.0%, h8HGfyShEHI 5.0%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/11 (wwcjcFfC-5M 14.3%, wiyfRnsTfTY 8.9%, VbPubYd6Fbs 8.0%, YqCWYlv_LCY 6.8%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.1%, uAomPaOBrM8 4.8%); studio_reach morning no-op (2 Jan); board_publish triggered.)
