@@ -355587,9 +355587,14 @@
           "at": "2027-01-02T11:28Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: Decode + frames read: U-505 first readable at ~22 s (0-7 s empty sea, label only)"
+        },
+        {
+          "at": "2027-01-02T11:33Z",
+          "by": "claudecode",
+          "what": "step 6 of 6 done: Score 9/10 no 0; first look FAIL (U-505 readable 22.08 s); fix = D03 to 0-7.35 + reorder M01c/M02/M01d; PR #2561"
         }
       ],
-      "remaining_action": "Score row, film_score.py, review note; opening must-pass fails",
+      "remaining_action": "Parked for Chief: merge PR #2561 and queue the D03 opening fix",
       "due": "2027-01-18T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the U-505 film",
@@ -355602,9 +355607,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 6,
         "of": 6,
-        "at": "2027-01-02T11:28Z",
+        "at": "2027-01-02T11:33Z",
         "by": "claudecode",
         "plan": [
           "Read cut PR and master",
@@ -355614,7 +355619,7 @@
           "Score row + film_score.py",
           "Awaits or park for Chief"
         ],
-        "note": "Decode + frames read: U-505 first readable at ~22 s (0-7 s empty sea, label only)"
+        "note": "Score 9/10 no 0; first look FAIL (U-505 readable 22.08 s); fix = D03 to 0-7.35 + reorder M01c/M02/M01d; PR #2561"
       },
       "taskKeys": [
         "WW2:039"
