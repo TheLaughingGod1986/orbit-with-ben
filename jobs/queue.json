@@ -355469,9 +355469,14 @@
           "at": "2027-01-02T11:14Z",
           "by": "gemini",
           "what": "step 2 of 6 done: All 32 crops eye-checked, 6 progressive diagrams (16 stages) eye-checked, 20 quote cues, 233-cue SRT captions, 360px QR decoded, repeat/hold PASS (94.89% archive, max hold 11.2s, min repeat 60.84s), label_check PASS (89 labels); started detached tmux J7876-render"
+        },
+        {
+          "at": "2027-01-02T11:17Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Detached tmux J7876-render at 123/189 segments; verified C1+quote bottom band cleanly clear of cutaway and header"
         }
       ],
-      "remaining_action": "Render 1080p25 picture cut, mix The Inner Sound bed, run decode/QR/sfx_kit checks on MiniWork (detached tmux J7876-render)",
+      "remaining_action": "Wait for detached tmux J7876-render to finish picture render, music mix, checks and NAS copy",
       "due": "2027-01-17T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the U-505 film",
@@ -355479,7 +355484,7 @@
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2027-01-02T11:14Z",
+        "at": "2027-01-02T11:17Z",
         "by": "gemini",
         "plan": [
           "Apply J7875 picture review fixes",
@@ -355489,7 +355494,7 @@
           "Run decode, label, QR, hold and repeat checks",
           "Copy master to NAS and open ww2 PR"
         ],
-        "note": "All 32 crops eye-checked, 6 progressive diagrams (16 stages) eye-checked, 20 quote cues, 233-cue SRT captions, 360px QR "
+        "note": "Detached tmux J7876-render at 123/189 segments; verified C1+quote bottom band cleanly clear of cutaway and header"
       },
       "taskKeys": [
         "WW2:039"
