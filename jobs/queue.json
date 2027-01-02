@@ -348015,9 +348015,14 @@
           "at": "2027-01-02T00:53Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T00:53Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7802; reading sources, previous facts checks, and v03/v04 diff"
         }
       ],
-      "remaining_action": "Compare every changed line with its source and confirm the script mark",
+      "remaining_action": "Diff NARRATION_v03.txt vs NARRATION_v04.txt and verify every changed/moved line",
       "due": "2027-01-02T18:00:00Z",
       "kind": "facts",
       "plain": "Checks the last changes to the script about the Midway torpedo plane",
@@ -348026,12 +348031,20 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-02T00:53Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Diff v03 to v04",
+          "Verify changed lines against sources",
+          "Score script mark and apply exact fixes",
+          "Write LOCK.md and open ww2 PR"
+        ],
+        "note": "Claimed J7802; reading sources, previous facts checks, and v03/v04 diff"
+      },
+      "taskKeys": [
+        "WW2:034"
+      ]
     },
     {
       "id": "J7803",
