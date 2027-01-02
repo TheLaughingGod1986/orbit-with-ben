@@ -354555,20 +354555,34 @@
           "at": "2027-01-02T09:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T09:27Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; read J7842 review and J7841 handoff v02. Internal disk 191 MB, MiniWork 4.7 GB; offload pid 14174 running."
         }
       ],
-      "remaining_action": "Correct the named picture faults, assess the pacing cut, and deliver a checked new version for independent review.",
+      "remaining_action": "Swap the opening shots and plan the P01 crops; Mini internal disk is at 191 MB free with the NAS offload still running",
       "due": "2027-01-13T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the opening ship picture and shell photographs in the USS Texas film",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T09:23Z",
+        "of": 5,
+        "at": "2027-01-02T09:27Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Opening swap A18/P21",
+          "P01 full-bleed crops",
+          "1:04-1:24 cut decision",
+          "Render v02 candidate + NAS copy",
+          "QA checks + handoff PR"
+        ],
+        "note": "Claimed; read J7842 review and J7841 handoff v02. Internal disk 191 MB, MiniWork 4.7 GB; offload pid 14174 running."
+      },
+      "taskKeys": [
+        "WW2:035"
+      ]
     },
     {
       "id": "J7868",
