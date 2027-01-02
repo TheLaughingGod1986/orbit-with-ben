@@ -355347,17 +355347,22 @@
           "at": "2027-01-02T11:53Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Smoke test PASS on 5 slots (W001, W008 F06, W009 G01, W037 QR, W121 end card + fade); Apple Vision decoded QR from rendered W037 & W121 MP4 frames. Launched detached tmux session J7873-render -> ~/_desk/logs/J7873-render.log (.done)"
+        },
+        {
+          "at": "2027-01-02T11:55Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: All 121 shots rendered cleanly in detached tmux J7873-render; concat, GROWTH/DECAY mix, checks, and NAS copy now running"
         }
       ],
-      "remaining_action": "Wait for detached tmux J7873-render (picture + GROWTH/DECAY mix + checks + NAS copy), then inspect rendered frames and open ww2 PR",
+      "remaining_action": "Finish audio mix, checks (decode, sfx_kit, QR decode, hold/repeat), NAS copy, then open ww2 PR",
       "due": "2027-01-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the M18 Hellcat film",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2027-01-02T11:53Z",
+        "at": "2027-01-02T11:55Z",
         "by": "gemini",
         "plan": [
           "Patch allocation for review fixes",
@@ -355367,7 +355372,7 @@
           "Checks (label, mix, decode, hold, repeat)",
           "NAS master + ww2 PR"
         ],
-        "note": "Smoke test PASS on 5 slots (W001, W008 F06, W009 G01, W037 QR, W121 end card + fade); Apple Vision decoded QR from rende"
+        "note": "All 121 shots rendered cleanly in detached tmux J7873-render; concat, GROWTH/DECAY mix, checks, and NAS copy now running"
       },
       "taskKeys": [
         "WW2:037"
