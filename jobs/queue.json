@@ -351162,9 +351162,14 @@
           "at": "2027-01-02T04:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T04:52Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "WW2 036 C-47: independent picture review of the archive harvest and allocation",
+      "remaining_action": "Inspecting PR #907, script, provenance, and running allocate_j7812cc.py",
       "due": "2027-01-04T18:00:00Z",
       "kind": "review",
       "model": "gemini-agy",
@@ -351176,12 +351181,21 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T04:51Z",
+        "of": 6,
+        "at": "2027-01-02T04:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 907, script, provenance, and run allocate_j7812cc.py",
+          "Check all CSV allocation rows against locked-v06 script and provenance",
+          "Inspect all 16:9 crops at full size on NAS J7812/crops_cc",
+          "Check M02 windows against TRIAGE_M02 sheets and M02 video",
+          "Check ten spares and gap list in ALLOCATION_J7812cc.json",
+          "Write and publish independent review verdict in PR 907"
+        ]
+      },
+      "taskKeys": [
+        "WW2:036"
+      ]
     },
     {
       "id": "J7834",
