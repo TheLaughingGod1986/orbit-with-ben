@@ -348471,9 +348471,14 @@
           "at": "2027-01-02T00:55Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T00:55Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Rewrite the script exactly as the ruling says",
+      "remaining_action": "Reading v01, v02 and the claims check",
       "due": "2027-01-04T12:00:00Z",
       "kind": "script",
       "plain": "Rewrites the script about the M18 Hellcat crew",
@@ -348483,12 +348488,19 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-02T00:55Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v01, v02, claims check and sources",
+          "Read Evans book and company diary for new moments",
+          "Write v03 and SOURCES rows",
+          "Open ww2 PR and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:037"
+      ]
     },
     {
       "id": "J7815",
