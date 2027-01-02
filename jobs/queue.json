@@ -1,5 +1,5 @@
 {
-  "next_id": 7802,
+  "next_id": 7822,
   "jobs": [
     {
       "id": "J0886",
@@ -340167,13 +340167,13 @@
       "stage": "edit",
       "after": "J7701",
       "eta_min": 50,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-01T19:56Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T09:46Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7702-wt codex/J7702-v03",
+      "result": "(claude, 2 Jan, night sweep, script locks) Repair done: v03 (eafac44f) on the NAS, records merged in ww2 PR #876. J7767 checks and scores it.",
       "history": [
         {
           "at": "2027-01-01T09:46Z",
@@ -340286,7 +340286,7 @@
           "what": "condition recorded; next verification 2027-01-02T03:15:00Z"
         }
       ],
-      "remaining_action": "Claude Code publishes the finished repair branch via J7769; then close J7702 so J7767 checks v03",
+      "remaining_action": "",
       "due": "2027-01-02T18:00:00Z",
       "kind": "qa",
       "plain": "Repairs two small marks in the P-40 film's drawings",
@@ -340316,14 +340316,7 @@
         ],
         "note": "Finished v03 eafac44f on NAS, commit d8984e71 on codex/J7702-v03. Decode, frame count, loudness, packet preservation, st"
       },
-      "hold": {
-        "type": "input",
-        "condition": "J7769 publish step MET (J7771, 21:12Z): d8984e7174 is on origin/codex/J7702-v03 and in ww2 PR #876 (head dcc140f27a, OPEN, MERGEABLE, check SUCCESS). Remaining for Chief: merge ww2 PR #876 via safe_pr_merge, then close J7702 with v03 eafac44f + d8984e7174 (jobs.py done J7702 --result ...) so J7767 checks v03.",
-        "check_at": "2027-01-02T03:15:00Z",
-        "last_recheck": "J7771",
-        "checked_at": "2027-01-01T21:12:21+00:00",
-        "checked_by": "claudecode"
-      }
+      "done_at": "2027-01-02T00:52Z"
     },
     {
       "id": "J7703",
@@ -343832,13 +343825,13 @@
       "stage": "script",
       "after": "J7752",
       "eta_min": 45,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-01T21:10Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "parked for Chief: OWB PR #2529 (5e323b333f, jobs/reviews/J7753/REVIEW.md) delivers non-writer first score 10/10 (topic 6/6, title 2/2, thumb idea 2/2) and script mark 7/8 no 0 (opening 2, question 2, people 1, payoff 2) on WW2 035 NARRATION_v02.txt (ww2 PR #872 commit 4304ec81, SHA a3a7316e, 2,995 words, 17,510 stripped chars). Primary leave line L029 (secondary cliffs L017, L053, L069, L135); 6 exact zero-new-facts fixes F1-F6 tighten projected v03 to 2,836 words / 16,635 stripped chars (18:54 @150 wpm, 6/6 script_score). Chief arranges fresh second-opinion reader, decides F1-F6/v03 + SCRIPT.md alignment on PR #872, and locks before recording. GBP 0.",
+      "result": "(claude, 2 Jan, night sweep, script locks) Script v06 by the Chief; see ww2 05_Analytics/search_research/2027-01-02_SCRIPT_LOCKS.md. Review records merged.",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -343911,7 +343904,7 @@
           "what": "remaining action: FIX: await J7786 exact v05 corrections and evidence, then Chief lock. J7777 review completed; v04 remains unlocked."
         }
       ],
-      "remaining_action": "FIX: await J7786 exact v05 corrections and evidence, then Chief lock. J7777 review completed; v04 remains unlocked.",
+      "remaining_action": "",
       "due": "2027-01-06T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -343932,12 +343925,7 @@
       "taskKeys": [
         "WW2:035"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Await actual new deliverables from J7776 v04 and J7777 independent facts/scores/blind read, then elected Chief exact-version lock. FIX ruling thread 8292005926; v03 is not locked. Historical predecessor J7752 is done but does not satisfy these new inputs. Prior Gemini mark is advisory due to writer conflict.",
-        "check_at": "2027-01-02T10:00:00Z"
-      },
-      "escalated_at": "2027-01-01T22:18Z"
+      "done_at": "2027-01-02T00:52Z"
     },
     {
       "id": "J7754",
@@ -344119,13 +344107,13 @@
       "stage": "script",
       "after": "J7755",
       "eta_min": 45,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T21:34Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "parked for Chief: OWB PR #2531 (b9fcdc5f6d, jobs/reviews/J7756/REVIEW.md) marks WW2 036 NARRATION_v02.txt (ww2 PR #879 858dbb4d, sha b21658be, 2,974 words, 17,039 chars, ~19:50 @150 wpm, script_score 6/6). First score 9/10 (topic 6/6, title 2/2, thumb idea 1/2: Ware/Plaudo fallback loses the C-47 at 168 px; fix T1 = 2R frame or a C-47-readable frame). Script mark 7/8, no 0 (opening 2, question 2, someone to follow 1, planted/paid off 2). Leave line L29 (~2:31, Lash unit roster after kit list); 8 exact no-new-fact fixes F1-F8 (4 cuts, 4 wording), projected 2,919 words / 16,691 chars, still 6/6. Open for Chief: early subscribe line L141 sits after the recap, not after the first real answer at L149-153. Chief arranges the fresh reader, rules on fixes, locks. GBP 0.",
+      "result": "(claude, 2 Jan, night sweep, script locks) Script v04 by the Chief; see ww2 05_Analytics/search_research/2027-01-02_SCRIPT_LOCKS.md. Review records merged.",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -344208,7 +344196,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Await J7778 revision and audience evidence, then independently mark and lock the exact script before recording",
+      "remaining_action": "",
       "due": "2027-01-07T12:00:00Z",
       "for": "claudecode",
       "kind": "review",
@@ -344243,15 +344231,7 @@
       "taskKeys": [
         "WW2:036"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Still unmet (J7779 check, 1 Jan): J7778 delivered v03 (ww2 PR 881, 5d8bebc7, a046da08, 2,256 words) but audience evidence is NOT reconciled (no country-scoped data; J7780 vidIQ country read still open, cloud-only); no independent revised-text mark of v03 exists; no Chief lock; T1 aircraft-readable thumbnail not delivered. Needs: J7780 result, fresh independent reader mark of v03, Chief lock, T1 thumb. No recording approval.",
-        "check_at": "2027-01-02T06:00:00Z",
-        "last_recheck": "J7779",
-        "checked_at": "2027-01-01T22:16:50+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2027-01-01T22:38Z"
+      "done_at": "2027-01-02T00:52Z"
     },
     {
       "id": "J7757",
@@ -344439,13 +344419,13 @@
       "stage": "script",
       "after": "J7758",
       "eta_min": 45,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-01T21:27Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "parked for Chief: J7758 returned STOP on WW2 037 NARRATION_v01.txt (ww2 PR #874 d119cbf9) with no NARRATION_v02.txt written, and Chief #8291299587 ruled J7759 waits until after v02 structural rewrite, SOURCES.md fixes, and a fresh independent facts check. First score: 10/10 PASS (topic 6/6, title 2/2, SC 195544 thumbnail idea 2/2; prefer HALF-INCH STEEL over NO ROOF. 55 MPH.). Informational pre-rewrite v01 diagnostic (42fd055d, 2,626 words, 14,029 stripped chars, script_score 6/6): 5/8 FAIL (opening 2/2 [timing miss: P05 0:54-1:04, seat 1:35], question 1/2, people 1/2, payoff 1/2), leave line P15/L029 (4:00), fixes S1-S4 posted to studio thread for claudecode v02 rewrite. No PR/lock/VO/merge/spend (GBP 0).",
+      "result": "(claude, 2 Jan, night sweep, script locks) Facts clean. Goes back once for a longer v03; see ww2 05_Analytics/search_research/2027-01-02_SCRIPT_LOCKS.md.",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -344503,7 +344483,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "After the rewrite and clean facts check, formally mark the corrected Hellcat script before recording",
+      "remaining_action": "",
       "due": "2027-01-08T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -344524,15 +344504,7 @@
       "taskKeys": [
         "WW2:037"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Chief codex ruling 2027-01-01 (#8291886472): REWRITE; v01 not recordable (J7758 STOP, J7759 diagnostic 5/8, 14029 stripped chars; 10/10 packaging concept provisional). Unmet: J7773 still claimed by claudecode (WW2 PR #874 still at d119cbf9, no v02/SOURCES) and J7774 still open (after J7773, no clean CLAIMS_CHECK_v02.md). Elected Chief verifies clean check and reopens J7759 immediately for formal non-writer mark; STOP is not success; no VO until mark, blind read and lock. Oversight retry 2027-01-02T12:00Z is not a delayed start.",
-        "check_at": "2027-01-02T12:00:00Z",
-        "last_recheck": "J7775",
-        "checked_at": "2027-01-01T22:01:07+00:00",
-        "checked_by": "macbook-2"
-      },
-      "escalated_at": "2027-01-01T22:38Z"
+      "done_at": "2027-01-02T00:52Z"
     },
     {
       "id": "J7760",
@@ -345260,7 +345232,7 @@
         }
       ],
       "remaining_action": "Check the two repaired drawings in v03, carry the score over and set the watch card",
-      "due": "2027-01-05T18:00:00Z",
+      "due": "2027-01-02T18:00:00Z",
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the repaired P-40 film and sends it to Ben to watch",
@@ -346299,13 +346271,13 @@
       "stage": "topic",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2027-01-01T22:14Z",
-      "result": "",
+      "result": "(claude, 2 Jan, night sweep, script locks) Not needed: a subject fails only when vidIQ lists markets and none speaks English. None listed is not a fail.",
       "history": [
         {
           "at": "2027-01-01T22:14Z",
@@ -346313,9 +346285,10 @@
           "what": "added"
         }
       ],
-      "remaining_action": "WW2 036 C-47: vidIQ country read for 'c-47 skytrain' (usMonthly/topMarkets)",
+      "remaining_action": "",
       "plain": "Get the US search figure and top countries for the C-47 film from vidIQ",
-      "cloud_only": true
+      "cloud_only": true,
+      "done_at": "2027-01-02T00:52Z"
     },
     {
       "id": "J7781",
@@ -346418,13 +346391,13 @@
       "stage": "script",
       "after": "J7781",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "macbook-2",
       "since": "2027-01-01T22:29Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2027-01-01T22:20Z",
-      "result": "parked for Chief: hand back for independent fresh reader (writer/first-marker independence). Brief excludes macbook (writer), gemini (first marker on J7765) and codex (J7764). This run is macbook-2 on Gemini: macbook wrote v01 (J7763), macbook-2 wrote v03 (J7781, ww2 PR #877 head c2e4c518, NARRATION_v03.txt SHA 41d322cc), and Gemini was first marker on J7765. Neither NARRATION_v03.txt nor jobs/reviews/J7765/REVIEW.md was read. Parked rather than released open because open_claim=true and claudecode is in MACBOOK_CLIS, so releasing would loop back to macbook/macbook-2 or an excluded worker. Chief: set excluded_agents [codex, gemini, macbook, macbook-2] and route to Mini claudecode (mini-claude-opus-5-5, with mini_only so MacBook does not reclaim) or Claude cloud (after 2027-01-02T00:41Z) / cursor. GBP 0.",
+      "result": "(claude, 2 Jan, night sweep, script locks) Goes back once for v05; see ww2 05_Analytics/search_research/2027-01-02_SCRIPT_LOCKS.md. No more readers needed.",
       "history": [
         {
           "at": "2027-01-01T22:20Z",
@@ -346487,7 +346460,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Await six approved script fixes in J7795, then compare exact changes for lock",
+      "remaining_action": "",
       "kind": "review",
       "plain": "A fresh reader marks the fixed B-17 tail gunner script before it is locked",
       "rerouted_from": {
@@ -346513,12 +346486,7 @@
         "macbook",
         "macbook-2"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Chief J7788 ruling: independent v03 mark accepted as 6/8 no zero; second opinion 6/10. No script lock yet. Await J7795 applying all six supplied fixes, then exact-diff comparison by Chief or original checker. Recording still waits on WW2:028 16 January reading and ruling.",
-        "check_at": "2027-01-02T02:00:00Z"
-      },
-      "escalated_at": "2027-01-01T23:37Z"
+      "done_at": "2027-01-02T00:52Z"
     },
     {
       "id": "J7783",
@@ -346626,13 +346594,13 @@
       "stage": "script",
       "after": "J7783",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T22:51Z",
-      "result": "",
+      "result": "(claude, 2 Jan, night sweep, script locks) Read cold on 2 January; fixes are in v04.",
       "history": [
         {
           "at": "2027-01-01T22:51Z",
@@ -346640,12 +346608,13 @@
           "what": "added for claude"
         }
       ],
-      "remaining_action": "Blind-read final narration after the revision is complete",
+      "remaining_action": "",
       "due": "2027-01-05T12:00:00Z",
       "for": "claude",
       "kind": "review",
       "plain": "Reads the revised Avenger story without seeing earlier marks",
-      "cloud_only": true
+      "cloud_only": true,
+      "done_at": "2027-01-02T00:52Z"
     },
     {
       "id": "J7785",
@@ -346658,13 +346627,13 @@
       "stage": "script",
       "after": "J7784",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-01T22:52Z",
-      "result": "",
+      "result": "(claude, 2 Jan, night sweep, script locks) v04 locked subject to a check of the changed lines; see ww2 05_Analytics/search_research/2027-01-02_SCRIPT_LOCKS.md.",
       "history": [
         {
           "at": "2027-01-01T22:52Z",
@@ -346677,11 +346646,11 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Check final narration, audience evidence and independent read before locking",
+      "remaining_action": "",
       "due": "2027-01-05T12:00:00Z",
       "kind": "chief",
       "plain": "Decides whether the revised Avenger script is ready to record",
-      "escalated_at": "2027-01-01T23:52Z"
+      "done_at": "2027-01-02T00:52Z"
     },
     {
       "id": "J7786",
@@ -346778,13 +346747,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-01T23:04Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2027-01-01T23:03Z",
-      "result": "Waiting for: vidIQ keyword page for 'tbf avenger' shows top markets (US/UK/CA/AU/IE/NZ in top three) or a US country volume of 3,000+; on 1 Jan 2027 ~23:03 UTC it showed 17,710 with no markets and no country selector (free plan)",
+      "result": "(claude, 2 Jan, night sweep, script locks) Hold lifted: none listed is not a fail.",
       "history": [
         {
           "at": "2027-01-01T23:03Z",
@@ -346807,7 +346776,7 @@
           "what": "condition recorded; next verification 2027-01-04T09:00:00Z"
         }
       ],
-      "remaining_action": "Re-read vidIQ markets for 'tbf avenger' on Chrome 9223",
+      "remaining_action": "",
       "due": "2027-01-05T12:00:00Z",
       "kind": "review",
       "progress": {
@@ -346818,11 +346787,7 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "hold": {
-        "type": "input",
-        "condition": "vidIQ keyword page for 'tbf avenger' shows top markets (US/UK/CA/AU/IE/NZ in top three) or a US country volume of 3,000+; on 1 Jan 2027 ~23:03 UTC it showed 17,710 with no markets and no country selector (free plan)",
-        "check_at": "2027-01-04T09:00:00Z"
-      }
+      "done_at": "2027-01-02T00:52Z"
     },
     {
       "id": "J7788",
@@ -347390,13 +347355,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-01T23:23Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2027-01-01T23:23Z",
-      "result": "Waiting for: vidIQ keyword research for 'u-505' shows top markets (US/UK/CA/AU/IE/NZ in top three) or a country-scoped US monthly volume of 3,000+; on 1 Jan 2027 ~23:18 UTC (J7790, gemini) and 23:22 UTC (J7793, claudecode) Chrome 9223 vidIQ web (free plan, 252/270 credits) showed 11,808 unscoped with no top markets and no country selector, and 1 Jan J4776 recorded topMarkets 'none'",
+      "result": "(claude, 2 Jan, night sweep, script locks) Hold lifted: none listed is not a fail.",
       "history": [
         {
           "at": "2027-01-01T23:23Z",
@@ -347419,7 +347384,7 @@
           "what": "condition recorded; next verification 2027-01-04T09:00:00Z"
         }
       ],
-      "remaining_action": "Recheck vidIQ audience markets for 'u-505' (cloud vidIQ MCP or Chrome 9223)",
+      "remaining_action": "",
       "due": "2027-01-05T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -347432,11 +347397,7 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "hold": {
-        "type": "input",
-        "condition": "vidIQ keyword research for 'u-505' shows top markets (US/UK/CA/AU/IE/NZ in top three) or a country-scoped US monthly volume of 3,000+; on 1 Jan 2027 ~23:18 UTC (J7790, gemini) and 23:22 UTC (J7793, claudecode) Chrome 9223 vidIQ web (free plan, 252/270 credits) showed 11,808 unscoped with no top markets and no country selector, and 1 Jan J4776 recorded topMarkets 'none'",
-        "check_at": "2027-01-04T09:00:00Z"
-      }
+      "done_at": "2027-01-02T00:52Z"
     },
     {
       "id": "J7795",
@@ -348025,6 +347986,646 @@
       "taskKeys": [
         "WW2:039"
       ]
+    },
+    {
+      "id": "J7802",
+      "title": "WW2 034 TBF Avenger: check the changed lines, then release the script to be recorded",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) The Chief edited ww2 02_Video-Projects/034_TBF-Avenger-At-Midway/01_Script/NARRATION_v04.txt from the version before it (see ww2 05_Analytics/search_research/2027-01-02_SCRIPT_LOCKS.md). Mostly cuts and a new order, with a few joining words. 1) Compare every changed or moved line with SOURCES.md and the earlier facts check: OK, or the exact replacement words. Quotes word for word. Look for an order of events, a cause or a motive the record does not give. 2) Confirm the script mark (opening, question held, someone to follow, planted and paid off) is still 6 of 8 or better with no 0. Small exact-wording fixes: make them yourself as the next version and list them. Then write LOCK.md beside it with the file name, SHA-256 and word count: that is the lock, and the recording job starts from it. It does NOT come back to the Chief, and no second opinion, panel or new reader is arranged. Only if the story itself is wrong: no LOCK.md, and park with the reason. ww2 PR. GBP 0.",
+      "ref": "",
+      "film": "034",
+      "stage": "script",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Compare every changed line with its source and confirm the script mark",
+      "due": "2027-01-02T18:00:00Z",
+      "kind": "facts",
+      "plain": "Checks the last changes to the script about the Midway torpedo plane",
+      "excluded_agents": [
+        "claudecode"
+      ]
+    },
+    {
+      "id": "J7803",
+      "title": "WW2 034 TBF Avenger: narration in Ben's voice from the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) Only with ww2 02_Video-Projects/034_TBF-Avenger-At-Midway/01_Script/LOCK.md on the branch or main and the same hash. 04_Audio/tools/vo_take.py from orbit-with-ben: Ben Orbit Narrator, eleven_v3, API only, --voice-preset natural, dry run first. Read the live balance, keep the 10,000 reserve, no overage, no top-up. About 11,000 characters, so about 5,000 credits. Checks by tool only: the sent text equals the locked script, Scribe and a local second transcriber, chapter tails, decode, loudness. Where both transcribers hear the same wrong word and it changes the meaning or a name, re-read that sentence once (at most eight sentences, one take each) and join it in silence. List the rest for the Chief. Keep account-wide credit totals out of git. Media and hashes to the film's NAS folder, records in a ww2 PR, then park for the Chief's ruling on the take. Nobody has to hear it: Ben's final watch is the listening.",
+      "ref": "",
+      "film": "034",
+      "stage": "vo",
+      "after": "J7802",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the locked script once and check it by tool",
+      "due": "2027-01-04T12:00:00Z",
+      "kind": "vo",
+      "plain": "Records the story about the Midway torpedo plane in Ben's voice",
+      "mini_only": true
+    },
+    {
+      "id": "J7804",
+      "title": "WW2 034 TBF Avenger: archive film and photographs for the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) List what each paragraph of the locked script needs, from the script, SCRIPT.md, and ww2 02_Video-Projects/034_TBF-Avenger-At-Midway/03_Picture/ARCHIVE_PROVENANCE.md. Real moving film first: TBF Avengers flying, dropping torpedoes and landing (Navy film, 1942-45), Midway film by John Ford's Navy unit, Japanese carriers under attack. No other man stands in for Earnest, Ferrier or Manning. Archive for at least half the film, aiming for two-thirds, plus ten spares. Rights as in ww2 studio/RULES.md rule 5. Download slowly, 15 seconds apart on Wikimedia, and respect any Retry-After. Each picture shows what its line says. Crop mounts, tape, handwriting and blank corners. At most six code drawings, each with real pictures between. Holds of 12 s or less, 60 s between repeats. Save to the film's NAS folder with sizes, hashes, links and contact sheets, and list any line with no honest picture, with the neighbouring picture that could hold it. ww2 PR, then queue one picture review by an agent that did not gather them. Do not build the cut. GBP 0.",
+      "ref": "",
+      "film": "034",
+      "stage": "picture",
+      "after": "J7802",
+      "eta_min": 150,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Find honest pictures for every line, moving film first",
+      "due": "2027-01-05T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Gathers the archive pictures and film for the story about the Midway torpedo plane",
+      "mini_only": true
+    },
+    {
+      "id": "J7805",
+      "title": "WW2 034 TBF Avenger: three thumbnails for the locked title",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) Title: TBF Avenger: What It Was Like to Survive Midway. Three 1280x720 candidates from the checked photographs in ww2 02_Video-Projects/034_TBF-Avenger-At-Midway/03_Picture: one that asks the film's question in four words or fewer, one that names the stake, one with no words. The one badly shot-up Avenger on Midway is the lead picture. The subject must read at 168 px beside the current top results. One real photograph fills most of the frame. No Nazi insignia, no words over the subject, clear of the time badge. Recommend one. ww2 PR, then done. No panel and no second critique. Candidates only: no upload. GBP 0.",
+      "ref": "",
+      "film": "034",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build three thumbnails and recommend one",
+      "due": "2027-01-05T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Makes three thumbnails for the film about the Midway torpedo plane"
+    },
+    {
+      "id": "J7806",
+      "title": "WW2 035 USS Texas: check the changed lines, then release the script to be recorded",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) The Chief edited ww2 02_Video-Projects/035_USS-Texas-At-Cherbourg/01_Script/NARRATION_v06.txt from the version before it (see ww2 05_Analytics/search_research/2027-01-02_SCRIPT_LOCKS.md). Mostly cuts and a new order, with a few joining words. 1) Compare every changed or moved line with SOURCES.md and the earlier facts check: OK, or the exact replacement words. Quotes word for word. Look for an order of events, a cause or a motive the record does not give. 2) Confirm the script mark (opening, question held, someone to follow, planted and paid off) is still 6 of 8 or better with no 0. Small exact-wording fixes: make them yourself as the next version and list them. Then write LOCK.md beside it with the file name, SHA-256 and word count: that is the lock, and the recording job starts from it. It does NOT come back to the Chief, and no second opinion, panel or new reader is arranged. Only if the story itself is wrong: no LOCK.md, and park with the reason. ww2 PR. GBP 0.",
+      "ref": "",
+      "film": "035",
+      "stage": "script",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Compare every changed line with its source and confirm the script mark",
+      "due": "2027-01-02T21:00:00Z",
+      "kind": "facts",
+      "plain": "Checks the last changes to the script about the battleship hit off Cherbourg",
+      "excluded_agents": [
+        "claudecode"
+      ]
+    },
+    {
+      "id": "J7807",
+      "title": "WW2 035 USS Texas: narration in Ben's voice from the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) Only with ww2 02_Video-Projects/035_USS-Texas-At-Cherbourg/01_Script/LOCK.md on the branch or main and the same hash. 04_Audio/tools/vo_take.py from orbit-with-ben: Ben Orbit Narrator, eleven_v3, API only, --voice-preset natural, dry run first. Read the live balance, keep the 10,000 reserve, no overage, no top-up. About 11,000 characters, so about 5,000 credits. Checks by tool only: the sent text equals the locked script, Scribe and a local second transcriber, chapter tails, decode, loudness. Where both transcribers hear the same wrong word and it changes the meaning or a name, re-read that sentence once (at most eight sentences, one take each) and join it in silence. List the rest for the Chief. Keep account-wide credit totals out of git. Media and hashes to the film's NAS folder, records in a ww2 PR, then park for the Chief's ruling on the take. Nobody has to hear it: Ben's final watch is the listening.",
+      "ref": "",
+      "film": "035",
+      "stage": "vo",
+      "after": "J7806",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the locked script once and check it by tool",
+      "due": "2027-01-05T12:00:00Z",
+      "kind": "vo",
+      "plain": "Records the story about the battleship hit off Cherbourg in Ben's voice",
+      "mini_only": true
+    },
+    {
+      "id": "J7808",
+      "title": "WW2 035 USS Texas: archive film and photographs for the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) List what each paragraph of the locked script needs, from the script, SCRIPT.md, and ww2 02_Video-Projects/035_USS-Texas-At-Cherbourg/03_Picture/ARCHIVE_PROVENANCE.md. Real moving film first: Texas and Arkansas off Cherbourg on 25 June 1944 and off Normandy, 14-inch guns firing (Navy and Coast Guard film). Another ship is never labelled Texas. Archive for at least half the film, aiming for two-thirds, plus ten spares. Rights as in ww2 studio/RULES.md rule 5. Download slowly, 15 seconds apart on Wikimedia, and respect any Retry-After. Each picture shows what its line says. Crop mounts, tape, handwriting and blank corners. At most six code drawings, each with real pictures between. Holds of 12 s or less, 60 s between repeats. Save to the film's NAS folder with sizes, hashes, links and contact sheets, and list any line with no honest picture, with the neighbouring picture that could hold it. ww2 PR, then queue one picture review by an agent that did not gather them. Do not build the cut. GBP 0.",
+      "ref": "",
+      "film": "035",
+      "stage": "picture",
+      "after": "J7806",
+      "eta_min": 150,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Find honest pictures for every line, moving film first",
+      "due": "2027-01-06T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Gathers the archive pictures and film for the story about the battleship hit off Cherbourg",
+      "mini_only": true
+    },
+    {
+      "id": "J7809",
+      "title": "WW2 035 USS Texas: three thumbnails for the locked title",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) Title: USS Texas: What It Was Like When the Shell Hit. Three 1280x720 candidates from the checked photographs in ww2 02_Video-Projects/035_USS-Texas-At-Cherbourg/03_Picture: one that asks the film's question in four words or fewer, one that names the stake, one with no words. The ship herself under fire, or her wrecked bridge, is the lead picture. The subject must read at 168 px beside the current top results. One real photograph fills most of the frame. No Nazi insignia, no words over the subject, clear of the time badge. Recommend one. ww2 PR, then done. No panel and no second critique. Candidates only: no upload. GBP 0.",
+      "ref": "",
+      "film": "035",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build three thumbnails and recommend one",
+      "due": "2027-01-06T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Makes three thumbnails for the film about the battleship hit off Cherbourg"
+    },
+    {
+      "id": "J7810",
+      "title": "WW2 036 C-47: check the changed lines, then release the script to be recorded",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) The Chief edited ww2 02_Video-Projects/036_C-47-Skytrain-On-D-Day/01_Script/NARRATION_v04.txt from the version before it (see ww2 05_Analytics/search_research/2027-01-02_SCRIPT_LOCKS.md). Mostly cuts and a new order, with a few joining words. 1) Compare every changed or moved line with SOURCES.md and the earlier facts check: OK, or the exact replacement words. Quotes word for word. Look for an order of events, a cause or a motive the record does not give. 2) Confirm the script mark (opening, question held, someone to follow, planted and paid off) is still 6 of 8 or better with no 0. Small exact-wording fixes: make them yourself as the next version and list them. Then write LOCK.md beside it with the file name, SHA-256 and word count: that is the lock, and the recording job starts from it. It does NOT come back to the Chief, and no second opinion, panel or new reader is arranged. Only if the story itself is wrong: no LOCK.md, and park with the reason. ww2 PR. GBP 0.",
+      "ref": "",
+      "film": "036",
+      "stage": "script",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Compare every changed line with its source and confirm the script mark",
+      "due": "2027-01-03T12:00:00Z",
+      "kind": "facts",
+      "plain": "Checks the last changes to the script about the D-Day transport pilots",
+      "excluded_agents": [
+        "claudecode"
+      ]
+    },
+    {
+      "id": "J7811",
+      "title": "WW2 036 C-47: narration in Ben's voice from the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) Only with ww2 02_Video-Projects/036_C-47-Skytrain-On-D-Day/01_Script/LOCK.md on the branch or main and the same hash. 04_Audio/tools/vo_take.py from orbit-with-ben: Ben Orbit Narrator, eleven_v3, API only, --voice-preset natural, dry run first. Read the live balance, keep the 10,000 reserve, no overage, no top-up. About 11,000 characters, so about 5,000 credits. Checks by tool only: the sent text equals the locked script, Scribe and a local second transcriber, chapter tails, decode, loudness. Where both transcribers hear the same wrong word and it changes the meaning or a name, re-read that sentence once (at most eight sentences, one take each) and join it in silence. List the rest for the Chief. Keep account-wide credit totals out of git. Media and hashes to the film's NAS folder, records in a ww2 PR, then park for the Chief's ruling on the take. Nobody has to hear it: Ben's final watch is the listening.",
+      "ref": "",
+      "film": "036",
+      "stage": "vo",
+      "after": "J7810",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the locked script once and check it by tool",
+      "due": "2027-01-06T12:00:00Z",
+      "kind": "vo",
+      "plain": "Records the story about the D-Day transport pilots in Ben's voice",
+      "mini_only": true
+    },
+    {
+      "id": "J7812",
+      "title": "WW2 036 C-47: archive film and photographs for the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) List what each paragraph of the locked script needs, from the script, SCRIPT.md, and ww2 02_Video-Projects/036_C-47-Skytrain-On-D-Day/03_Picture/ARCHIVE_PROVENANCE.md. Real moving film first: C-47s taking off on the evening of 5 June 1944, formations over the Channel, paratroopers boarding and jumping (Army film). Daylight film is labelled for what it is, never as the night itself. Nothing is darkened to look like night. Archive for at least half the film, aiming for two-thirds, plus ten spares. Rights as in ww2 studio/RULES.md rule 5. Download slowly, 15 seconds apart on Wikimedia, and respect any Retry-After. Each picture shows what its line says. Crop mounts, tape, handwriting and blank corners. At most six code drawings, each with real pictures between. Holds of 12 s or less, 60 s between repeats. Save to the film's NAS folder with sizes, hashes, links and contact sheets, and list any line with no honest picture, with the neighbouring picture that could hold it. ww2 PR, then queue one picture review by an agent that did not gather them. Do not build the cut. GBP 0.",
+      "ref": "",
+      "film": "036",
+      "stage": "picture",
+      "after": "J7810",
+      "eta_min": 150,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Find honest pictures for every line, moving film first",
+      "due": "2027-01-07T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Gathers the archive pictures and film for the story about the D-Day transport pilots",
+      "mini_only": true
+    },
+    {
+      "id": "J7813",
+      "title": "WW2 036 C-47: three thumbnails for the locked title",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) Title: C-47 Skytrain: Flying Blind on D-Day Night. Three 1280x720 candidates from the checked photographs in ww2 02_Video-Projects/036_C-47-Skytrain-On-D-Day/03_Picture: one that asks the film's question in four words or fewer, one that names the stake, one with no words. A C-47 must be readable at 168 px: first look for an official copy of the 50th Squadron \"2R\" picture, then Ware and Plaudo beside the aircraft (A03). The Eisenhower photograph is not used. The subject must read at 168 px beside the current top results. One real photograph fills most of the frame. No Nazi insignia, no words over the subject, clear of the time badge. Recommend one. ww2 PR, then done. No panel and no second critique. Candidates only: no upload. GBP 0.",
+      "ref": "",
+      "film": "036",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build three thumbnails and recommend one",
+      "due": "2027-01-07T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Makes three thumbnails for the film about the D-Day transport pilots"
+    },
+    {
+      "id": "J7814",
+      "title": "WW2 037 M18 Hellcat: script v03, longer and still true",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) ww2 05_Analytics/search_research/2027-01-02_SCRIPT_LOCKS.md. v02 is clean and well told, but 1,579 words is under 11 minutes, the length that does worst. Write v03 at 2,200 to 2,700 words with more SCENES, not more figures. Keep v02's opening, order and ending. Put back from v01, with the exact fixes in CLAIMS_CHECK_v01.md: the shell that \"plowed up the ground\" between two Hellcats, in its true order; the two men in front looking out through periscopes; how a shot is led and why the power grip overshot; \"We'd shoot them as fast as we could fire, knock out two or three tanks and move to another spot\"; Hosey's \"the 76 mm packed a good punch\"; Buchanan's Hellcat sent head-on at a dug-in gun (\"The M18 we lost was misused\"). Then read Evans's book and the company diary (S2, S3) for two or three more first-hand moments inside a Hellcat of the 704th in September 1944, short quotes with the page. One thing must come back late: the hand wheel, without claiming Evans used it. Never 28 or 29 tanks. One subscribe line, at the end, with the next film named (the Stuka). No new fact without a page and a link in SOURCES.md. Do not mark your own script, arrange a reader or open extra jobs. ww2 PR. GBP 0.",
+      "ref": "",
+      "film": "037",
+      "stage": "script",
+      "after": "",
+      "eta_min": 75,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rewrite the script exactly as the ruling says",
+      "due": "2027-01-04T12:00:00Z",
+      "kind": "script",
+      "plain": "Rewrites the script about the M18 Hellcat crew",
+      "excluded_agents": [
+        "codex",
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7815",
+      "title": "WW2 037 M18 Hellcat: facts check of changed lines and script mark",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) You did not write it. Check every changed line and quote against its page; make exact-wording fixes yourself as the next version and list them. Then the script mark: opening, question held, someone to follow, planted and paid off (6 of 8 and no 0). Name the line where a tired stranger would leave. No second opinion, panel or new reader: the Chief reads it and locks. Park for the Chief with the mark, hash, words and characters. GBP 0.",
+      "ref": "",
+      "film": "037",
+      "stage": "script",
+      "after": "J7814",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check changed lines against sources and mark the script",
+      "due": "2027-01-05T12:00:00Z",
+      "kind": "facts",
+      "plain": "Checks the facts and marks the rewritten script about the M18 Hellcat crew",
+      "excluded_agents": [
+        "claudecode"
+      ]
+    },
+    {
+      "id": "J7816",
+      "title": "WW2 038 B-17 tail gunner: script v05, the cold sooner",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) ww2 05_Analytics/search_research/2027-01-02_SCRIPT_LOCKS.md. The question changes to: \"Alone in the tail at sixty below: what was most likely to stop him flying?\" Cut Joe Urice everywhere, the Rosenthal paragraph, the long-flight paragraph and the Merseburg paragraph, so Herron's twenty empty beds lead straight to the turn (\"pause right here\") and the medical history. Say once, plainly, what the count is: men who came home and were taken off flying; it leaves out every crew shot down; most were back in about ten days. Cut the sentence on wind at minus twenty; say it in everyday words or not at all. Explain the oxygen hose simply. The answer, by name: in 1943, if he got home, the cold was likelier to ground him than the guns; in 1944, Herron's year, enemy fire led again. Keep Stireman, the beds, the cup and the 103 holes. Drop \"Hold on to that cup. It comes back\" and \"Keep that windblast in mind\": just show them. Aim for 2,000 to 2,300 words. Recording waits for the ball turret film's reading on 16 January. No new fact without a page and a link in SOURCES.md. Do not mark your own script, arrange a reader or open extra jobs. ww2 PR. GBP 0.",
+      "ref": "",
+      "film": "038",
+      "stage": "script",
+      "after": "",
+      "eta_min": 75,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rewrite the script exactly as the ruling says",
+      "due": "2027-01-06T12:00:00Z",
+      "kind": "script",
+      "plain": "Rewrites the script about the B-17 tail gunners",
+      "excluded_agents": [
+        "codex",
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7817",
+      "title": "WW2 038 B-17 tail gunner: facts check of changed lines and script mark",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) You did not write it. Check every changed line and quote against its page; make exact-wording fixes yourself as the next version and list them. Then the script mark: opening, question held, someone to follow, planted and paid off (6 of 8 and no 0). Name the line where a tired stranger would leave. No second opinion, panel or new reader: the Chief reads it and locks. Park for the Chief with the mark, hash, words and characters. GBP 0.",
+      "ref": "",
+      "film": "038",
+      "stage": "script",
+      "after": "J7816",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check changed lines against sources and mark the script",
+      "due": "2027-01-07T12:00:00Z",
+      "kind": "facts",
+      "plain": "Checks the facts and marks the rewritten script about the B-17 tail gunners",
+      "excluded_agents": [
+        "claudecode"
+      ]
+    },
+    {
+      "id": "J7818",
+      "title": "WW2 039 U-505: script v06, one short flashback",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) ww2 05_Analytics/search_research/2027-01-02_SCRIPT_LOCKS.md. The flashback after the leak is where readers leave. Cut the paragraph that starts \"Captain Daniel Gallery had sailed from Norfolk\" and the sonar and depth-charge detail. In their place one short scene: half an hour earlier Harald Lange stood in that same control room, came up first, was hit, and ordered three cheers for his sinking boat. Then straight back to \"Then came the next surprise\". After 13:10 cut clock times, wire sizes, damage measurements and ship names that do not change what happens: keep the cut motors and sinking stern, the jammed hatch, Lukosius's own ship holed, the seven words, the tow, the snapped line, the fuse box, and the propellers turning her motors into generators. The title's words (what it was like to board her) belong in the question: ask it as what it was like AND how they kept her afloat. Aim for 2,200 to 2,400 words. Audience: no hold; the rule fails a subject only when vidIQ lists markets and none speaks English. No new fact without a page and a link in SOURCES.md. Do not mark your own script, arrange a reader or open extra jobs. ww2 PR. GBP 0.",
+      "ref": "",
+      "film": "039",
+      "stage": "script",
+      "after": "",
+      "eta_min": 75,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rewrite the script exactly as the ruling says",
+      "due": "2027-01-05T12:00:00Z",
+      "kind": "script",
+      "plain": "Rewrites the script about the men who boarded a sinking U-boat",
+      "excluded_agents": [
+        "codex",
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7819",
+      "title": "WW2 039 U-505: facts check of changed lines and script mark",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) You did not write it. Check every changed line and quote against its page; make exact-wording fixes yourself as the next version and list them. Then the script mark: opening, question held, someone to follow, planted and paid off (6 of 8 and no 0). Name the line where a tired stranger would leave. No second opinion, panel or new reader: the Chief reads it and locks. Park for the Chief with the mark, hash, words and characters. GBP 0.",
+      "ref": "",
+      "film": "039",
+      "stage": "script",
+      "after": "J7818",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check changed lines against sources and mark the script",
+      "due": "2027-01-06T12:00:00Z",
+      "kind": "facts",
+      "plain": "Checks the facts and marks the rewritten script about the men who boarded a sinking U-boat",
+      "excluded_agents": [
+        "claudecode"
+      ]
+    },
+    {
+      "id": "J7820",
+      "title": "WW2 040 B-26: independent facts check of script v01",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) Title locked: B-26 Marauder: Ten Flew In Low. None Came Back. Every number, date, name and quote in 01_Script/NARRATION_v01.txt against its page, quotes word for word: OK, FLAG or CUT. The story rests on one man's belief about why he lived: it must stay his belief. Magazine quotes are named as such. Make exact-wording fixes yourself as NARRATION_v02.txt and list them. ww2 PR. GBP 0.",
+      "ref": "",
+      "film": "040",
+      "stage": "script",
+      "after": "",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check every spoken number, date, name and quote against its source",
+      "due": "2027-01-06T18:00:00Z",
+      "kind": "facts",
+      "plain": "Checks every fact in the script about the B-26 bombers",
+      "excluded_agents": [
+        "claudecode"
+      ]
+    },
+    {
+      "id": "J7821",
+      "title": "WW2 040 B-26: first score and script mark",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, night sweep, script locks) First score out of 10 and script mark out of 8 by orbit-with-ben 05_Analytics/scorecard/README.md. Give the line where a tired stranger would leave and each fix in exact words. The Chief reads it and locks: no second opinion. Park for the Chief. The rival check is repeated a week before 9 February. GBP 0.",
+      "ref": "",
+      "film": "040",
+      "stage": "script",
+      "after": "J7820",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T00:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T00:52Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Mark the script and its title, and name each fix by line",
+      "due": "2027-01-07T18:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Marks the script about the B-26 bombers before it is recorded"
     }
   ],
   "focus": [
