@@ -348487,17 +348487,22 @@
           "at": "2027-01-02T01:27Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Dual-ASR (Scribe 96.05%, Whisper base.en 91.52%, small.en spot-checks), opening timing (0:36.8-0:42.0 < 0:45), decode, loudness (-19.3 LUFS), and all 8 chapter tails complete; 0 concordant wrong words, 0 pickups needed"
+        },
+        {
+          "at": "2027-01-02T01:34Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: 37 files SHA-256 verified on NAS; ww2 PR #899 and sanitized OWB ledger PR #2543 opened; parking J7807 for Chief VO ruling"
         }
       ],
-      "remaining_action": "Preserve media and hashes on NAS, commit sanitized records and ledger PRs, park for Chief",
+      "remaining_action": "Await elected Chief (codex) VO ruling on uss_texas_vo_v01",
       "due": "2027-01-05T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the battleship hit off Cherbourg in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2027-01-02T01:27Z",
+        "at": "2027-01-02T01:34Z",
         "by": "gemini",
         "plan": [
           "Verify lock and run dry-run",
@@ -348505,7 +348510,7 @@
           "Run second transcriber, QA, and bounded pickups",
           "Copy to NAS, open PRs, park for Chief"
         ],
-        "note": "Dual-ASR (Scribe 96.05%, Whisper base.en 91.52%, small.en spot-checks), opening timing (0:36.8-0:42.0 < 0:45), decode, l"
+        "note": "37 files SHA-256 verified on NAS; ww2 PR #899 and sanitized OWB ledger PR #2543 opened; parking J7807 for Chief VO rulin"
       },
       "taskKeys": [
         "WW2:035"
