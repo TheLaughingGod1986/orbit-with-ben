@@ -351926,10 +351926,10 @@
       "stage": "edit",
       "after": "J7833",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2027-01-02T08:37Z",
+      "eta": "2027-01-02T10:37Z",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
       "result": "",
@@ -352018,6 +352018,11 @@
           "at": "2027-01-02T08:01Z",
           "by": "claudecode",
           "what": "released: Step 4/8 done: ww2 PR #928 a36ef430 (stacked on #927). D01-D06 drawn in pure PIL with stages switched on cue words (DIAGRAM_BUILDS_v01.json, 26 PNGs on NAS 03_Picture/J7839_diagrams_v01, SHA256SUMS verified); route land-tested; shot 45 uses new D02b side view so D02 does not repeat inside 60 s (renderer must read the drawing from DIAGRAM_BUILDS). Handoff jobs/reviews/J7839/HANDOFF.md run 4. Next: renderer from 033 render_picture_v02.py (QR at 421.68 s), detached render, music, mix, checks, NAS. Nothing running detached. Released at a clean point: the build is longer than one run."
+        },
+        {
+          "at": "2027-01-02T08:37Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Build the renderer (crops, quote cards, labels, QR), then the detached render",
