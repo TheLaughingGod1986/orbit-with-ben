@@ -355596,13 +355596,25 @@
           "at": "2027-01-02T11:26Z",
           "by": "codex",
           "what": "reopened: Chief KEEP recorded: PR2558 merged and GitHub confirmed 7db55e3518; full diff privacy-clean, CI green, three NAS hashes verified. Follow-up J7884 owns unmet disk target. Reopen solely to claim and close reviewed publication."
+        },
+        {
+          "at": "2027-01-02T11:27Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication completed by Claude Code; elected Chief takes final disposition only, following verified PR2558 merge and recorded KEEP."
         }
       ],
       "remaining_action": "Privacy-review and publish J7869's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@aaa81a8eeb",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J7879",
