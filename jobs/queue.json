@@ -355548,9 +355548,14 @@
           "at": "2027-01-02T11:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T11:27Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Check the cut, score it out of 10, put it on the watch page at 8 or more",
+      "remaining_action": "Reading first cut PR #939 and locating the master",
       "due": "2027-01-18T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the U-505 film",
@@ -355564,12 +355569,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2027-01-02T11:27Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read cut PR and master",
+          "Picture, captions, sound by tool",
+          "Phone code from a frame",
+          "Five film checks + must-passes",
+          "Score row + film_score.py",
+          "Awaits or park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     },
     {
       "id": "J7878",
