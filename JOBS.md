@@ -122,7 +122,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7841 | mini | open (after J7836) | – | – | 035 edit · assembly · WW2 035 USS Texas: first cut on the passed narration |  |
 | J7842 | mini | open (after J7841) | – | – | 035 edit · qa · WW2 035 USS Texas: independent check and film score of the first cut |  |
 | J7843 | mini | blocked | codex | – | 039 vo · vo · WW2 039 U-505: one sentence again, joined into the kept take |  |
-| J7845 | mini | open (after J7844) | – | – | 037 picture · assembly · WW2 037 M18 Hellcat: archive film and photographs for the locked script |  |
+| J7845 | mini | claimed | gemini | 2027-01-02T09:01Z | 037 picture · assembly · WW2 037 M18 Hellcat: archive film and photographs for the locked script |  |
 | J7846 | mini | open (after J7843) | – | – | 039 picture · assembly · WW2 039 U-505: archive film and photographs for the locked script |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
