@@ -352535,13 +352535,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T06:13Z",
-      "eta": "2027-01-02T06:43Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-02T05:34Z",
-      "result": "",
+      "result": "Chief ACCEPT publication handoff. WW2 PR 921 merged on main as 2f86100f (reviewed head 2f68ea5e, green check, role-identity metadata clean). Ruling comment 8300573279. Follow-up: close gathered parent J7808 to satisfy existing J7836 dependency; Gemini alone conducts independent picture KEEP/FIX with both gatherers excluded. No picture PASS, cut, spend or live change.",
       "history": [
         {
           "at": "2027-01-02T05:34Z",
@@ -352572,6 +352572,11 @@
           "at": "2027-01-02T06:13Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T06:14Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT publication handoff. WW2 PR 921 merged on main as 2f86100f (reviewed head 2f68ea5e, green check, role-identity metadata clean). Ruling comment 8300573279. Follow-up: close gathered parent J7808 to satisfy existing J7836 dependency; Gemini alone conducts independent picture KEEP/FIX with both gatherers excluded. No picture PASS, cut, spend or live change."
         }
       ],
       "remaining_action": "Privacy-review and publish J7808's commit, then park the PR for merge",
@@ -352593,7 +352598,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/921#issuecomment-8300573279"
     }
   ],
   "focus": [
