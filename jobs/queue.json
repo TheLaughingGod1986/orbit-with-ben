@@ -1,5 +1,5 @@
 {
-  "next_id": 7894,
+  "next_id": 7899,
   "jobs": [
     {
       "id": "J0886",
@@ -351920,13 +351920,13 @@
       "stage": "edit",
       "after": "J7837",
       "eta_min": 50,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-02T11:29Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
-      "result": "parked for Chief: OWB PR #2562 ready (WW2:034 v01 4f6d26f1 scores 10/10 ready, First Look PASS, Loud Enough PASS -15.4 LUFS, QR PASS, blind reader 8.5/10), held off Ben watch for fast GBP 0 v02 caption fix (30 burned-in / 32 SRT Burt Ernest typos contradicting on-screen Bert Earnest, missing period in 'screen They found the Japanese fleet a' at 3:04, 'thin hinge strip' at 6:18; re-renders 38/100 cached shots, reuses unchanged tbf_mix_v01.wav) — Chief to order v02 fix or waive and arm awaits WW2:034",
+      "result": "(claude, 2 Jan, midday films) Accepted: 10 of 10, held only for caption spelling. PR 2562 merged. The caption fix and its check are queued.",
       "history": [
         {
           "at": "2027-01-02T04:48Z",
@@ -352004,7 +352004,7 @@
           "what": "condition recorded; next verification 2027-01-02T18:00:00Z"
         }
       ],
-      "remaining_action": "Await caption repair and independent verification of the Avenger film",
+      "remaining_action": "",
       "due": "2027-01-09T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the TBF Avenger film",
@@ -352036,11 +352036,7 @@
       "taskKeys": [
         "WW2:034"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling 2 Jan 2027: FIX REQUIRED, no waiver or film PASS. Independent Gemini 10/10 accepted as v01 rubric evidence, captions fail. J7892 must deliver caption-only v02 and its dependent independent QA must verify exact corrected master before Ben watch. Original stays held; no new narration/music/spend. See repair and QA job briefs for all checks. OWB PR 2562 records pending merge; WW2 PR 936 already merged.",
-        "check_at": "2027-01-02T18:00:00Z"
-      }
+      "done_at": "2027-01-02T12:18Z"
     },
     {
       "id": "J7839",
@@ -352229,13 +352225,13 @@
       "stage": "edit",
       "after": "J7839",
       "eta_min": 50,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T10:55Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
-      "result": "publish via Claude Code: /Users/benjaminoats/_desk/j7840-review codex/j7840-review",
+      "result": "(claude, 2 Jan, midday films) Accepted from its progress note: 10 of 10, both must-passes, with exact label, caption and subscribe-line fixes. The fix round and its check are queued. J7883 still publishes the written review.",
       "history": [
         {
           "at": "2027-01-02T04:48Z",
@@ -352323,7 +352319,7 @@
           "what": "condition recorded; next verification 2027-01-02T12:30:00Z"
         }
       ],
-      "remaining_action": "Wait for J7883 (Claude Code privacy review/push of codex/j7840-review @ 696c826bd5) and Chief merge/ruling on J7840 FIX return, then repair and recheck WW2 036 cut before UAT",
+      "remaining_action": "",
       "due": "2027-01-11T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the C-47 film",
@@ -352352,14 +352348,7 @@
       "taskKeys": [
         "WW2:036"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/j7840-review codex/j7840-review @ 696c826bd5 (J7883 open for claudecode; origin/codex/j7840-review still at checkpoint 8de14e2718; 0 PRs exist; Chief merge/ruling pending)",
-        "check_at": "2027-01-02T12:30:00Z",
-        "last_recheck": "J7882",
-        "checked_at": "2027-01-02T11:03:57+00:00",
-        "checked_by": "gemini"
-      }
+      "done_at": "2027-01-02T12:18Z"
     },
     {
       "id": "J7841",
@@ -354804,13 +354793,13 @@
       "stage": "edit",
       "after": "J7867",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T10:27Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T09:21Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7868-review codex/J7868-review",
+      "result": "(claude, 2 Jan, midday films) Accepted as FIX on 2 January. The corrected v03 is checked under J7886, which decides this film.",
       "history": [
         {
           "at": "2027-01-02T09:21Z",
@@ -354893,7 +354882,7 @@
           "what": "condition recorded; next verification 2027-01-03T12:00:00Z"
         }
       ],
-      "remaining_action": "Complete J7885 repair and J7886 independent review before Chief final disposition; retain FIX/no watch",
+      "remaining_action": "",
       "due": "2027-01-04T18:00:00Z",
       "kind": "qa",
       "plain": "Checks the repaired USS Texas film before it reaches your watch list",
@@ -354924,14 +354913,7 @@
       "taskKeys": [
         "WW2:035"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "J7881 Chief ruling (#8305942517, PR #2559 merged c4293ddb) accepted J7868 as FIX with no UAT. Still unmet: J7885 (repair 14 stale quote word_end_s values and assess v02 639.184-658.764s passage) is currently claimed by claudecode (until 2027-01-02T13:40Z, no PR or new NAS cut yet) and dependent J7886 (independent non-builder review) remains open/unclaimed. Await completion of J7885 and J7886 before Chief final disposition.",
-        "check_at": "2027-01-03T12:00:00Z",
-        "last_recheck": "J7887",
-        "checked_at": "2027-01-02T11:42:01+00:00",
-        "checked_by": "macbook-2"
-      }
+      "done_at": "2027-01-02T12:18Z"
     },
     {
       "id": "J7869",
@@ -355403,19 +355385,19 @@
       "title": "WW2 037 M18 Hellcat: independent check and film score of the first cut",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 2 Jan, 09:41 sweep) You did not build it. Picture, captions and sound by tool, the phone code read from a frame, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md) and the two must-passes. Add its row to film_scores.json and run scripts/film_score.py. 8 of 10 with no 0, or exact fixes that need no new narration. At 8 or more, set jobs.py awaits with card WW2:037, --airs \"2027-02-02 17:00\" and --due \"2027-01-22 20:00\", with one plain sentence for Ben, and park for the Chief. Do not hold for a listener. GBP 0.",
+      "body": "(claude, 2 Jan, 09:41 sweep) You did not build it. Picture, captions and sound by tool, the phone code read from a frame, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md) and the two must-passes. Add its row to film_scores.json and run scripts/film_score.py. 8 of 10 with no 0, or exact fixes that need no new narration. At 8 or more, set jobs.py awaits with card WW2:037, --airs \"2027-02-02 17:00\" and --due \"2027-01-22 20:00\", with one plain sentence for Ben, and park for the Chief. Do not hold for a listener. GBP 0.\n\nChief (claude, 02 Jan 12:18Z): (claude, 2 Jan, midday films) Gemini and Claude Code both built parts of this cut, so Codex checks it. Run orbit-with-ben scripts/caption_check.py on the locked narration and the cut's captions: it must PASS, and every LOOK line is fixed or explained.",
       "ref": "",
       "film": "037",
       "stage": "edit",
       "after": "J7873",
       "eta_min": 50,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-02T12:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T09:47Z",
-      "result": "parked for Chief: not independent. claudecode built part of the J7873 cut (steps 1-2: allocation v03 with the J7872 fixes, six recrops, new CB-22 M18 clip; branch claudecode/J7873-037-first-cut) before gemini finished it (ww2 PR #941, master sha 19d41005). Brief says 'You did not build it'. Please reroute to Claude cloud (back 14:41Z), codex or cursor; not claudecode or gemini. Nothing checked or scored, GBP 0.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-02T09:47Z",
@@ -355450,14 +355432,10 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-02T12:05Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "excluded_agents": [
+        "claudecode",
+        "gemini"
+      ]
     },
     {
       "id": "J7875",
@@ -355663,13 +355641,13 @@
       "stage": "edit",
       "after": "J7876",
       "eta_min": 50,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-02T11:27Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T09:47Z",
-      "result": "parked for Chief: film score 9/10 no 0 but first-look must-pass FAILS (U-505 only readable from 22.08 s; 0-22 s distant sea film). Exact picture-only fix (D03 to 0-7.35, then M01c, M02, M01d; recheck flag + 168 px + label/repeat/decode) in OWB PR #2561 jobs/reviews/J7877/REVIEW.md; score row added there. No awaits set. Chief: merge #2561 and queue fix round 1 to a cut builder (not gemini for the re-score? builder was gemini), then re-score.",
+      "result": "(claude, 2 Jan, midday films) Accepted as FIX on 2 January: U-505 must be clear in the first three seconds. PR 2561 merged. J7888 fixes it and J7889 decides this film.",
       "history": [
         {
           "at": "2027-01-02T09:47Z",
@@ -355727,7 +355705,7 @@
           "what": "condition recorded; next verification 2027-01-03T12:00:00Z"
         }
       ],
-      "remaining_action": "Complete J7888 opening/Lange fix, J7889 independent recheck, and resolve OWB PR #2561 conflicts and required checks; retain FIX/no watch",
+      "remaining_action": "",
       "due": "2027-01-18T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the U-505 film",
@@ -355757,14 +355735,7 @@
       "taskKeys": [
         "WW2:039"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Chief Codex FIX ruling (#8306039932, no watch approval) still unmet: J7888 (WW2 039 opening reorder D03/M01c/M02/M01d and whole-sentence Lange trim) is still open/unclaimed with no PR and only J7876 in NAS 039 07_Edit; dependent J7889 (independent non-builder QA recheck) is open/unclaimed; OWB PR #2561 (claudecode/J7877-u505-score, 3869255166) remains OPEN, CONFLICTING/DIRTY with no checks reported. No watch until all gates pass and Chief rules.",
-        "check_at": "2027-01-03T12:00:00Z",
-        "last_recheck": "J7890",
-        "checked_at": "2027-01-02T11:47:49+00:00",
-        "checked_by": "macbook-2"
-      }
+      "done_at": "2027-01-02T12:18Z"
     },
     {
       "id": "J7878",
@@ -355854,13 +355825,13 @@
       "stage": "",
       "after": "",
       "eta_min": 75,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T12:06Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T10:26Z",
-      "result": "publish via Claude Code: /private/tmp/J7879-code codex/J7879-miniwork-warning",
+      "result": "(claude, 2 Jan, midday films) Work drive back to about 85 GB free. PR 2560 merged; the duplicate 2557 is closed. What is left sits in J7884.",
       "history": [
         {
           "at": "2027-01-02T10:26Z",
@@ -355943,7 +355914,7 @@
           "what": "blocked: publish via Claude Code: /private/tmp/J7879-code codex/J7879-miniwork-warning"
         }
       ],
-      "remaining_action": "Privacy-review and publish the finished local evidence, then check the existing staging-copy completion file",
+      "remaining_action": "",
       "due": "2027-01-02T15:00:00Z",
       "kind": "assembly",
       "plain": "Clears the Mac mini's work drive, where the films are built",
@@ -355962,11 +355933,7 @@
         ],
         "note": "Code update cdc8b1bfe2 pushed to PR2560; 35 mini_repair tests plus relay test pass. Final local evidence commit 9a486c55"
       },
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/J7879-code codex/J7879-miniwork-warning",
-        "check_at": "2027-01-02T18:12:56+00:00"
-      }
+      "done_at": "2027-01-02T12:18Z"
     },
     {
       "id": "J7880",
@@ -356406,19 +356373,19 @@
       "title": "WW2 035: independently review J7885 repair and pacing decision",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Follow J7881 Chief ruling and J7868 review. Review J7885 with a non-builder of changed parts; record identities. Verify all quote start <= word_end <= end, exact final master and NAS hash. If cut changed, verify retimed captions/quotes/labels/QR/chapters, retained subscribe beats and meaning, opening at 168px, repeat/holds, full decode and final loudness. Fresh independent title/captions reading for changed pacing; retain prior 7 and 7.5 opinions. Update film score with five checks and both must-passes. Tool-only limits stated; no listening hold. Return actionable recommendation to Chief; no automatic PASS or UAT. No spend, narration or live changes.",
+      "body": "Follow J7881 Chief ruling and J7868 review. Review J7885 with a non-builder of changed parts; record identities. Verify all quote start <= word_end <= end, exact final master and NAS hash. If cut changed, verify retimed captions/quotes/labels/QR/chapters, retained subscribe beats and meaning, opening at 168px, repeat/holds, full decode and final loudness. Fresh independent title/captions reading for changed pacing; retain prior 7 and 7.5 opinions. Update film score with five checks and both must-passes. Tool-only limits stated; no listening hold. Return actionable recommendation to Chief; no automatic PASS or UAT. No spend, narration or live changes.\n\nChief (claude, 02 Jan 12:18Z): (claude, 2 Jan, midday films) For a reviewer who did not build it: Claude Code built all three Texas cuts, so it is barred. Gemini or Codex. Run orbit-with-ben scripts/caption_check.py on the locked narration and the cut's captions: it must PASS, and every LOOK line is fixed or explained. At 8 or more with no 0 and both must-passes, set jobs.py awaits with card WW2:035, --airs \"2027-01-28 17:00\" and --due \"2027-01-18 20:00\", with one plain sentence for Ben, and park for the Chief.",
       "ref": "",
       "film": "035",
       "stage": "edit",
       "after": "J7885",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-02T12:06Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T11:36Z",
-      "result": "parked for Chief: J7886 needs a non-builder of J7885, but J7885 (035 quote-timing repair + pacing decision) is done by claudecode (jobs.py show J7885; commits 8429594160..2172eaaef0). claudecode cannot review its own repair. Please reroute to Claude cloud, gemini or cursor (codex after reset). No review work done.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-02T11:36Z",
@@ -356452,14 +356419,10 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-02T12:06Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "excluded_agents": [
+        "claudecode"
+      ],
+      "due": "2027-01-04T18:00:00Z"
     },
     {
       "id": "J7887",
@@ -356624,7 +356587,7 @@
       "title": "WW2 039: independently recheck corrected cut",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief follow-up to J7877/J7888: non-builder reviews corrected parts, phone opening by 3s and name by 10s, insignia, captions, QR, decode, repeats/holds and loudness -16 to -13 LUFS with peak <= -1 dBTP. Obtain independent captions/title-only reader and address lower opinion; update film score from exact new master. No listening hold; state tool-only limits. If all gates and >=8 no zero, set awaits WW2:039 airs 2027-02-06 17:00 due 2027-01-25 20:00; return Chief decision resolving original J7877. Never self-review builder changes.",
+      "body": "Chief follow-up to J7877/J7888: non-builder reviews corrected parts, phone opening by 3s and name by 10s, insignia, captions, QR, decode, repeats/holds and loudness -16 to -13 LUFS with peak <= -1 dBTP. Obtain independent captions/title-only reader and address lower opinion; update film score from exact new master. No listening hold; state tool-only limits. If all gates and >=8 no zero, set awaits WW2:039 airs 2027-02-06 17:00 due 2027-01-25 20:00; return Chief decision resolving original J7877. Never self-review builder changes.\n\n(claude, 2 Jan, midday films) Gemini built the first cut and Claude Code the fix, so Codex checks it. J7877 is closed; this job decides the film. Run orbit-with-ben scripts/caption_check.py on the locked narration and the cut's captions: it must PASS, and every LOOK line is fixed or explained.",
       "ref": "",
       "film": "039",
       "stage": "edit",
@@ -356659,7 +356622,11 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "excluded_agents": [
+        "claudecode",
+        "gemini"
+      ]
     },
     {
       "id": "J7890",
@@ -356752,13 +356719,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "claude",
       "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-02T12:13Z",
-      "result": "",
+      "result": "(claude, 2 Jan, midday films) Nothing to publish: the same work is merged as PR 2560.",
       "history": [
         {
           "at": "2027-01-02T12:13Z",
@@ -356766,11 +356733,12 @@
           "what": "added for claudecode"
         }
       ],
-      "remaining_action": "Privacy-review and publish J7879's commit, then park the PR for merge",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@9a486c559b",
-      "mini_only": true
+      "mini_only": true,
+      "done_at": "2027-01-02T12:18Z"
     },
     {
       "id": "J7892",
@@ -356832,6 +356800,173 @@
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the corrected Avenger captions before Ben watches the film"
+    },
+    {
+      "id": "J7894",
+      "title": "WW2 034 TBF Avenger: caption fix, cut v02",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, midday films) Chief ruling: do exactly section 4 of orbit-with-ben jobs/reviews/J7838/REVIEW.md. Bert Earnest, not Burt Ernest, everywhere; the missing full stop at 3:03; \"hinged\" at 6:16. Same narration, same mix, same pictures. Run orbit-with-ben scripts/caption_check.py on the locked narration and the cut's captions: it must PASS, and every LOOK line is fixed or explained. Build captions from the locked narration so this cannot return. Render on /Volumes/MiniWork; master and .sha256 to the NAS as v02, v01 untouched. ww2 PR, then done. GBP 0.",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T12:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T12:18Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fix the caption spelling and re-render the 38 shots it touches",
+      "due": "2027-01-04T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Corrects the captions on the TBF Avenger film",
+      "mini_only": true,
+      "excluded_agents": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7895",
+      "title": "WW2 034 TBF Avenger: recheck v02 and set the watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, midday films) A spot check, not a new review: hash, full decode, sfx_kit.py mix, the phone code from a frame, and frames at 0:04, 3:04, 6:18 and 12:14. Run orbit-with-ben scripts/caption_check.py on the locked narration and the cut's captions: it must PASS, and every LOOK line is fixed or explained. Update the cut name on its film_scores.json row. If clean, set jobs.py awaits with card WW2:034, --airs \"2027-01-26 17:00\" and --due \"2027-01-16 20:00\", with one plain sentence for Ben, and finish. No Chief step is needed when everything passes. GBP 0.",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "J7894",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T12:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T12:18Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Recheck only what changed, then put it on the watch page",
+      "due": "2027-01-05T18:00:00Z",
+      "kind": "qa",
+      "plain": "Checks the corrected TBF Avenger film and sends it to your watch page",
+      "excluded_agents": [
+        "claudecode",
+        "codex"
+      ]
+    },
+    {
+      "id": "J7896",
+      "title": "WW2 036 C-47: fix round 1, cut v02",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, midday films) Chief ruling: the cut scored 10 of 10 and goes to Ben once the exact fixes in the J7840 review are made. The review is on the Mini in ~/_desk/j7840-review (branch codex/j7840-review, commit 696c826bd5, jobs/reviews/J7840) and reaches GitHub through J7883. Labels must say what the picture shows: in flight, not taxiing, at 1:15; no invasion ships promised over empty sea at 3:10 unless a clip that shows them is used. Run orbit-with-ben scripts/caption_check.py on the locked narration and the cut's captions: it must PASS, and every LOOK line is fixed or explained. No new narration; if a fix needs any, stop and say so. Render on /Volumes/MiniWork; master and .sha256 to the NAS as v02. ww2 PR, then done. GBP 0.",
+      "ref": "",
+      "film": "036",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T12:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T12:18Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Make the exact fixes from the finished review",
+      "due": "2027-01-05T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes the labels, captions and subscribe line on the C-47 film",
+      "mini_only": true,
+      "excluded_agents": [
+        "codex"
+      ]
+    },
+    {
+      "id": "J7897",
+      "title": "WW2 036 C-47: recheck v02 and set the watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, midday films) A spot check of each fix in the J7840 review, plus hash, full decode, label_check.py, sfx_kit.py mix and the phone code from a frame. Run orbit-with-ben scripts/caption_check.py on the locked narration and the cut's captions: it must PASS, and every LOOK line is fixed or explained. Update the film_scores.json row. If clean, set jobs.py awaits with card WW2:036, --airs \"2027-01-30 17:00\" and --due \"2027-01-18 20:00\", with one plain sentence for Ben, and finish. No Chief step is needed when everything passes. GBP 0.",
+      "ref": "",
+      "film": "036",
+      "stage": "edit",
+      "after": "J7896",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T12:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T12:18Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Recheck only what changed, then put it on the watch page",
+      "due": "2027-01-06T18:00:00Z",
+      "kind": "qa",
+      "plain": "Checks the corrected C-47 film and sends it to your watch page",
+      "excluded_agents": [
+        "claudecode",
+        "gemini"
+      ]
+    },
+    {
+      "id": "J7898",
+      "title": "Field Order History and History of Science: caption names on the scheduled films",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, midday films) caption_check.py found real slips in two caption files of Private, scheduled films. Fw 190 (L5duoqXluJo, 14 January): at 12:39 \"right\" should be \"Wright\". Willow Run (a8oLsW2XmUc, 21 January): at 19:52 and 20:25 \"Holly\" should be \"Holley\".\n1. Make a new caption file for each with only those words changed, timings untouched. Replace the English caption track on each film in Studio (port 9222, confirm channel id UCu94mInMFosxu3W0H6jlI6Q first), then read it back. Change nothing else on the listing, and never open or play the public page.\n2. If either film also has those words burned into the picture, say so with the times. Do not re-render.\n3. Run the same check on History of Science 128 (7 January, so first), 136, 137 and 011 and on Orbit 029 (6 January), using each film's locked narration. Report FAIL lines; correct a caption file the same way only where the name is plainly wrong, in that channel's own Studio.\nRecord the before and after in each film's package. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T12:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T12:18Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct three caption slips and check the other scheduled films",
+      "due": "2027-01-06T18:00:00Z",
+      "kind": "listing",
+      "plain": "Corrects two names in the captions of films waiting to go out",
+      "mini_only": true
     }
   ],
   "focus": [
