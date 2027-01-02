@@ -354864,13 +354864,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2027-01-02T10:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T09:47Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7869-records codex/J7869-disk-recovery",
+      "result": "",
       "history": [
         {
           "at": "2027-01-02T09:47Z",
@@ -354911,6 +354911,11 @@
           "at": "2027-01-02T10:25Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7869-records codex/J7869-disk-recovery"
+        },
+        {
+          "at": "2027-01-02T11:27Z",
+          "by": "codex",
+          "what": "reopened: Publication hold satisfied: PR2558 merged 7db55e3518; Chief KEEP recorded on completed J7878 after independent NAS checks. Residual unmet disk target delegated to J7884. Reopen only to record accepted recovery completion."
         }
       ],
       "remaining_action": "Publish the completed disk-recovery records",
@@ -354918,27 +354923,7 @@
       "kind": "assembly",
       "plain": "Frees space on the Mac mini before its disk fills up",
       "mini_only": true,
-      "urgent": true,
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2027-01-02T10:24Z",
-        "by": "codex",
-        "plan": [
-          "Check Chrome clones",
-          "Clear safe caches and finished scratch",
-          "Evict eligible iCloud copies",
-          "Check archived film duplicates",
-          "Check snapshots",
-          "Identify growth and report"
-        ],
-        "note": "Recovered about 7 GiB: 40 safe finished worktrees and 325,885,674 bytes of verified narration duplicates. Final free spa"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7869-records codex/J7869-disk-recovery",
-        "check_at": "2027-01-02T16:25:11+00:00"
-      }
+      "urgent": true
     },
     {
       "id": "J7870",
