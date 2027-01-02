@@ -356331,13 +356331,13 @@
       "stage": "edit",
       "after": "J7885",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2027-01-02T12:06Z",
-      "eta": "2027-01-02T14:06Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T11:36Z",
-      "result": "",
+      "result": "parked for Chief: J7886 needs a non-builder of J7885, but J7885 (035 quote-timing repair + pacing decision) is done by claudecode (jobs.py show J7885; commits 8429594160..2172eaaef0). claudecode cannot review its own repair. Please reroute to Claude cloud, gemini or cursor (codex after reset). No review work done.",
       "history": [
         {
           "at": "2027-01-02T11:36Z",
@@ -356353,6 +356353,11 @@
           "at": "2027-01-02T12:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T12:07Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J7886 needs a non-builder of J7885, but J7885 (035 quote-timing repair + pacing decision) is done by claudecode (jobs.py show J7885; commits 8429594160..2172eaaef0). claudecode cannot review its own repair. Please reroute to Claude cloud, gemini or cursor (codex after reset). No review work done."
         }
       ],
       "remaining_action": "Review J7885 evidence with a checker who did not produce its changed parts",
