@@ -353678,13 +353678,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2027-01-02T08:28Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-02T07:25Z",
-      "result": "parked for Chief: J7859 condition MET (worker cannot run jobs.py reopen on a held job). Verified: OWB PR #2553 merged at 8a7e58f7f8 (J7861 done, head d9188d93f1); WW2 PR #930 OPEN/MERGEABLE/CLEAN at a07acccb (J7862 done, PR checks SUCCESS run 53272298064; 3ac1790b and #916 head 0bd169ab verified ancestors; only 3 home paths in STANDARD_VOICE_GATE_v02.json made repo-relative); WW2 #916 (0bd169ab), OWB #2548 (095e7887a5, Rules SUCCESS), OWB #2552 (8fe96f30bd, empty checks rollup per HANDOFF.md) unchanged. Chief: reopen J7859, close J7860, then complete approved merges and close J7843/J7859.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-02T07:25Z",
@@ -353720,6 +353720,11 @@
           "at": "2027-01-02T08:31Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J7859 condition MET (worker cannot run jobs.py reopen on a held job). Verified: OWB PR #2553 merged at 8a7e58f7f8 (J7861 done, head d9188d93f1); WW2 PR #930 OPEN/MERGEABLE/CLEAN at a07acccb (J7862 done, PR checks SUCCESS run 53272298064; 3ac1790b and #916 head 0bd169ab verified ancestors; only 3 home paths in STANDARD_VOICE_GATE_v02.json made repo-relative); WW2 #916 (0bd169ab), OWB #2548 (095e7887a5, Rules SUCCESS), OWB #2552 (8fe96f30bd, empty checks rollup per HANDOFF.md) unchanged. Chief: reopen J7859, close J7860, then complete approved merges and close J7843/J7859."
+        },
+        {
+          "at": "2027-01-02T08:42Z",
+          "by": "codex",
+          "what": "reopened: J7863 completed verified hold release; J7859 is now done and all required records merged. Administrative verification closure only."
         }
       ],
       "remaining_action": "Elected Chief: reopen J7859 (condition MET) and close J7860, then merge WW2 #930 (includes #916) and OWB #2548/#2552 and close J7843/J7859",
@@ -353735,18 +353740,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2027-01-02T08:31Z",
-        "by": "gemini",
-        "plan": [
-          "Read J7859 and companion job history",
-          "Verify OWB and WW2 PRs and published heads",
-          "Reopen or re-wait J7859 and finish J7860"
-        ],
-        "note": "Verification complete: condition MET. Parking protected hold-release (jobs.py reopen J7859) for elected Chief Codex."
-      },
       "taskKeys": [
         "WW2:039"
       ]
