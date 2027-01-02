@@ -353792,20 +353792,33 @@
           "at": "2027-01-02T08:26Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T08:27Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: J7859 blocked (not cancelled); branch not yet on remote; head 3ac1790b verified"
         }
       ],
-      "remaining_action": "Privacy-review and publish the completed WW2 acceptance branch, then return its PR to Chief",
+      "remaining_action": "Privacy review of the WW2 acceptance branch diff",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the checked U-505 narration records for the final studio decision",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T08:26Z",
+        "of": 4,
+        "at": "2027-01-02T08:27Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify head and job state",
+          "Privacy review of diff",
+          "Push and open PR",
+          "Checks and report"
+        ],
+        "note": "J7859 blocked (not cancelled); branch not yet on remote; head 3ac1790b verified"
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     }
   ],
   "focus": [
