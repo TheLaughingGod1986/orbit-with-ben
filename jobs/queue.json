@@ -353213,16 +353213,21 @@
           "at": "2027-01-02T07:10Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read WW2 PR #916 (0bd169ab), RECORDING_v03.md, all *_v03 records, J7851 PR #2550, and J7830 review"
+        },
+        {
+          "at": "2027-01-02T07:11Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Verified exact +1.748s (83,904 frames) delta, byte-identical prefix/suffix, quiet head cut (-91.46/-83.52 dB, 1 LSB step, 0 old onset), and 5/5 local-NAS SHA-256 matches"
         }
       ],
-      "remaining_action": "Independently verify PCM splice boundaries, prefix/suffix identity, and local/NAS hashes",
+      "remaining_action": "Verify TIMINGS_v03, ffmpeg decode, loudness, and independent dual-transcriber checks",
       "for": "gemini",
       "kind": "review",
       "plain": "Check the corrected U-505 narration join before the Chief decides on the voice",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2027-01-02T07:10Z",
+        "at": "2027-01-02T07:11Z",
         "by": "gemini",
         "plan": [
           "Read PR #916 & v03 records",
@@ -353231,7 +353236,7 @@
           "Assess 19 gate flags & lay/laid",
           "Write REVIEW.md PR & update J7843"
         ],
-        "note": "Read WW2 PR #916 (0bd169ab), RECORDING_v03.md, all *_v03 records, J7851 PR #2550, and J7830 review"
+        "note": "Verified exact +1.748s (83,904 frames) delta, byte-identical prefix/suffix, quiet head cut (-91.46/-83.52 dB, 1 LSB step"
       },
       "taskKeys": [
         "WW2:039"
