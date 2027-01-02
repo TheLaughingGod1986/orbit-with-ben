@@ -350568,15 +350568,20 @@
           "at": "2027-01-02T04:05Z",
           "by": "codex",
           "what": "step 1 of 4 done: First two of four unchanged-text API sections recorded. Initial 13664-character request rejected by provider limit; NAS retry stopped before generation because NFS flock unsupported. Local guarded recording is active in tmux J7827-voice-local; independent checks wait in J7827-check. No second active recorder."
+        },
+        {
+          "at": "2027-01-02T04:08Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Recorded unchanged v07; 1058.98 seconds, Scribe 96.86%, -19.2 LUFS. Independent Whisper and standard gates running. Raw account-wide receipt stays private; sanitized ledger prepared in own worktree."
         }
       ],
-      "remaining_action": "Finish recording, then verify both transcriptions and audio measurements",
+      "remaining_action": "Inspect dual transcripts, timing, decode and endpoint gates",
       "kind": "vo",
       "plain": "Records and checks the narration for the U-505 boarding film",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2027-01-02T04:05Z",
+        "at": "2027-01-02T04:08Z",
         "by": "codex",
         "plan": [
           "Verify lock and existing takes",
@@ -350584,7 +350589,7 @@
           "Run tool checks",
           "Commit receipts and hand over"
         ],
-        "note": "First two of four unchanged-text API sections recorded. Initial 13664-character request rejected by provider limit; NAS "
+        "note": "Recorded unchanged v07; 1058.98 seconds, Scribe 96.86%, -19.2 LUFS. Independent Whisper and standard gates running. Raw "
       },
       "taskKeys": [
         "WW2:039"
