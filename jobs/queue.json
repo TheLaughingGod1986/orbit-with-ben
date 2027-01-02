@@ -353198,20 +353198,33 @@
           "at": "2027-01-02T07:09Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T07:09Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 039: independent review of J7855 v03 pickup re-splice",
+      "remaining_action": "Read PR #916, v03 records, and J7851 context",
       "for": "gemini",
       "kind": "review",
       "plain": "Check the corrected U-505 narration join before the Chief decides on the voice",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-02T07:09Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR #916 & v03 records",
+          "Verify PCM, boundaries & NAS hashes",
+          "Verify timings, decode, ASR & loudness",
+          "Assess 19 gate flags & lay/laid",
+          "Write REVIEW.md PR & update J7843"
+        ]
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     },
     {
       "id": "J7859",
