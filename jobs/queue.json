@@ -352316,9 +352316,14 @@
           "at": "2027-01-02T08:58Z",
           "by": "codex",
           "what": "step 2 of 3 done: Exact SHA-256, full decode, 193 captions, five QR frames and -15.4 LUFS/-1.6 dBTP verified. First-look phone test fails; S008 pillarbox also fails first-minute full-bleed rule."
+        },
+        {
+          "at": "2027-01-02T09:01Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Review and score committed as 6ea38a6140. Formula 10/10 but first-look FAIL; independent keep-watching 7/10. No UAT. 34 film-score/privacy tests passed. Direct push rejected; prescribed publication handoff follows."
         }
       ],
-      "remaining_action": "Record film score and exact picture fixes; return the cut for correction",
+      "remaining_action": "Publish the completed review through Claude Code, then correct the named picture failures",
       "due": "2027-01-13T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the USS Texas film",
@@ -352331,16 +352336,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2027-01-02T08:58Z",
+        "at": "2027-01-02T09:01Z",
         "by": "codex",
         "plan": [
           "Locate cut and evidence",
           "Check picture captions and sound",
           "Score and record review"
         ],
-        "note": "Exact SHA-256, full decode, 193 captions, five QR frames and -15.4 LUFS/-1.6 dBTP verified. First-look phone test fails;"
+        "note": "Review and score committed as 6ea38a6140. Formula 10/10 but first-look FAIL; independent keep-watching 7/10. No UAT. 34 "
       },
       "excluded_agents": [
         "claudecode"
