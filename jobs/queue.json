@@ -353233,14 +353233,19 @@
           "at": "2027-01-02T07:13Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Verified TIMINGS_v03 (0.000000s shift error across all 4 parts & 2,376 words, monotonic, closing ask 1048.008-1060.676), clean ffmpeg decode, ebur128 loudness (-18.9/-19.1/-19.5 LUFS, max 0.40 LU), and dual-transcriber 21/21 exact match (Scribe v2 + independent faster-whisper small.en & small)"
+        },
+        {
+          "at": "2027-01-02T07:13Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Completed independent audit of all 19 raw gate flags (12 inherited J7830/J7843 + 7 canonical_dates double-the bug on shifted chunk boundaries; 0 flags in replaced span) and 8-crop dual-model lay/laid analysis"
         }
       ],
-      "remaining_action": "Finish independent audit of all 19 raw gate flags and lay/laid, then draft REVIEW.md PR",
+      "remaining_action": "Write jobs/reviews/J7858/REVIEW.md PR, update parent J7843, mark J7858 done, and post thread report",
       "for": "gemini",
       "kind": "review",
       "plain": "Check the corrected U-505 narration join before the Chief decides on the voice",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
         "at": "2027-01-02T07:13Z",
         "by": "gemini",
@@ -353251,7 +353256,7 @@
           "Assess 19 gate flags & lay/laid",
           "Write REVIEW.md PR & update J7843"
         ],
-        "note": "Verified TIMINGS_v03 (0.000000s shift error across all 4 parts & 2,376 words, monotonic, closing ask 1048.008-1060.676),"
+        "note": "Completed independent audit of all 19 raw gate flags (12 inherited J7830/J7843 + 7 canonical_dates double-the bug on shi"
       },
       "taskKeys": [
         "WW2:039"
