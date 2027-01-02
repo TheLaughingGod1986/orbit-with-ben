@@ -350886,9 +350886,14 @@
           "at": "2027-01-02T04:17Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-02T04:18Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read J7827 wt receipts, manifest, and NAS_VERIFIED.json (24/24 verified, exit 0); confirmed native audio_input via read_file AudioOptions."
         }
       ],
-      "remaining_action": "Inspecting J7827 receipts, manifests, and NAS verification status",
+      "remaining_action": "Auditing source identity, 4-group token equivalence, decode, timings, and NAS hashes",
       "kind": "review",
       "plain": "Check the U-boat narration and resolve the flagged words before pictures begin",
       "rerouted_from": {
@@ -350900,9 +350905,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-02T04:17Z",
+        "at": "2027-01-02T04:18Z",
         "by": "gemini",
         "plan": [
           "Inspect J7827 receipts and NAS verify",
@@ -350910,7 +350915,8 @@
           "Inspect 15 flags, variants and audio evidence",
           "Write independent review report",
           "Park decision for Chief and post report"
-        ]
+        ],
+        "note": "Read J7827 wt receipts, manifest, and NAS_VERIFIED.json (24/24 verified, exit 0); confirmed native audio_input via read_"
       },
       "taskKeys": [
         "WW2:039"
