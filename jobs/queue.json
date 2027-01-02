@@ -353109,16 +353109,21 @@
           "at": "2027-01-02T07:03Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-02T07:05Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read OWB Studio metrics: 26 longs, 112 Shorts (0 missing)"
         }
       ],
-      "remaining_action": "Inspect Studio read tools and verify CDP 9223 / HOS Studio sessions",
+      "remaining_action": "Read HOS Studio metrics from signed-in HOS Studio session",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-02T07:03Z",
+        "at": "2027-01-02T07:05Z",
         "by": "gemini",
         "plan": [
           "Check Studio sessions and read OWB metrics",
@@ -353126,7 +353131,8 @@
           "Write studio_ctr.json and run studio_reach.py morning",
           "Rebuild analytics report and publish board",
           "Commit results and finish J7857"
-        ]
+        ],
+        "note": "Read OWB Studio metrics: 26 longs, 112 Shorts (0 missing)"
       }
     },
     {
