@@ -354719,18 +354719,23 @@
           "at": "2027-01-02T10:16Z",
           "by": "codex",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-02T10:18Z",
+          "by": "codex",
+          "what": "step 2 of 6 done: Chrome clones all report open files and were preserved. Safe cache/worktree cleanup completed; internal free space about 3.4 GiB."
         }
       ],
-      "remaining_action": "Recover safe disk space and identify recent disk growth",
+      "remaining_action": "Check eligible iCloud cuts and archived duplicates, then diagnose recent growth",
       "due": "2027-01-02T13:00:00Z",
       "kind": "assembly",
       "plain": "Frees space on the Mac mini before its disk fills up",
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 6,
-        "at": "2027-01-02T10:16Z",
+        "at": "2027-01-02T10:18Z",
         "by": "codex",
         "plan": [
           "Check Chrome clones",
@@ -354739,7 +354744,8 @@
           "Check archived film duplicates",
           "Check snapshots",
           "Identify growth and report"
-        ]
+        ],
+        "note": "Chrome clones all report open files and were preserved. Safe cache/worktree cleanup completed; internal free space about"
       }
     },
     {
