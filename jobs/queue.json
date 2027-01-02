@@ -1,5 +1,5 @@
 {
-  "next_id": 7827,
+  "next_id": 7828,
   "jobs": [
     {
       "id": "J0886",
@@ -350363,6 +350363,35 @@
         "note": "Chief ruling recorded on PR 908; checked head merged as 7176580f; no upload authorised."
       },
       "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/908#issuecomment-8297146521"
+    },
+    {
+      "id": "J7827",
+      "title": "WW2 039 U-505: record locked v07 and verify the voice take",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief Codex J7819: record WW2 039 U-505 from merged 01_Script/NARRATION_v07.txt only, SHA256 2fec8e407542c43fe6d0499fa4577cf59ee9ac34f8e42b20d3f615aeded46fed; 2341 words, 13665 raw Unicode characters. Read J7819_CHIEF_LOCK.md and current WW2 rules. Verify file hash and reuse any already completed valid take before generating. Use approved Ben Orbit Narrator via repo vo_take.py API only, dry run first, under existing voice lock. Check live prepaid balance and reservations; no overage, top-up or new spend. If credits are insufficient, typed credits wait naming balance/requirement and reset check. Preserve both subscribe asks; no words changed. Run text/timing, Scribe plus second transcriber, decode, loudness and standard voice gates; tool-only checks are sufficient for handover, never claim listening without input. Store take receipt and verified durable media paths, hand to review, not a self-PASS. After completion the Chief queues picture work from v07/actual VO; do not use historical v06 timing estimates. No uploads, scheduling or Ben approval request.\n",
+      "ref": "",
+      "film": "039",
+      "stage": "vo",
+      "after": "J7819",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T03:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T03:22Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify locked script and available voice credit, then record and check the take",
+      "kind": "vo",
+      "plain": "Records and checks the narration for the U-505 boarding film"
     }
   ],
   "focus": [
