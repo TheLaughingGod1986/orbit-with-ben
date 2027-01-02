@@ -354349,13 +354349,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T09:20Z",
-      "eta": "2027-01-02T09:50Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-02T09:01Z",
-      "result": "",
+      "result": "Chief review complete: owner PR 2555 merged to main as f50a40f03efabeb90561a408a020f61498bf56df from exact head 6ea38a6140, role-identity/privacy checks clean. Full 9-file diff and failed-shot stills reviewed; 34 local tests passed. No-CI exception limited to intentionally excluded data paths. Uphold J7842 FIX: first-look and full-bleed failures, lower independent 7/10 retained; no film PASS or UAT. Follow-up J7867 corrects pictures and assesses pacing without new narration; J7868 independently rechecks after J7867. J7842 publication hold is now satisfied and its completed FIX review can close. No external wait, spend or live changes.",
       "history": [
         {
           "at": "2027-01-02T09:01Z",
@@ -354391,6 +354391,11 @@
           "at": "2027-01-02T09:21Z",
           "by": "codex",
           "what": "step 3 of 3 done: Chief review only: PR 2555 merged f50a40f03e; 34 tests passed. Existing FIX retained. J7867 rebuild and dependent QA queued; no UAT."
+        },
+        {
+          "at": "2027-01-02T09:21Z",
+          "by": "codex",
+          "what": "done: Chief review complete: owner PR 2555 merged to main as f50a40f03efabeb90561a408a020f61498bf56df from exact head 6ea38a6140, role-identity/privacy checks clean. Full 9-file diff and failed-shot stills reviewed; 34 local tests passed. No-CI exception limited to intentionally excluded data paths. Uphold J7842 FIX: first-look and full-bleed failures, lower independent 7/10 retained; no film PASS or UAT. Follow-up J7867 corrects pictures and assesses pacing without new narration; J7868 independently rechecks after J7867. J7842 publication hold is now satisfied and its completed FIX review can close. No external wait, spend or live changes."
         }
       ],
       "remaining_action": "Publication and Chief review complete; picture rebuild and independent recheck are queued.",
