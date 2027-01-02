@@ -112,7 +112,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7736 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J7767 | mini | blocked | gemini | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
 | J7825 | mini | blocked | claudecode | – | studio · Field Order History channel page: set the chosen banner and the About text |  |
-| J7837 | mini | claimed | claudecode | 2027-01-02T12:40Z | 034 edit · assembly · WW2 034 TBF Avenger: first cut on the passed narration |  |
 | J7838 | mini | open (after J7837) | – | – | 034 edit · qa · WW2 034 TBF Avenger: independent check and film score of the first cut |  |
 | J7840 | mini | open (after J7839) | – | – | 036 edit · for codex · qa · `gpt-6-astra` · WW2 036 C-47: independent check and film score of the first cut |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
