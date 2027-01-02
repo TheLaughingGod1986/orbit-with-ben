@@ -354729,10 +354729,10 @@
       "stage": "",
       "after": "",
       "eta_min": 25,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-02T10:06Z",
+      "eta": "2027-01-02T10:31Z",
       "created_by": "claude",
       "created_at": "2027-01-02T09:47Z",
       "result": "",
@@ -354741,6 +354741,11 @@
           "at": "2027-01-02T09:47Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2027-01-02T10:06Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Deploy the board page and check it",
@@ -354748,7 +354753,15 @@
       "kind": "studio",
       "plain": "Updates the studio board so your taps reach the new message thread",
       "mini_only": true,
-      "urgent": true
+      "urgent": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T10:06Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7871",
