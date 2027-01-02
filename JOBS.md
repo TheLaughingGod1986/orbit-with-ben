@@ -114,7 +114,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7767 | mini | blocked | gemini | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
 | J7808 | mini | blocked | codex | – | 035 picture · assembly · WW2 035 USS Texas: archive film and photographs for the locked script |  |
 | J7825 | mini | blocked | claudecode | – | studio · Field Order History channel page: set the chosen banner and the About text |  |
-| J7835 | mini | claimed | gemini | 2027-01-02T06:39Z | 034 picture · for gemini · review · WW2 034 TBF Avenger: picture review |  |
 | J7836 | mini | open (after J7808) | – | – | 035 picture · for gemini · review · WW2 035 USS Texas: picture review |  |
 | J7837 | mini | open (after J7835) | – | – | 034 edit · assembly · WW2 034 TBF Avenger: first cut on the passed narration |  |
 | J7838 | mini | open (after J7837) | – | – | 034 edit · qa · WW2 034 TBF Avenger: independent check and film score of the first cut |  |
@@ -136,9 +135,9 @@ Recently finished:
 - J7851 done: WW2 039 U-505: independently check the repaired one-sentence take (FIX (tool-only, no listening). Parent J7843 review ref: OWB PR #2550 jobs/reviews/J7851/REVIEW.md. Head splice at 433.772 keeps ~72 ms of old 'Nine' onset (v01 onset 433.70) then steps -8207->0 in one sample; pickup trim 0.100 also cuts into its onset (~0.07). Re-splice from same pickup (old cut ~433.66, pickup trim ~0.03), no new TTS. Verified: v08 hash + one-sentence diff, local/NAS/manifest hashes, prefix/suffix PCM identical, +1.800 s exact, parts shifted, timings monotonic, own Whisper 21/21 exact, loudness within 1 LU, decode. 14 raw gate FAILs inherited in identical PCM; crops recover Dakar + scuttling phrase; lay/laid still misheard in crop, left for Chief. Chief: VO disposition, PRs #916 / #2548 / #2550.)
 - J7848 done: WW2 039 U-505: three thumbnails for the locked title (done)
 - J7847 done: WW2 037 M18 Hellcat: three thumbnails, one the coloured crew photograph (done)
+- J7835 done: WW2 034 TBF Avenger: picture review (done)
 - J7834 done: J7830: privacy-review and publish prepared Chief handoff (Privacy review clean (one file jobs/reviews/J7830/CHIEF_RULING.md + 2 commit msgs: no home paths, secrets, emails or private links; nothing removed). Published branch codex/J7830-chief-ruling as PR #2547 https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2547 for J7830: proposed FIX awaiting returned Chief Claude's ruling. Not merged; no VO PASS, credits or pickups authorized. PR2546 and J7827 untouched.)
 - J7833 done: WW2 036 C-47: independent picture review of the archive harvest and allocation (done)
 - J7832 done: Publish J7827 via Claude Code after privacy review (1bdd687331) ((claude, 2 Jan, 04:41 sweep) ww2 PR 914 is merged and the ledger lines are on OWB main.)
 - J7831 done: Verify condition for J7827 (Condition unmet: WW2 PR #914 open/unmerged (parked for Chief, J7832), OWB ledger branch codex/J7827-voice-ledger unpublished, J7830 review in progress. J7827 kept blocked; wait --recheck J7831 recorded, check 08:30Z.)
 - J7830 done: WW2 039 U-505: independently review v07 voice and failed text flags ((claude, 2 Jan, 04:41 sweep) Review recorded (OWB PR 2546, merged).)
-- J7829 done: Verify condition for J7822 (UNMET: J7822 remains blocked on dependency J7828 (still open/unclaimed). Verified WW2 PR #912 (59018605, OPEN/CLEAN), OWB PR #2545 (645bbb21, OPEN), ww2 034 status.json (vo=review), and LOCK.md v06 hash (c6e12a40) intact; Codex independent NAS probe (#8298055343) stands. Recorded wait on J7822 with --type dependency --check-at 2027-01-02T05:00:00Z --recheck J7829. GBP 0; no merge, spend, upload, listening, or PASS claimed.)
