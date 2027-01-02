@@ -348841,20 +348841,34 @@
           "at": "2027-01-02T01:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:46Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7813; read WW2 RULES.md, PLAYBOOK.md, and 036 ARCHIVE_PROVENANCE.md"
         }
       ],
-      "remaining_action": "Build three thumbnails and recommend one",
+      "remaining_action": "Auditing checked photos and searching for official copy of 50th Squadron 2R C-47 photograph",
       "due": "2027-01-07T18:00:00Z",
       "kind": "thumb",
       "plain": "Makes three thumbnails for the film about the D-Day transport pilots",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T01:45Z",
+        "of": 5,
+        "at": "2027-01-02T01:46Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit photo sources & 2R official copy",
+          "Inspect 036 script & top-result thumbs",
+          "Build 3 1280x720 candidates & 168px proof",
+          "Self-QA at 168px & full size",
+          "Open ww2 PR & report"
+        ],
+        "note": "Claimed J7813; read WW2 RULES.md, PLAYBOOK.md, and 036 ARCHIVE_PROVENANCE.md"
+      },
+      "taskKeys": [
+        "WW2:036"
+      ]
     },
     {
       "id": "J7814",
