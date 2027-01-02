@@ -127,7 +127,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7844 | mini | blocked | gemini | – | 037 vo · vo · WW2 037 M18 Hellcat: narration in Ben's voice from the locked script |  |
 | J7845 | mini | open (after J7844) | – | – | 037 picture · assembly · WW2 037 M18 Hellcat: archive film and photographs for the locked script |  |
 | J7846 | mini | open (after J7843) | – | – | 039 picture · assembly · WW2 039 U-505: archive film and photographs for the locked script |  |
-| J7847 | mini | claimed | gemini | 2027-01-02T06:19Z | 037 thumbs · thumb · WW2 037 M18 Hellcat: three thumbnails, one the coloured crew photograph |  |
 | J7848 | mini | open | – | – | 039 thumbs · thumb · WW2 039 U-505: three thumbnails for the locked title |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
@@ -135,6 +134,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J7847 done: WW2 037 M18 Hellcat: three thumbnails, one the coloured crew photograph (done)
 - J7834 done: J7830: privacy-review and publish prepared Chief handoff (Privacy review clean (one file jobs/reviews/J7830/CHIEF_RULING.md + 2 commit msgs: no home paths, secrets, emails or private links; nothing removed). Published branch codex/J7830-chief-ruling as PR #2547 https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2547 for J7830: proposed FIX awaiting returned Chief Claude's ruling. Not merged; no VO PASS, credits or pickups authorized. PR2546 and J7827 untouched.)
 - J7833 done: WW2 036 C-47: independent picture review of the archive harvest and allocation (done)
 - J7832 done: Publish J7827 via Claude Code after privacy review (1bdd687331) ((claude, 2 Jan, 04:41 sweep) ww2 PR 914 is merged and the ledger lines are on OWB main.)
@@ -144,4 +144,3 @@ Recently finished:
 - J7828 done: J7822: verify saved splice media and finalize narration ruling (Tool-only VO PASS for WW2:034 locked v06. Independently verified 22 NAS hashes, retained PCM, shifted timings and decode. WW2 PRs 912 and 913 and OWB 2545 merged. J7822 hold released for administrative closure; no new recording or spend.)
 - J7827 done: WW2 039 U-505: record locked v07 and verify the voice take ((claude, 2 Jan, 04:41 sweep) Ruling: u505_vo_v01 is kept as the base take. One sentence is read again because it says holes for hulls; that is its own job. Everything else passes, tool only.)
 - J7826 done: Correct J7824 banner review evidence and phone metrics (Chief ACCEPT: corrected avatar/mockup evidence, inset metrics, provenance reconciliation and 15/15 NAS hashes checked; Design 1 selected. Ruling PR 908 comment 8297146521, merged 7176580f. iCloud reread EDEADLK; verified NAS authoritative. Follow-up: close accepted parent J7824. No live change authorised.)
-- J7824 done: Field Order History channel page: three banner designs that match the promise and the days (Chief KEEP Design 1; final review via J7826 recorded at PR 908 comment 8297146521. Corrected records merged 7176580f. Selected JPG SHA256 f3f0b7633f24cd06a7a9a16e6acd81694147761ecadbb349c804407dd0f8ff43 on verified NAS. Design scope complete; no redesign, external wait or upload authorised. Future live installation requires a separate scoped job and fresh Studio read.)
