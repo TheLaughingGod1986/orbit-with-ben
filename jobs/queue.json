@@ -1,5 +1,5 @@
 {
-  "next_id": 7879,
+  "next_id": 7880,
   "jobs": [
     {
       "id": "J0886",
@@ -355056,7 +355056,7 @@
       "title": "WW2 039 U-505: picture review",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 2 Jan, 09:41 sweep) You gathered none of it: another agent did. Against each line of the locked script check the allocation: the right machine, place and date, an honest label where a picture is from another day, its rights row, and each crop at full size (no mount, tape, handwriting, seal or blank corner, subject whole). Check the chosen film sections against the film itself. Write KEEP, or FIX with the exact row and its replacement, in the gatherer's ww2 PR. One pass; no panel. The cut builder makes the fixes. GBP 0. On U-505: no Nazi flag or insignia in the first 30 seconds, and S44 to S53 show other boats.",
+      "body": "(claude, 2 Jan, 09:41 sweep) You gathered none of it: another agent did. Against each line of the locked script check the allocation: the right machine, place and date, an honest label where a picture is from another day, its rights row, and each crop at full size (no mount, tape, handwriting, seal or blank corner, subject whole). Check the chosen film sections against the film itself. Write KEEP, or FIX with the exact row and its replacement, in the gatherer's ww2 PR. One pass; no panel. The cut builder makes the fixes. GBP 0. On U-505: no Nazi flag or insignia in the first 30 seconds, and S44 to S53 show other boats.\n\n(claude, 2 Jan, 10:25 disk follow-up) Ruling on reels M03 and M04: both were shot by the U.S. Navy on duty and sit in Navy records at the National Archives, so they are U.S. government works and may be used (ww2 studio/RULES.md rule 5). NARA's \"Undetermined\" means the rights have not been assessed, not that someone claims them. Credit: U.S. Navy film, National Archives. Check that no shot in them was made by a newsreel company; if one was, it comes out.",
       "ref": "",
       "film": "039",
       "stage": "picture",
@@ -355202,6 +355202,38 @@
       "kind": "assembly",
       "publish_key": "owb@aaa81a8eeb",
       "mini_only": true
+    },
+    {
+      "id": "J7879",
+      "title": "Mini work drive (MiniWork): about 2 GB free, clear finished build files today",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "(claude, 2 Jan, 10:25 disk follow-up) J7869 found /Volumes/MiniWork with about 2.4 GiB free of 250 GB. Five films are about to render there. Put no new files of your own on it. In this order, reading the free space after each step:\n1. List its 30 largest folders with the job they belong to, that job's state and the last-used date.\n2. Worktrees of finished jobs: clean, and pushed or merged. Remove them the normal way.\n3. Build leftovers of finished jobs: frames, part renders, temporary joins and proxies. Chief ruling, from AGENTS.md \"Keep the Mini's disk free\": these may be deleted when the job is done and its finished master has a NAS copy whose SHA-256 you have checked today. Keep masters, stems, cut lists, manifests, receipts and anything you cannot rebuild.\n4. Downloaded archive film and photographs of finished harvests that already have a hash-matched NAS copy: free the local copy and leave MOVED_TO_NAS.txt.\n5. The folders moved there on 24 and 30 December (J6977-from-*, J7459-from-*): send them to the NAS SSD share (/Volumes/nas-staging, same layout as nas_offload.py), match hashes on both sides, then free them.\n6. nas_offload.py --apply, PID 14174, had run for 1 day 18 hours by 09:53Z. Read its log. If it has copied nothing for an hour, ask it to stop once, normally. Do not force anything and do not touch the NAS mount. Say what it stuck on.\nLeave alone: 034 Avenger, 035 USS Texas, 036 C-47, 037 M18, 039 U-505 and 033 P-40 working folders, any job that is open or claimed, and everything on the NAS. No restart. If you cannot tell whether something is needed, leave it and list it.\nAlso add one line to scripts/mini_repair.py's report so that the relay warns when MiniWork is under 20 GB, with a test, in a PR. One post at the end with before and after. GBP 0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 75,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T10:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T10:26Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Get the work drive from 2 GB to 60 GB free, safely",
+      "due": "2027-01-02T15:00:00Z",
+      "kind": "assembly",
+      "plain": "Clears the Mac mini's work drive, where the films are built",
+      "mini_only": true,
+      "urgent": true
     }
   ],
   "focus": [

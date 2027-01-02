@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: WW2:028, WW2:022, WW2:019, WW2:026, WW2:024, WW2:025, WW2:032, WW2:031, WW2:033, WW2:034, WW2:035, WW2:036, WW2:037, WW2:038, WW2:039.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J7869, J2040.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J7869, J7879, J2040.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -127,6 +127,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7876 | mini | open (after J7875) | – | – | 039 edit · assembly · WW2 039 U-505: first cut on the passed narration |  |
 | J7877 | mini | open (after J7876) | – | – | 039 edit · qa · WW2 039 U-505: independent check and film score of the first cut |  |
 | J7878 | mini | open | – | – | for claudecode · assembly · Publish J7869 via Claude Code after privacy review (aaa81a8eeb) |  |
+| J7879 | mini | open | – | – | assembly · Mini work drive (MiniWork): about 2 GB free, clear finished build files today |  |
 
 Recently finished:
 
