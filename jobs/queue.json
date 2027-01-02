@@ -355213,21 +355213,36 @@
           "at": "2027-01-02T11:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T11:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Claimed; reading J7872 FIX list and the 034 cut kit"
         }
       ],
-      "remaining_action": "Build the first cut with the phone code on screen",
+      "remaining_action": "Patching the picture allocation with the J7872 review fixes",
       "due": "2027-01-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the M18 Hellcat film",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2027-01-02T11:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Patch allocation for review fixes",
+          "Recrops + labels + drawings",
+          "Music + QR + captions",
+          "Detached render",
+          "Checks (label, mix, decode, hold, repeat)",
+          "NAS master + ww2 PR"
+        ],
+        "note": "Claimed; reading J7872 FIX list and the 034 cut kit"
+      },
+      "taskKeys": [
+        "WW2:037"
+      ]
     },
     {
       "id": "J7874",
