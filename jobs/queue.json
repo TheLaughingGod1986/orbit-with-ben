@@ -349940,17 +349940,22 @@
           "at": "2027-01-02T03:16Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified J7803 v05 base (773.54s), exact v06 diff (160 chars), silence window 173.15-174.05s, and vo_take.py dry-run (est 78 cr, reserve 10000)"
+        },
+        {
+          "at": "2027-01-02T03:18Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Recorded tbf_avenger_subscribe_v01 (160 chars, 9.92s, -20.0 LUFS, Scribe 100.0%, 70 billed cr settled)"
         }
       ],
-      "remaining_action": "Record the one subscribe line via vo_take.py (Ben Orbit Narrator, eleven_v3, natural)",
+      "remaining_action": "Splice subscribe take into base VO in silence and shift word timings",
       "due": "2027-01-04T18:00:00Z",
       "kind": "vo",
       "plain": "Records one extra sentence for the Midway torpedo plane film",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2027-01-02T03:16Z",
+        "at": "2027-01-02T03:18Z",
         "by": "gemini",
         "plan": [
           "Inspect base VO & dry-run subscribe take",
@@ -349959,7 +349964,7 @@
           "Run decode, loudness, boundary & dual-ASR checks",
           "Copy to NAS, open ww2 PR & park for Chief"
         ],
-        "note": "Verified J7803 v05 base (773.54s), exact v06 diff (160 chars), silence window 173.15-174.05s, and vo_take.py dry-run (es"
+        "note": "Recorded tbf_avenger_subscribe_v01 (160 chars, 9.92s, -20.0 LUFS, Scribe 100.0%, 70 billed cr settled)"
       },
       "taskKeys": [
         "WW2:034"
