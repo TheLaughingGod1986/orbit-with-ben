@@ -351957,9 +351957,14 @@
           "at": "2027-01-02T11:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T11:29Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Check the cut, score it out of 10, put it on the watch page at 8 or more",
+      "remaining_action": "Inspecting WW2 034 first cut, manifests, provenance and prior reviews",
       "due": "2027-01-09T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the TBF Avenger film",
@@ -351973,14 +351978,23 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T10:52Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 6,
+        "at": "2027-01-02T11:29Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect cut and prior reviews",
+          "Run tool checks on cut",
+          "Inspect frames, diagrams and phone code",
+          "Score film and must-passes",
+          "Update film_scores.json and review",
+          "Stage for Ben or park fixes for Chief"
+        ]
       },
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "taskKeys": [
+        "WW2:034"
+      ]
     },
     {
       "id": "J7839",
