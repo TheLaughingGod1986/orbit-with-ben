@@ -354386,9 +354386,14 @@
           "at": "2027-01-02T09:20Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T09:21Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Chief review only: PR 2555 merged f50a40f03e; 34 tests passed. Existing FIX retained. J7867 rebuild and dependent QA queued; no UAT."
         }
       ],
-      "remaining_action": "Privacy-review and publish J7842's commit, then park the PR for merge",
+      "remaining_action": "Publication and Chief review complete; picture rebuild and independent recheck are queued.",
       "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@6ea38a6140",
@@ -354401,13 +354406,20 @@
         "by": ""
       },
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2027-01-02T09:20Z",
+        "at": "2027-01-02T09:21Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check approval and inputs",
+          "Review evidence and rule",
+          "Record ruling and follow-up"
+        ],
+        "note": "Chief review only: PR 2555 merged f50a40f03e; 34 tests passed. Existing FIX retained. J7867 rebuild and dependent QA que"
+      },
+      "taskKeys": [
+        "WW2:035"
+      ]
     },
     {
       "id": "J7866",
