@@ -356178,19 +356178,33 @@
           "at": "2027-01-02T11:40Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T11:41Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Repair fourteen quote word-end times and assess the single bounded cut in J7868",
+      "remaining_action": "Reading J7868 review and the 035 cut records",
       "kind": "assembly",
       "plain": "Repairs quote timing records and assesses one repeated navigation explanation",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T11:40Z",
+        "of": 6,
+        "at": "2027-01-02T11:41Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read review and cut records",
+          "Fix 14 stale word_end_s",
+          "Check deck-log passage boundaries",
+          "Version cut or document keep",
+          "Verify decode, loudness, NAS",
+          "Hand back for review"
+        ]
+      },
+      "taskKeys": [
+        "WW2:035"
+      ]
     },
     {
       "id": "J7886",
