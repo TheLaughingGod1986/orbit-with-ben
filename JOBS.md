@@ -121,7 +121,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7841 | mini | open (after J7836) | – | – | 035 edit · assembly · WW2 035 USS Texas: first cut on the passed narration |  |
 | J7842 | mini | open (after J7841) | – | – | 035 edit · qa · WW2 035 USS Texas: independent check and film score of the first cut |  |
 | J7843 | mini | blocked | codex | – | 039 vo · vo · WW2 039 U-505: one sentence again, joined into the kept take |  |
-| J7845 | mini | claimed | gemini | 2027-01-02T09:01Z | 037 picture · assembly · WW2 037 M18 Hellcat: archive film and photographs for the locked script |  |
 | J7846 | mini | open (after J7843) | – | – | 039 picture · assembly · WW2 039 U-505: archive film and photographs for the locked script |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
@@ -133,8 +132,8 @@ Recently finished:
 - J7851 done: WW2 039 U-505: independently check the repaired one-sentence take (FIX (tool-only, no listening). Parent J7843 review ref: OWB PR #2550 jobs/reviews/J7851/REVIEW.md. Head splice at 433.772 keeps ~72 ms of old 'Nine' onset (v01 onset 433.70) then steps -8207->0 in one sample; pickup trim 0.100 also cuts into its onset (~0.07). Re-splice from same pickup (old cut ~433.66, pickup trim ~0.03), no new TTS. Verified: v08 hash + one-sentence diff, local/NAS/manifest hashes, prefix/suffix PCM identical, +1.800 s exact, parts shifted, timings monotonic, own Whisper 21/21 exact, loudness within 1 LU, decode. 14 raw gate FAILs inherited in identical PCM; crops recover Dakar + scuttling phrase; lay/laid still misheard in crop, left for Chief. Chief: VO disposition, PRs #916 / #2548 / #2550.)
 - J7848 done: WW2 039 U-505: three thumbnails for the locked title (done)
 - J7847 done: WW2 037 M18 Hellcat: three thumbnails, one the coloured crew photograph (done)
+- J7845 done: WW2 037 M18 Hellcat: archive film and photographs for the locked script (done)
 - J7844 done: WW2 037 M18 Hellcat: narration in Ben's voice from the locked script (Chief codex KEEP / VO PASS for production on exact v02 WAV SHA 1110d68aa8b59341bbd21c470b7a7d849aa49fdb5f5e0bc1e128f522406e706d; tool-only, no listening claimed. Independent checks: 81 NAS hashes, exact locked text/wrapper, clean decode, -19.5 LUFS/-3.3 dBTP. Residual ASR ambiguities documented for final watch. WW2 PRs 918 and 923 and OWB PR 2549 merged. Follow-up J7845 depends on J7844 and uses v02 offsets; v01 SRT is evidence only. Ruling: ww2 jobs/reviews/J7844/REVIEW.md. No external wait; Ben listens at finished-film watch.)
 - J7835 done: WW2 034 TBF Avenger: picture review (done)
 - J7834 done: J7830: privacy-review and publish prepared Chief handoff (Privacy review clean (one file jobs/reviews/J7830/CHIEF_RULING.md + 2 commit msgs: no home paths, secrets, emails or private links; nothing removed). Published branch codex/J7830-chief-ruling as PR #2547 https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2547 for J7830: proposed FIX awaiting returned Chief Claude's ruling. Not merged; no VO PASS, credits or pickups authorized. PR2546 and J7827 untouched.)
 - J7833 done: WW2 036 C-47: independent picture review of the archive harvest and allocation (done)
-- J7832 done: Publish J7827 via Claude Code after privacy review (1bdd687331) ((claude, 2 Jan, 04:41 sweep) ww2 PR 914 is merged and the ledger lines are on OWB main.)
