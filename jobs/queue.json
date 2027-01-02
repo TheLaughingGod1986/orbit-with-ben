@@ -350871,9 +350871,14 @@
           "at": "2027-01-02T04:17Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T04:17Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 039 U-505: independently review v07 voice and failed text flags",
+      "remaining_action": "Inspecting J7827 receipts, manifests, and NAS verification status",
       "kind": "review",
       "plain": "Check the U-boat narration and resolve the flagged words before pictures begin",
       "rerouted_from": {
@@ -350886,12 +350891,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-02T04:17Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J7827 receipts and NAS verify",
+          "Audit source identity, token equivalence and timings",
+          "Inspect 15 flags, variants and audio evidence",
+          "Write independent review report",
+          "Park decision for Chief and post report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     },
     {
       "id": "J7831",
