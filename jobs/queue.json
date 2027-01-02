@@ -354872,17 +354872,22 @@
           "at": "2027-01-02T10:16Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Confirmed FOH Studio channel UCu94mInMFosxu3W0H6jlI6Q on port 9222, inventoried used tracks, verified audio_input"
+        },
+        {
+          "at": "2027-01-02T10:20Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Downloaded 9 unused no-attribution Ambient tracks (6:52 to 23:00) to NAS _candidates; verified zero repo usage across OWB/HOS/WW2"
         }
       ],
-      "remaining_action": "Filtering FOH Studio Audio Library for unused no-attribution ambient/calm/dark tracks and downloading candidates",
+      "remaining_action": "Running blind audition on 29 clips (9 candidate tracks x 3 offsets + 2 controls)",
       "due": "2027-01-02T20:00:00Z",
       "kind": "studio",
       "plain": "Finds five pieces of free music for the next films",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2027-01-02T10:16Z",
+        "at": "2027-01-02T10:20Z",
         "by": "gemini",
         "plan": [
           "Check used tracks and Studio Audio Library",
@@ -354891,7 +354896,7 @@
           "Save five tracks to NAS and log metadata",
           "Assign tracks to films and open ww2 PR"
         ],
-        "note": "Confirmed FOH Studio channel UCu94mInMFosxu3W0H6jlI6Q on port 9222, inventoried used tracks, verified audio_input"
+        "note": "Downloaded 9 unused no-attribution Ambient tracks (6:52 to 23:00) to NAS _candidates; verified zero repo usage across OW"
       },
       "taskKeys": [
         "WW2:034",
