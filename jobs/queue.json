@@ -348744,24 +348744,32 @@
           "at": "2027-01-02T03:27Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-02T03:28Z",
+          "by": "codex",
+          "what": "step 1 of 6 done: Recovered prior checkpoint 77d438a4: all 77 v08 paragraphs already mapped. Restore original six-step plan; existing downloader must not be duplicated."
         }
       ],
-      "remaining_action": "Map the locked script to archive pictures and inspect existing provenance",
+      "remaining_action": "Resume existing archive harvest and inspect downloaded stills",
       "due": "2027-01-06T18:00:00Z",
       "kind": "assembly",
       "plain": "Gathers the archive pictures and film for the story about the battleship hit off Cherbourg",
       "mini_only": true,
       "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2027-01-02T03:27Z",
+        "step": 1,
+        "of": 6,
+        "at": "2027-01-02T03:28Z",
         "by": "codex",
         "plan": [
-          "Map script paragraphs",
-          "Gather archive pictures",
-          "Verify files and contact sheets",
+          "Map locked narration",
+          "Harvest archive sources",
+          "Inspect and crop stills",
+          "Inspect reel intervals",
+          "Check coverage and gaps",
           "Open PR and queue review"
-        ]
+        ],
+        "note": "Recovered prior checkpoint 77d438a4: all 77 v08 paragraphs already mapped. Restore original six-step plan; existing down"
       },
       "taskKeys": [
         "WW2:035"
