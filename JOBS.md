@@ -117,7 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7840 | mini | open (after J7839) | – | – | 036 edit · for codex · qa · `gpt-6-astra` · WW2 036 C-47: independent check and film score of the first cut |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
-| J7868 | mini | claimed | codex | 2027-01-02T12:27Z | 035 edit · qa · WW2 035 USS Texas: independently recheck corrected cut after J7867 |  |
+| J7868 | mini | blocked | codex | – | 035 edit · qa · WW2 035 USS Texas: independently recheck corrected cut after J7867 |  |
 | J7869 | mini | blocked | codex | – | assembly · Mini: under 1 GB free, clear it safely today and find what fills it |  |
 | J7872 | mini | open | – | – | 037 picture · review · WW2 037 M18 Hellcat: picture review |  |
 | J7873 | mini | open (after J7872) | – | – | 037 edit · assembly · WW2 037 M18 Hellcat: first cut on the passed narration |  |
