@@ -356300,19 +356300,28 @@
           "at": "2027-01-02T12:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T12:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Measure real offload progress and recover eligible internal space",
+      "remaining_action": "Measuring free space and sampling the running NAS offload copy",
       "kind": "assembly",
       "plain": "Checks the slow archive copy and safely frees more working space",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T12:17Z",
+        "of": 4,
+        "at": "2027-01-02T12:18Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Measure disk and sample the offload copy",
+          "Safe cleanup if allowed",
+          "Record receipt in a PR",
+          "Hold or hand back to Chief"
+        ]
       }
     },
     {
