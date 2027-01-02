@@ -1,0 +1,362 @@
+{
+  "job": "J6805",
+  "worker": "gemini",
+  "read_only": true,
+  "spend_gbp": 0,
+  "youtube_writes": 0,
+  "public_watch_playback": false,
+  "linked_jobs": {
+    "approval": "J5217",
+    "armed": "J5228",
+    "readback_14d_and_ruling": "J5229",
+    "editorial_b_selection": "J6804"
+  },
+  "read_utc": "2027-01-01T12:03:39Z",
+  "api_read_utc": "2027-01-01T12:03:43.605Z",
+  "channel_id": "UC_esArsDKd3GJvOkeO0DUog",
+  "windows_pacific": {
+    "pre_7d": {
+      "start_pt": "2026-12-15",
+      "end_pt": "2026-12-21",
+      "inclusiveStart": 20261215,
+      "exclusiveEnd": 20261222,
+      "days": 7
+    },
+    "change_day_excluded": {
+      "date_pt": "2026-12-22",
+      "inclusiveStart": 20261222,
+      "exclusiveEnd": 20261223,
+      "reason": "All three J6804 verified B saves occurred 2026-12-23T03:17:15Z-03:19:36Z = 2026-12-22 19:17:15-19:19:36 PST"
+    },
+    "post_7d": {
+      "start_pt": "2026-12-23",
+      "end_pt": "2026-12-29",
+      "inclusiveStart": 20261223,
+      "exclusiveEnd": 20261230,
+      "days": 7,
+      "ended_utc": "2026-12-30T08:00:00Z"
+    }
+  },
+  "data_freshness": {
+    "condition_met_seven_complete_post_pt_days": true,
+    "studio_join_channel_latest_complete_day_pt": "2026-12-31",
+    "studio_join_channel_latest_partial_day_pt": "2027-01-01",
+    "studio_reach_ui_plotted_through_pt": "2026-12-31",
+    "studio_channel_pre_7d_impressions": 1477,
+    "studio_channel_pre_7d_views": 3996,
+    "studio_channel_post_7d_impressions": 770,
+    "studio_channel_post_7d_views": 110,
+    "youtube_analytics_api_latest_complete_day_pt": "2026-12-29",
+    "youtube_analytics_api_days_present_15_to_29_dec": 15,
+    "studio_monthly_dec_2026_closed": true,
+    "studio_monthly_dec_2026_read_at": "2027-01-01T07:14:58.108267+00:00",
+    "note": "All seven post-change Pacific days (2026-12-23..2026-12-29 PT) and pre-change Pacific days (2026-12-15..2026-12-21 PT) are complete in both Studio Reach (fresh through 2026-12-31 PT) and YouTube Analytics API v2 (fresh through 2026-12-29 PT). Zero post-change video impressions/views reflect zero delivery, not ingestion lag."
+  },
+  "methodological_note": "An inconclusive or zero-impression sample is not a win, loss, or evidence of equivalence; sequential windows do not isolate causality. CTR is null (undefined) whenever impressions are 0 and is never inferred from views. Original T055/T056/T057 NOT_ENOUGH_DATA draw results and editorial_selection.not_a_win=true remain unchanged.",
+  "chief_decision_parked": {
+    "status": "parked_for_elected_chief",
+    "decision_needed": "Decide whether to keep current packaging / close Round 2 title work, or name missing evidence and a dated retry. No automatic title test, fourth thumbnail comparison, or further swap.",
+    "context_note": "Orbit With Ben rests until 2 February 2027 (Ben, 30 Dec 2026); all three videos recorded 0 impressions and 0 views in the 7-day post window (and through 31 Dec PT)."
+  },
+  "videos": {
+    "ziKBPJ6FY0U": {
+      "test": "T055",
+      "film": "004",
+      "j6804_saved_utc": "2026-12-23T03:17:15Z",
+      "j6804_change_day_pt": "2026-12-22",
+      "approved_b_text": "BORN TOO EARLY",
+      "approved_b_sha256": "046e4b803fa72663eff14cb37bd41c83cd938fd5378786a3a3880534e0634f87",
+      "live_state_2027_01_01": {
+        "studio_read_utc": "2027-01-01T12:03:44Z",
+        "channelId": "UC_esArsDKd3GJvOkeO0DUog",
+        "title": "JWST Found Galaxies That Shouldn't Exist Yet",
+        "title_matches_studio": true,
+        "privacyStatus": "public",
+        "categoryId": "27",
+        "descSha256": "0c612cbd01f6d392cb21e1f1d64458d9f3bb24171c1065d9a8981b24401b6f16",
+        "tagsCount": 25,
+        "tagsSha256": "8a23dcbb466d8917a03b44a66e7885d4e8f68cb26cb5bc26e66045a15529682c",
+        "madeForKids": false,
+        "lifetime_views_data_api": 45,
+        "hand_edits_detected": false,
+        "new_test_detected": false,
+        "experimentId": 3,
+        "experimentState": "CREATOR_EXPERIMENT_STATE_FINISHED",
+        "finishedReason": "CREATOR_EXPERIMENT_FINISHED_REASON_COMPLETED",
+        "selectedArm": "CREATOR_EXPERIMENT_ARM_2",
+        "resultState": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "winnerArm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+        "resultsDisplayed": true,
+        "served_maxres_sha256": "6282751e989fae21097ee69b28947e50f4119a4edfc7dc26389d0ab08dbf5880",
+        "matches_j6804_served_sha256": true,
+        "served_vs_approved_B_mean_abs_diff_0_255": 1.743
+      },
+      "pre_7d_15_21_dec_pt": {
+        "impressions": 0,
+        "impressions_ctr_pct": null,
+        "views_studio": 3,
+        "views_analytics_api": 3,
+        "watch_time_ms_studio": 22188,
+        "estimated_minutes_watched_api": 0,
+        "average_view_duration_s_api": 19,
+        "average_view_percentage_api": 2.01,
+        "traffic_sources_studio": [
+          {
+            "source": "YT_CHANNEL",
+            "impressions": 0,
+            "ctr_pct": null,
+            "views": 3,
+            "watch_time_ms": 22188
+          }
+        ],
+        "traffic_sources_analytics_api": [
+          {
+            "source": "YT_CHANNEL",
+            "views": 3,
+            "estimated_minutes_watched": 0
+          }
+        ]
+      },
+      "change_day_22_dec_pt_excluded": {
+        "impressions": 0,
+        "impressions_ctr_pct": null,
+        "views_studio": 0,
+        "views_analytics_api": 0,
+        "watch_time_ms_studio": 0,
+        "estimated_minutes_watched_api": 0,
+        "average_view_duration_s_api": 0,
+        "average_view_percentage_api": 0,
+        "traffic_sources_studio": [],
+        "traffic_sources_analytics_api": []
+      },
+      "post_7d_23_29_dec_pt": {
+        "impressions": 0,
+        "impressions_ctr_pct": null,
+        "views_studio": 0,
+        "views_analytics_api": 0,
+        "watch_time_ms_studio": 0,
+        "estimated_minutes_watched_api": 0,
+        "average_view_duration_s_api": 0,
+        "average_view_percentage_api": 0,
+        "traffic_sources_studio": [],
+        "traffic_sources_analytics_api": []
+      },
+      "studio_daily_nonzero_15_31_dec_pt": [
+        {
+          "day_pt": "2026-12-18",
+          "impressions": 0,
+          "ctr_pct": null,
+          "views": 1,
+          "watch_time_ms": 1154
+        },
+        {
+          "day_pt": "2026-12-19",
+          "impressions": 0,
+          "ctr_pct": null,
+          "views": 1,
+          "watch_time_ms": 1100
+        },
+        {
+          "day_pt": "2026-12-20",
+          "impressions": 0,
+          "ctr_pct": null,
+          "views": 1,
+          "watch_time_ms": 19934
+        }
+      ],
+      "studio_monthly_dec_2026_reference": {
+        "format": "long",
+        "impressions": 0
+      },
+      "sample_assessment": "inadequate_inconclusive_zero_post_impressions",
+      "round2_title_candidate_unauthorized": "Why Did James Webb Find Galaxies That Shouldn't Exist?",
+      "nas_evidence_dir": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/004_JWST-Discoveries-That-Change-Everything/08_Thumbnails/repackage_2026-12/J4885_v02/studio_finished_reports/J6805/"
+    },
+    "m09jUdwC5hk": {
+      "test": "T056",
+      "film": "compilation_how_long_will_anything_in_space_last",
+      "j6804_saved_utc": "2026-12-23T03:19:36Z",
+      "j6804_change_day_pt": "2026-12-22",
+      "approved_b_text": "10 TRILLION YEARS",
+      "approved_b_sha256": "840b6d0d3089e68b30fdf916a980ccdb4e7c5976ab8fd81cc3ddfbc115dc37a6",
+      "live_state_2027_01_01": {
+        "studio_read_utc": "2027-01-01T12:03:49Z",
+        "channelId": "UC_esArsDKd3GJvOkeO0DUog",
+        "title": "How Long Will Anything in Space Last?",
+        "title_matches_studio": true,
+        "privacyStatus": "public",
+        "categoryId": "28",
+        "descSha256": "14c3bf17241e4f11210edd7f63ac9532662a1b8b70362b24aed0ee197630a756",
+        "tagsCount": 17,
+        "tagsSha256": "9c5ec15feaa3e6a8694b14de034a3d7b2b308da28c58f0bdf9293c055eff3ae3",
+        "madeForKids": false,
+        "lifetime_views_data_api": 6,
+        "hand_edits_detected": false,
+        "new_test_detected": false,
+        "experimentId": 3,
+        "experimentState": "CREATOR_EXPERIMENT_STATE_FINISHED",
+        "finishedReason": "CREATOR_EXPERIMENT_FINISHED_REASON_COMPLETED",
+        "selectedArm": "CREATOR_EXPERIMENT_ARM_2",
+        "resultState": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "winnerArm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+        "resultsDisplayed": true,
+        "served_maxres_sha256": "5d29903c443927231554d730f172887744bcc29386e5d48abbeb89c21cd57db6",
+        "matches_j6804_served_sha256": true,
+        "served_vs_approved_B_mean_abs_diff_0_255": 0.923
+      },
+      "pre_7d_15_21_dec_pt": {
+        "impressions": 0,
+        "impressions_ctr_pct": null,
+        "views_studio": 0,
+        "views_analytics_api": 0,
+        "watch_time_ms_studio": 0,
+        "estimated_minutes_watched_api": 0,
+        "average_view_duration_s_api": 0,
+        "average_view_percentage_api": 0,
+        "traffic_sources_studio": [],
+        "traffic_sources_analytics_api": []
+      },
+      "change_day_22_dec_pt_excluded": {
+        "impressions": 0,
+        "impressions_ctr_pct": null,
+        "views_studio": 0,
+        "views_analytics_api": 0,
+        "watch_time_ms_studio": 0,
+        "estimated_minutes_watched_api": 0,
+        "average_view_duration_s_api": 0,
+        "average_view_percentage_api": 0,
+        "traffic_sources_studio": [],
+        "traffic_sources_analytics_api": []
+      },
+      "post_7d_23_29_dec_pt": {
+        "impressions": 0,
+        "impressions_ctr_pct": null,
+        "views_studio": 0,
+        "views_analytics_api": 0,
+        "watch_time_ms_studio": 0,
+        "estimated_minutes_watched_api": 0,
+        "average_view_duration_s_api": 0,
+        "average_view_percentage_api": 0,
+        "traffic_sources_studio": [],
+        "traffic_sources_analytics_api": []
+      },
+      "studio_daily_nonzero_15_31_dec_pt": [],
+      "studio_monthly_dec_2026_reference": {
+        "format": "long",
+        "impressions": 1,
+        "impressionsCtr": 0
+      },
+      "sample_assessment": "inadequate_inconclusive_zero_post_impressions",
+      "round2_title_candidate_unauthorized": "How Long Will Saturn's Rings, the Moon and Stars Last?",
+      "nas_evidence_dir": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/005_The-Last-Star-In-The-Universe/08_Thumbnails/repackage_2026-12/J4885_v02/studio_finished_reports/J6805/"
+    },
+    "Yk1tLh23rko": {
+      "test": "T057",
+      "film": "007",
+      "j6804_saved_utc": "2026-12-23T03:18:25Z",
+      "j6804_change_day_pt": "2026-12-22",
+      "approved_b_text": "1 SUN, 20 KM",
+      "approved_b_sha256": "1f4d1e4afd1c910a9c708af807c0f9b5fc821a77810a2941308f6562ebd83513",
+      "live_state_2027_01_01": {
+        "studio_read_utc": "2027-01-01T12:03:53Z",
+        "channelId": "UC_esArsDKd3GJvOkeO0DUog",
+        "title": "What Happens If You Get Near a Neutron Star or Pulsar?",
+        "title_matches_studio": true,
+        "privacyStatus": "public",
+        "categoryId": "27",
+        "descSha256": "e8673039a202449ac4efcef13bd3cde194dc6a998d7e2d0edce65e72a4c7e1a9",
+        "tagsCount": 20,
+        "tagsSha256": "eb9eee6969812cb8cafea75fd6a60e215241cdd54c31b06973208527bc6b7b48",
+        "madeForKids": false,
+        "lifetime_views_data_api": 16,
+        "hand_edits_detected": false,
+        "new_test_detected": false,
+        "experimentId": 3,
+        "experimentState": "CREATOR_EXPERIMENT_STATE_FINISHED",
+        "finishedReason": "CREATOR_EXPERIMENT_FINISHED_REASON_COMPLETED",
+        "selectedArm": "CREATOR_EXPERIMENT_ARM_2",
+        "resultState": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "winnerArm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+        "resultsDisplayed": true,
+        "served_maxres_sha256": "04c710ae06c481bd971e8d611092c163002a4b4906640b0520085486db505270",
+        "matches_j6804_served_sha256": true,
+        "served_vs_approved_B_mean_abs_diff_0_255": 1.094
+      },
+      "pre_7d_15_21_dec_pt": {
+        "impressions": 3,
+        "impressions_ctr_pct": 0,
+        "views_studio": 0,
+        "views_analytics_api": 0,
+        "watch_time_ms_studio": 0,
+        "estimated_minutes_watched_api": 0,
+        "average_view_duration_s_api": 0,
+        "average_view_percentage_api": 0,
+        "traffic_sources_studio": [
+          {
+            "source": "YT_CHANNEL",
+            "impressions": 2,
+            "ctr_pct": 0,
+            "views": 0,
+            "watch_time_ms": 0
+          },
+          {
+            "source": "YT_SEARCH",
+            "impressions": 1,
+            "ctr_pct": 0,
+            "views": 0,
+            "watch_time_ms": 0
+          }
+        ],
+        "traffic_sources_analytics_api": []
+      },
+      "change_day_22_dec_pt_excluded": {
+        "impressions": 0,
+        "impressions_ctr_pct": null,
+        "views_studio": 0,
+        "views_analytics_api": 0,
+        "watch_time_ms_studio": 0,
+        "estimated_minutes_watched_api": 0,
+        "average_view_duration_s_api": 0,
+        "average_view_percentage_api": 0,
+        "traffic_sources_studio": [],
+        "traffic_sources_analytics_api": []
+      },
+      "post_7d_23_29_dec_pt": {
+        "impressions": 0,
+        "impressions_ctr_pct": null,
+        "views_studio": 0,
+        "views_analytics_api": 0,
+        "watch_time_ms_studio": 0,
+        "estimated_minutes_watched_api": 0,
+        "average_view_duration_s_api": 0,
+        "average_view_percentage_api": 0,
+        "traffic_sources_studio": [],
+        "traffic_sources_analytics_api": []
+      },
+      "studio_daily_nonzero_15_31_dec_pt": [
+        {
+          "day_pt": "2026-12-16",
+          "impressions": 1,
+          "ctr_pct": 0,
+          "views": 0,
+          "watch_time_ms": 0
+        },
+        {
+          "day_pt": "2026-12-19",
+          "impressions": 2,
+          "ctr_pct": 0,
+          "views": 0,
+          "watch_time_ms": 0
+        }
+      ],
+      "studio_monthly_dec_2026_reference": {
+        "format": "long",
+        "impressions": 4,
+        "impressionsCtr": 0
+      },
+      "sample_assessment": "inadequate_inconclusive_zero_post_impressions",
+      "round2_title_candidate_unauthorized": "What Happens to Your Body Near a Neutron Star?",
+      "nas_evidence_dir": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/007_What-Happens-To-Your-Body-Near-A-Neutron-Star/08_Thumbnails/repackage_2026-12/J4885_v02/studio_finished_reports/J6805/"
+    }
+  }
+}

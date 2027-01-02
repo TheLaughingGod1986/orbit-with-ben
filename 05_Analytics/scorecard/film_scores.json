@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "provisional": false,
   "about": "Film score ledger (Ben, 22 Dec 2026), for every channel. One row per cut: `measured` from its final captions and cut list, `packaging` from its live title and thumbnail. scripts/film_score.py turns both into points. A row is written before launch and never changed after it, except for `viewers`, what viewers did once it was out; a new cut gets its marks replaced only while the film is still unpublished. knewResult is true when the marker already knew how the film did. Sleep films get `format: calm` and are not marked: they are meant to be slow. `second` is an independent mark out of 10 for how much a viewer would want to keep watching, from someone who saw neither our marks nor any views. `blind` rows were marked without knowing the views (J6714), and replace the earlier marks made after the results were known.",
   "channels": [
@@ -33,9 +33,9 @@
   "films": [
     {
       "id": "WW2:033",
-      "cut": "v02",
+      "cut": "v03",
       "seconds": 957,
-      "markedAt": "2027-01-01",
+      "markedAt": "2027-01-02",
       "markedBy": "gemini (mini)",
       "knewResult": false,
       "measured": {
@@ -60,14 +60,10 @@
         "question": "'So how did one squadron keep its fighters?' (0:44.7-0:47.2) is fully settled at 14:35 (875 s, 91.5% of 956.56 s; synthesis complete at 14:53 / 893 s, 93.4%) after the 30 March 1944 Statistical Control verdict (14:29-14:34): Davis answered in Washington, the Army waited, and the 99th proved itself with the 79th Group at Anzio",
         "people": "Both the 99th Fighter Squadron (with its P-40s at stake) and Lt. Col. Benjamin O. Davis Jr. carry the entire film from Tuskegee and Pantelleria through the Washington committee defence, the 79th Group turnaround, Anzio (with Charles Hall's two firsthand accounts), Davis's return with the 332nd Fighter Group, and the Mustang handover (matches J7563)",
         "payoff": "Four concrete planted-and-paid-off threads: pilot-loss workload ('Keep that in mind. It will matter.') -> zero replacements / 26 pilots; Pantelleria flights-of-six -> Momyer critique -> 79th formations; September P-40/P-39 threat -> kept P-40s until P-51 Mustangs; Cannon/Spaatz endorsement & Hall's Sicily victory -> Spaatz's full group, Hall's two Anzio credits, and Cannon's 'grand show' cable",
-        "pictures": "Longest single shot is s025 P28 at 11.96 s (299 frames, <=12 s; 116 shots, 100% full-bleed archive photos with 0 pillarboxed shots, 84.07% archive, 0 consecutive diagrams, min asset repeat gap 62.96 s, max scale 1.488x, 0 near-black/low-detail polish_gate fails, Hall quote cards crisp and well-timed, smooth 2.48 s ending fade), so the rubric point is 2/2; however, v02 is HELD off Ben's watch for a bounded 2-piece GBP 0 v03 diagram-mask repair because diagram_stages_v01.py leaves an orphaned diagonal arrow stub on p044 (s034 D3, 4:13-4:24, 11.40 s) and slices the bottom caption mid-word to 'Reply awaited from Eisenhower's h' plus an orphaned horizontal arrow stub on p086 (s069 D4, 9:12-9:17, 4.88 s), both breaching WW2 Rule 1",
-        "firstLook": "J7702 (gemini mini, independent of J7701 builder claudecode), p40_first_cut_v02.mp4 488a4d7f: native 1920x1080 and 168x94 frames at 0:00.04 show full-bleed Hall 99th FS Curtiss P-40L Warhawk (P2, NMUSAF 141208-F-DW547-012, subjectSeen 0.0 s) with lower-left label 'Curtiss P-40 Warhawk, 99th Fighter Squadron, 1943' from 0:00.0 (subjectNamed 0.0 s written) and 'P-40 Warhawks' spoken at 0:04.0-0:05.3 (confirmed directly by ear)"
+        "pictures": "Carried over to repaired cut v03 (p40_first_cut_v03.mp4, SHA-256 eafac44f, J7767): longest single shot is s025 P28 at 11.96 s (299 frames, <=12 s; 116 shots, 100% full-bleed archive photos with 0 pillarboxed shots, 84.07% archive, 0 consecutive diagrams, min asset repeat gap 62.96 s, max scale 1.488x, 0 near-black/low-detail polish_gate fails, Hall quote cards crisp and well-timed, smooth 2.48 s ending fade). Both v02 WW2 Rule 1 diagram-mask defects are verified cleanly repaired on extracted v03 master frames: p044 (s034 D3, 4:13-4:24, 4:16 checked) has zero diagonal arrow stub with Box 1 intact, and p086 (s069 D4, 9:12-9:17, 9:13 checked) has zero horizontal arrow stub and zero sliced caption (full 'Reply awaited from Eisenhower's headquarters' appears cleanly on p087); all other 145/147 pieces (23,907/23,914 video packets) and all timestamps are bit-for-bit identical to v02",
+        "firstLook": "J7702 & J7767 (gemini mini, independent of J7701 builder claudecode and v03 repair builder codex), p40_first_cut_v03.mp4 eafac44f (frames 0-6325 and audio stream bit-for-bit identical to v02 488a4d7f): native 1920x1080 and 168x94 frames at 0:00.04 show full-bleed Hall 99th FS Curtiss P-40L Warhawk (P2, NMUSAF 141208-F-DW547-012, subjectSeen 0.0 s) with lower-left label 'Curtiss P-40 Warhawk, 99th Fighter Squadron, 1943' from 0:00.0 (subjectNamed 0.0 s written) and 'P-40 Warhawks' spoken at 0:04.0-0:05.3 (confirmed by ear in J7702)"
       },
-      "fixes": [
-        "diagram_stages_v01.py line 54 (p044, shot 34 D3, 4:13.04-4:24.44, 11.40 s): move D3_1 mask left edge from x=880 to x=754 ([(754, 300, 2560, 1440)], 4 px clear of Box 1's right border at x=750) to eliminate the orphaned diagonal arrow stub pointing into blank parchment (WW2 Rule 1).",
-        "diagram_stages_v01.py line 64 (p086, shot 69 D4 'The file waits', 9:11.84-9:16.72, 4.88 s): replace stage-0 mask [(900, 300, 2560, 1440)] with [(805, 300, 2560, 1440), (130, 1220, 1200, 1320)] (5 px clear of Folder 1's right border at x=800, cleanly hiding both the horizontal arrow stub and the full bottom caption until 'October') to fix the mid-word slice 'Reply awaited from Eisenhower's h' and orphaned arrow stub (WW2 Rule 1).",
-        "Record G12's Commons Source/Author field in 03_Picture/J7699_SEARCH_PROVENANCE_v03.md (noted still-to-do in J7701 HANDOFF.md / PICTURE_REVIEW_J7701.md before label lock; text record only, zero re-render)."
-      ],
+      "fixes": [],
       "packaging": {
         "title": "P-40 Warhawk: How One Squadron Kept Its Fighters",
         "titlePlain": true,
@@ -85,12 +81,63 @@
         "by": "fresh blind reader (J7563 CHIEF_RULING_2 on v02, pre-v03 cockpit quotes)",
         "at": "2027-01-01"
       },
-      "note": "Independent audiovisual check and film score by gemini (J7702, jobs/reviews/J7702/REVIEW.md) on exact studio-live cut p40_first_cut_v02.mp4 (sha256 488a4d7f, 103,014,384 bytes, 956.560 s, WW2 PR #856). Tool checks: -xerror decode PASS, captions 218/218 external=embedded with 0 diffs (exact Scribe match except 4 intended name fixes N'ja/McCullin/Madna×2) PASS, sfx_kit mix PASS (-15.5 LUFS, -1.5 dBTP), label_check PASS (98 labels), 100% full-bleed archive photos, 0 near-black/low-detail polish_gate fails (35 split-panel hits all confirmed diagram/quote/mailroom false positives). Audio & moving video verified directly on opening (0:00-0:55), both Hall quote passages (2:45-3:30, 12:25-13:05), ch4 crossfade (6:45-7:03), D4 file waits (9:08-9:28), Taranto map (13:40-13:58), and ending fade (15:25-15:56.56): narration, Spanish Moss bed, chapter crossfade, Hall quote cards, and 2.48 s ending fade all clean. Rubric score 10/10 (no 0s, First Look PASS 0.0 s / 0.0 s written & 4.0 s spoken, Loud Enough PASS -15.5 LUFS, packaging 4/4 candidate A / First score 10/10, pre-v03 second opinion 5/10). HELD off Ben's watch and parked for Chief claude pending tiny 2-piece GBP 0 zero-VO v03 diagram-mask repair (p044 D3 orphaned arrow, p086 D4 clipped 'Eisenhower's h' + arrow stub; reuse 145/147 pieces + unchanged mix/captions) plus G12 provenance note."
+      "note": "J7767 independent verification by gemini (jobs/reviews/J7767/REVIEW.md, carrying over J7702 jobs/reviews/J7702/REVIEW.md) on repaired cut p40_first_cut_v03.mp4 (sha256 eafac44f4fd11648725d3e41be7fd49a51d6893f5742237e14058d7a01d34221, 103,008,904 bytes, 956.560 s, WW2 PR #876 merged on top of PR #856). Verified directly on extracted v03 stills: p044 (D3 at 4:16) has no orphaned diagonal arrow stub and p086 (D4 at 9:13) has no horizontal arrow stub and no cut-off words (full caption clean on p087); G12 Commons provenance note verified in J7699_SEARCH_PROVENANCE_v03.md. Packet-level parity vs v02 (488a4d7f): 23,907/23,914 video packets identical (only 7 changed packets, all strictly inside p044 [6326,6611) and p086 [13796,13918), 0 outside, 0 timestamp diffs), 44,839/44,839 audio packets identical, 436/436 subtitle packets identical (218/218 SRT cues match v02 and external captions_v01.srt 81d70f5c). Decode -xerror exit 0; sfx_kit mix PASS (-15.5 LUFS, -1.5 dBTP). Film score 10/10 ready (no 0s, First Look PASS 0.0 s / 0.0 s written & 4.0 s spoken, Loud Enough PASS -15.5 LUFS, packaging 4/4, fixes []). Staged to iCloud WW2 UAT/033_P-40-Desert-Fighter/p40_first_cut_v03.mp4 (exact SHA-256 eafac44f) and registered on Ben's watch via jobs.py awaits (--card WW2:033 --airs '2027-01-23 17:00' --due '2027-01-10 20:00'). Parked for Chief merge of OWB PR #2524 (WW2 PR #856 and #876 already merged)."
+    },
+    {
+      "id": "WW2:032",
+      "cut": "v03",
+      "seconds": 1062,
+      "markedAt": "2027-01-01",
+      "markedBy": "gemini (mini)",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 0.0,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 977,
+        "followed": "all through",
+        "payoffs": [
+          "140-grade fuel and BMW 801-D upkeep ('Keep that fuel and upkeep detail in mind'), 1:56-2:13 -> 14:49-15:39 (Section IX closing recommendation on parts and maintenance difficulty)",
+          "Electric horizontal tailplane toggle switch ('caught Lundquist's eye, and it comes back in this story' / 'a sharp catch'), 4:09-4:45 -> 9:19-10:18 (too slow in tight turns under heavy elevator loads, verbatim Section IV.F quote + Farnborough confirmation)",
+          "Lundquist leaving Ohio for combat missions over Europe ('What happened to him once he went to war?'), 0:46-0:59 & 7:16-7:29 -> 15:58-16:33 (shot down July 1944, POW until war's end, then post-war test career)"
+        ],
+        "longestPicture": 9.3,
+        "subjectSeen": 0.0,
+        "subjectNamed": 0.0,
+        "loudness": -15.4
+      },
+      "why": {
+        "opening": "Opens immediately at 0:00.10 on Major Gustav Lundquist flying captured German Fw 190 EB-104 at Wright Field (25 Mar-15 Apr 1944), poses the title question at 0:23-0:32, the Section IX minimum-testing question at 0:31-0:41, and the personal combat question at 0:42-0:59 without giving away the answers; the v04 pre-flight inventory named in J7620 is reduced to two sentences (1:44-2:07)",
+        "question": "All three first-minute questions are restated at the 7:29-7:43 midpoint hinge and settled past 75% (13:16 / 796 s): the title's question ('what America actually found') lands in full at 14:06 (846 s, 79.7%), the Section IX recommendation at 15:39 (939 s, 88.4%), and the last first-minute question (Lundquist's wartime fate) at 16:17 (977 s, 92.0%)",
+        "people": "Major Gustav Lundquist anchors the entire film from the Wright Field ramp (0:02), through cockpit, climb, roll, rough-engine, tight-turn, trim-switch, 400-mph dive, and mock-dogfight findings (2:34-13:24), his 26 May 1944 report (14:07-15:48), July 1944 shoot-down and POW captivity (15:58-16:33), and post-war Thompson Trophy / X-1 test career (16:33-17:23)",
+        "payoff": "Three concrete planted-and-paid-off threads: 140-grade fuel & BMW 801-D upkeep -> Section IX parts/maintenance recommendation; electric tailplane toggle switch -> slow tight-turn trim catch (Section IV.F); Lundquist leaving for combat over Europe -> July 1944 shoot-down and POW captivity",
+        "pictures": "Longest static hold is s155 N20 at 9.30 s (<=12 s); 86.98% archive photos (92.44% total archive with 58.04 s moving archive), min canonical-ID and source_sha256 repeat gap 60.16 s (>=60 s), 0 pillarboxes, 0 real polish_gate photo fails (all 11 fails are diagram/quote borders verified clean), all J7652 swaps/folds/truthful labels verified on rendered frames, final 20.00 s clean/unlabelled; Gemini's own M01-M15 clips (s43/s107/s118/s148/s150) verified tool-only (decode exit 0, exact reel hashes, 0 green corruption)",
+        "firstLook": "J7638 (gemini mini, independent of J7651 claudecode and J7637 codex), fw190_first_cut_v03_captioned.mp4 73e2e12a: native 1920x1080 and 168x94 frames at 0:00.04 show full-bleed US-marked captured Fw 190 (N00_NHHC_80-G-225140.jpg, subjectSeen 0.0 s) with lower-left label 'Captured Fw 190 W.Nr. 6005 | 1944 (not EB-104)' from 0:00.0 (subjectNamed 0.0 s written) and 'captured German FW 190' spoken at 7.52-8.80 s (captions_cut02.srt)"
+      },
+      "fixes": [],
+      "packaging": {
+        "title": "Fw 190: What America Found in a Captured One",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": true,
+        "why": {
+          "title": "Locked 44-char title (J7620/J7624): names the Fw 190 plainly and poses the concrete discovery question asked at 0:23 and answered by name at 13:24-14:06",
+          "thumbnail": "J7636 candidate A (032_J7636_A_v01.jpg, SHA-256 c5f35cf7, '400 MPH SHAKE'), visually checked at 1280x720 and 168x94 (comparison_168.png): US-marked captured Fw 190 fills the frame cleanly at phone size, crisp dark top band clear of duration badge, zero Nazi insignia, matches the title's test-flight discovery story without claiming elevator shake"
+        }
+      },
+      "packFixes": [],
+      "second": {
+        "mark": 5,
+        "by": "grok-4.7 (blind on NARRATION_v04, J7620; pre-flight inventory fixed in locked v05)",
+        "at": "2026-12-31"
+      },
+      "note": "Independent non-builder QA of cut v03 (fw190_first_cut_v03_captioned.mp4, SHA-256 73e2e12a, J7637 / ww2 PR #840) in jobs/reviews/J7638/REVIEW.md: tool checks PASS (decode exit 0, sfx_kit mix -15.4 LUFS / -1.5 dBTP, 2417/2417 verbatim Scribe caption words, 86.98% photos, max hold 9.30 s, min repeat gap 60.16 s, 0 real polish_gate photo fails); Gemini's own J7663 moving clips M03/M10/M11/M13/M14 (s43/s107/s118/s148/s150) reported tool-only per Chief ruling; First Look PASS (0.0 s seen/named) and Loud Enough PASS (-15.4 LUFS); film score 10/10 ready (no 0s). Staged to iCloud WW2 UAT (73e2e12a) and placed on Ben's watch via jobs.py awaits (watch by Mon 18 Jan 18:00 London, target Sat 23 Jan 17:00 London if market check is green). Tool-only audio/motion; no listening/motion review claimed; parked for Chief merge and pre-upload music licence popup verification."
     },
     {
       "id": "WW2:031",
-      "cut": "v01",
-      "seconds": 1278,
+      "cut": "v02",
+      "seconds": 1280,
       "markedAt": "2027-01-01",
       "markedBy": "gemini (mini)",
       "knewResult": false,
@@ -113,19 +160,13 @@
       },
       "why": {
         "opening": "Opens straight on the July 1943 Senate report on Ford's Willow Run bomber plant at 0:00, 24 complete B-24s in 1942 at 0:19, 'Will It Run?' at 0:39, and the main question at 0:54-1:00 without giving away why it nearly failed or what turned it around; background starts at 1:05 (after 1:00 per LOCK_v03_J7648)",
-        "question": "'So why did this enormous American B-24 plant nearly fail, and what finally turned it around?' (0:54-1:00, sharpened at 10:15-10:25) is fully settled at 17:22 (1042 s, 81.5% of 1278 s) once all three turnaround pillars land (mod centres 13:52, block system 14:35-15:52, heavy centre-wing fixtures + Ingersoll mill + direct labour dropping from >5 to 0.30 man-hours/lb 15:53-17:22), followed by peak output (17:22-18:15) and Sorensen's exit (18:16-19:03)",
+        "question": "'So why did this enormous American B-24 plant nearly fail, and what finally turned it around?' (0:54-1:00, sharpened at 10:15-10:25) is fully settled at 17:22 (1042 s, 81.4% of 1280 s) once all three turnaround pillars land (mod centres 13:52, block system 14:35-15:52, heavy centre-wing fixtures + Ingersoll mill + direct labour dropping from >5 to 0.30 man-hours/lb 15:53-17:22), followed by peak output (17:22-18:15) and Sorensen's exit (18:16-19:03)",
         "people": "Charles Sorensen frames the opening (0:09-0:17, 1:05-2:04, 3:19-3:37), is checked at the midpoint (10:06-10:25), and exits at peak output (18:15-19:03), but is absent for ~14.5 of 21.3 minutes while Willow Run's production fight carries the middle (consistent with J7595)",
         "payoff": "Four concrete planted-and-paid-off threads: June 1940 tabooed-changes rule -> block system, giant 60-ft centre-wing fixtures -> 7 banks + Ingersoll mill, July 1943 Senate report -> recent-progress verdict, and Sept 1943 takeover/Sorensen stakes -> War Dept pressure and March 1944 Miami Beach resignation",
-        "pictures": "Longest hold is s095 CODE_01 at 11.60 s (290 frames, <=12 s; 92.94% archive, 0 consecutive diagrams, min still/diagram repeat gap 62.08 s, all 6 diagrams sharp and clean), so the rubric point is 2/2; however, v01 is HELD off Ben's watch for a bounded GBP 0 v02 repair because render_picture_v01.py's 1.3<=ar<=2.0 bug pillarboxed 24 landscape 4x5 archive photos (89 shots, 48.1% of runtime), s009/s010 decapitate workers in the first 60 s, s189 cuts abruptly 56 ms after 'War.' with no music fade over a lunch-break photo, N05/L33/L04 retain small edge/near-black defects, and three F4 shots (s079, s143, s183) show murky empty grey fog",
-        "firstLook": "J7668 (gemini mini, independent of J7667 builder claudecode), willow_run_first_cut_v01.mp4 11caf1db: native 1920x1080 and 168x94 frames at 0:00.04 show full-bleed Willow Run B-24E final assembly line (C01_NARA_196389, subjectSeen 0.0 s) with lower-left label 'Willow Run: Ford's B-24 plant, 1943' from 0:00.0 (subjectNamed 0.0 s written) and 'Willow Run bomber plant' spoken at 0:07.56-0:09.02 (confirmed by ear)"
+        "pictures": "Re-marked on cut v02 (J7698, 2/2): longest hold s095 CODE_01 11.62 s (<=12 s), 92.95% archive, 0 consecutive diagrams, min still/diagram repeat gap 62.08 s, label_check.py PASS (174 labels). All 24 landscape 4x5 photos verified at 1920x1080 and 168x94 (17 centred, 4 top-anchored C02/C05/N02/L22, 2 inset L31/L33, 1 boxed C15) with zero cut-off heads, hands or aircraft; all 6 swaps (s009 L10, s010 L26, s079 C13, s143 C08, s183 C11, s189 C09) clean; N05/L33/L04 edge and exposure fixes verified (L33 mean luma 31.14, L04 mean luma 31.98); smooth 2.5 s ending fade to black (final frame luma 3.39) and silence",
+        "firstLook": "J7698 (gemini mini, independent of J7697 builder claudecode), willow_run_cut_v02.mp4 e9644e80: native 1920x1080 and 168x94 frames at 0:00.04 show full-bleed Willow Run B-24E final assembly line (C01_NARA_196389, subjectSeen 0.0 s) with lower-left label 'Willow Run: Ford's B-24 plant, 1943' from 0:00.0 (subjectNamed 0.0 s written) and 'Willow Run bomber plant' spoken at 0:07.56-0:09.02 (confirmed by ear)"
       },
-      "fixes": [
-        "render_picture_v01.py line 65: change landscape full-bleed threshold from 1.3 <= ar <= 2.0 to 1.15 <= ar <= 2.0 so all 24 high-res 4x5 landscape archive photos (ar 1.211-1.290) fill 16:9 cleanly per WW2 Rule 1 instead of pillarboxing 48.1% of the film.",
-        "First 60 s (s009 0:50.8 L03 and s010 0:54.1 L04): swap portrait center-crops that slice workers' heads off to two unused landscape Willow Run photos (respecting >=60 s repeat gap).",
-        "Closing shot s189 (21:14.1-21:17.9) & ending fade: replace L14 lunch-break photo over 'machines of the Second World War' with a clean full-bleed B-24/Willow Run photo, and add a 2.5 s picture+music tail past 'War.' with a smooth 2.0-2.5 s fade to black and silence.",
-        "Edge/exposure cleanup: tighten N05 (s163) bottom crop y1 0.745 -> 0.725 to remove half-sliced 'K 1782'; shave L33 (s038) top 3% (film notch/232) and L04 bottom 3% (white triangles) with mild shadow lift or swap so both clear polish_gate's 28.0 near-black floor.",
-        "Replace three murky empty-fog F4 stretches (s079 9:09, s143 15:50, s183 20:30 9.0 s) with crisp B-24 archive stills or clear B-24 frames from F4, and avoid the 6.3 s s171/s173 F4 proximity."
-      ],
+      "fixes": [],
       "packaging": {
         "title": "Willow Run: Why America's B-24 Plant Nearly Failed",
         "titlePlain": true,
@@ -134,7 +175,7 @@
         "thumbSameStory": true,
         "why": {
           "title": "50 characters, locked in J7648 (J7595 marked 2/2): states Willow Run and America's B-24 plant plainly with a failure hook ('Nearly Failed') unused by top-10 rivals",
-          "thumbnail": "J7666 candidate A ('24 IN 1942', willow_run_A_v01.jpg, NARA 196389, PR #839; candidates only, awaiting Chief lock) verified at 168x94 in PHONE_COMPARISON_v01.png: bold white text on dark top band clear of 21:18 time badge, central B-24 and receding Willow Run assembly line legible at phone size and matched to the title"
+          "thumbnail": "J7666 candidate A ('24 IN 1942', willow_run_A_v01.jpg, NARA 196389, PR #839; locked by Chief Claude in J7668 CHIEF_RULING.md, spare C) verified at 168x94 in PHONE_COMPARISON_v01.png: bold white text on dark top band clear of 21:20 time badge, central B-24 and receding Willow Run assembly line legible at phone size and matched to the title"
         }
       },
       "packFixes": [],
@@ -143,7 +184,7 @@
         "by": "grok-4.7 (J7595 blind read on NARRATION_v02)",
         "at": "2027-01-01"
       },
-      "note": "Independent audiovisual check and film score by gemini (J7668, jobs/reviews/J7668/REVIEW.md) on exact studio-live first cut willow_run_first_cut_v01.mp4 (sha256 11caf1db, 122,633,046 bytes, 1277.880 s, WW2 PR #846). Tool checks: -xerror decode PASS, captions 283/283 external=embedded exact 2,855-word Scribe match PASS, sfx_kit mix PASS (-15.5 LUFS, -1.4 dBTP), audio/bed verified directly by ear at 0:00-0:15, 3:10-3:25, and 20:45-21:18 ('parts shops' at ~20:53 noted for Ben's watch), polish_gate FAIL (52 fails, 10 warns). Rubric score 9/10 (no 0s, First Look PASS 0.0 s / 0.0 s written & 7.6 s spoken, Loud Enough PASS -15.5 LUFS, packaging 4/4 candidate A / First score 10/10, second opinion 6/10). HELD off Ben's watch and parked for Chief codex pending bounded GBP 0 zero-VO v02 picture/ending repair (landscape 4x5 full-bleed fix, s009/s010 headless crops, s189 lunch photo + 2.5 s ending fade, N05/L33/L04 edge/luma fixes, 3 empty-fog F4 stretches)."
+      "note": "Independent v02 recheck by gemini (J7698, jobs/reviews/J7698/REVIEW.md) on exact studio-live cut willow_run_cut_v02.mp4 (sha256 e9644e80, 127,543,664 bytes, 1280.400 s, built by claudecode J7697 / WW2 PR #855). Opening, question, people, payoff and packaging marks carry over from J7668; pictures re-marked 2/2 on v02. Tool checks: -xerror decode PASS (32,010 frames, A/V delta 0.016 s), captions 283/283 external=embedded 0 diffs, sfx_kit mix PASS (-15.5 LUFS, -1.3 dBTP), ww2 label_check.py PASS (174 labels), repeat/hold PASS (max 11.62 s, min still gap 62.08 s, 92.95% archive). All 24 re-framed photos, 6 swapped shots (s009/s010/s079/s143/s183/s189), N05/L33/L04 edge/luma fixes and ending fade verified at 1920x1080 and 168x94; new acoustic bed (Hannah's Song + Snowy Peaks pt I) and 2.5 s ending fade verified directly by ear at 0:00-0:15, 0:58-1:18, 11:35-11:50 and 20:50-21:20.4 ('parts shops' at ~20:53 noted for Ben's watch). Rubric score 9/10 ready (no 0s, First Look PASS, Loud Enough PASS); staged to iCloud WW2 UAT (e9644e80) and armed for Ben's watch via jobs.py awaits (card WW2:031, due 2027-01-20, airs Tue 26 Jan 17:00 London subject to 19 Jan market check)."
     },
     {
       "id": "WW2:026",

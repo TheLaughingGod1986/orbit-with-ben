@@ -426,6 +426,26 @@ class RankGap(unittest.TestCase):
         self.assertEqual(scorecard.grade(good, scorecard.RULES, reads, today)["verdict"], "pass")
 
 
+class Promise(unittest.TestCase):
+    """Ben, 1 Jan 2027: one promise, every film. Off it fails, whatever the topic scored."""
+
+    def test_off_promise_fails_and_an_unmarked_topic_cannot_pass(self):
+        rule = {"ww2": {"text": "Inside one famous machine", "from": "2027-02-01"}}
+        base = {"id": "WW2:099", "channel": "ww2", "title": "t", "phrase": "p",
+                "score": {"at": "2027-01-01", "searchMonthly": 20000, "competition": 40, "busyPerDay": 1, "topMarkets": "US 30%"}}
+        today = dt.date(2027, 1, 1)
+
+        def verdict(**kw):
+            return scorecard.grade({**base, **kw}, scorecard.RULES, {}, today, None, rule)["verdict"]
+        self.assertEqual(verdict(promise={"ok": True}), "pass")
+        self.assertEqual(verdict(promise={"ok": False, "why": "a factory"}), "fail")
+        self.assertEqual(verdict(), "amber")
+        self.assertEqual(verdict(promise={"ok": "yes"}), "amber")                       # only a real yes or no counts
+        self.assertEqual(verdict(air="2027-01-26", promise={"ok": False}), "pass")     # before the rule starts
+        self.assertEqual(verdict(channel="hos"), "pass")                               # a channel with no promise recorded
+        self.assertIsNone(scorecard.promise({**base, "retro": True}, rule))
+
+
 class Reach(unittest.TestCase):
     """Ben, 9 Dec 2026: search first, then does YouTube pick the film up by itself within a week."""
 

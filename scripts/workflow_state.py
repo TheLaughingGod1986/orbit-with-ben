@@ -402,11 +402,14 @@ def claimable(j, rows, at, agent, chief, can=MINI, execution=None, capabilities=
         # An explicitly assigned reviewer cannot silently walk to a healthy
         # fallback pool. Honour that assignment over the soft usage forecast
         # (J6101); holds, capabilities and worker availability still gate it.
-        assigned_review = j.get("kind") == "review" and j.get("for") == agent
+        # The same for any job on a film (J7702, 1 Jan 2027): a repair assigned to
+        # Codex was paced out and sat eight hours on an idle Mini, with no other
+        # worker allowed to take it.
+        assigned = j.get("for") == agent and (j.get("kind") == "review" or bool(j.get("film")))
         # J6154: the elected Chief's own duties (role jobs, and a parked review it
         # reopened to decide) are not low-priority work for that Chief. Pacing
         # them left reviews waiting hours on an idle Mini.
-        if not assigned_review and not chief_duty(j, agent, chief) and plan_pace.blocks(j, agent, at, rows):
+        if not assigned and not chief_duty(j, agent, chief) and plan_pace.blocks(j, agent, at, rows):
             return False
     except Exception:
         pass

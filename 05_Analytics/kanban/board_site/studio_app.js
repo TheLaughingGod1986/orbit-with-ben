@@ -2712,6 +2712,8 @@
     const why = [];
     if (it.audience === "other") why.push("searched mostly outside English-speaking countries");
     if (it.gap && !it.gap.ok) why.push(`page one for '${it.gap.phrase}' has only ${it.gap.weak} results a new channel can beat (needs ${it.gap.need}): pick a question with a weaker page one`);
+    if (it.promise && it.promise.ok === false) why.push(`breaks the channel's one promise${it.promise.why ? ` (${it.promise.why})` : ""}`);
+    if (it.promise && it.promise.ok == null) why.push("not checked yet against the channel's one promise");
     if (p.search === 1) why.push("search a little low: try a better-searched name");
     if (p.search === 0) why.push("too few searches: needs a better-searched name or another topic");
     if (p.competition === 1) why.push("competition a little high: a narrower angle");
@@ -2866,6 +2868,7 @@
         ${scoreGate("Busy", busy, p.busy)}
         ${it.audience === "english" ? scoreGate("Audience", "English", 2) : it.audience === "other" ? scoreGate("Audience", `not English (${(it.markets || []).join(", ")})`, 0) : ""}
         ${it.gap ? scoreGate("Can rank", `${it.gap.weak} beatable on page one`, it.gap.ok ? 2 : 0) : ""}
+        ${it.promise ? scoreGate("Promise", it.promise.ok === true ? "kept" : it.promise.ok === false ? "broken" : "not checked", it.promise.ok === true ? 2 : it.promise.ok === false ? 0 : 1) : ""}
       </div>
       ${scoreFresh(it, now)}`;
     const basis = extra ? `<p class="meta score-basis">${esc(extra)}</p>` : "";
