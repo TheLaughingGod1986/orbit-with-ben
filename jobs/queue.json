@@ -351596,9 +351596,14 @@
           "at": "2027-01-02T04:55Z",
           "by": "codex",
           "what": "step 2 of 4 done: One pickup recorded: 125 chars, 55 settled prepaid credits, original settings, reserve preserved, Scribe exact 21/21. Whisper output saved; join verification next."
+        },
+        {
+          "at": "2027-01-02T04:58Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Both pickup transcripts exact. Joined WAV/MP3 decode clean; unchanged prefix/suffix proven byte-identical; +1.800s timings composed. LUFS before/pickup/after -19.13/-19.70/-19.70. Full standard gate and detached NAS verification running; spend PR #2548 open."
         }
       ],
-      "remaining_action": "Join the pickup and verify both transcripts, loudness, decode and shifted timings",
+      "remaining_action": "Finish the full-file voice gate and verify the NAS safety copy",
       "due": "2027-01-05T18:00:00Z",
       "kind": "vo",
       "plain": "Reads one sentence of the U-505 film again and joins it in",
@@ -351606,7 +351611,7 @@
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2027-01-02T04:55Z",
+        "at": "2027-01-02T04:58Z",
         "by": "codex",
         "plan": [
           "Verify lock and pickup inputs",
@@ -351614,7 +351619,7 @@
           "Join and verify timing and transcripts",
           "Commit records and hand over"
         ],
-        "note": "One pickup recorded: 125 chars, 55 settled prepaid credits, original settings, reserve preserved, Scribe exact 21/21. Wh"
+        "note": "Both pickup transcripts exact. Joined WAV/MP3 decode clean; unchanged prefix/suffix proven byte-identical; +1.800s timin"
       },
       "taskKeys": [
         "WW2:039"
