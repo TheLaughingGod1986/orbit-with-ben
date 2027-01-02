@@ -355271,9 +355271,14 @@
           "at": "2027-01-02T10:29Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:29Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Get the work drive from 2 GB to 60 GB free, safely",
+      "remaining_action": "Listing the largest folders on MiniWork",
       "due": "2027-01-02T15:00:00Z",
       "kind": "assembly",
       "plain": "Clears the Mac mini's work drive, where the films are built",
@@ -355281,11 +355286,17 @@
       "urgent": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2027-01-02T10:29Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "List 30 largest folders",
+          "Remove finished worktrees",
+          "Clear finished build leftovers",
+          "Free NAS-copied archive media",
+          "Check nas_offload PID 14174",
+          "mini_repair warning PR + post"
+        ]
       }
     }
   ],
