@@ -350103,13 +350103,13 @@
       "stage": "",
       "after": "J7824",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2027-01-02T02:51Z",
-      "eta": "2027-01-02T03:21Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T01:09Z",
-      "result": "",
+      "result": "Waiting for: Banner and About both say new films Tuesday, Thursday and Saturday; ww2 studio/RULES.md rule 6 starts Thursday films on 14 Jan 2027 (two a week until then), and the Chief's J7824 ruling says installation must account for the January schedule. Install on 13 Jan, the day before the first Thursday film, well before the 25 Jan due date. Chief picked Design 1 (NAS JPG SHA f3f0b763, verified). Live read 2 Jan: About 748 chars matches J7305, no Ben edits. Kit + handoff ~/_desk/J7825cc/HANDOFF.md",
       "history": [
         {
           "at": "2027-01-02T01:09Z",
@@ -350125,9 +350125,19 @@
           "at": "2027-01-02T02:51Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-02T02:53Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Banner and About both say new films Tuesday, Thursday and Saturday; ww2 studio/RULES.md rule 6 starts Thursday films on 14 Jan 2027 (two a week until then), and the Chief's J7824 ruling says installation must account for the January schedule. Install on 13 Jan, the day before the first Thursday film, well before the 25 Jan due date. Chief picked Design 1 (NAS JPG SHA f3f0b763, verified). Live read 2 Jan: About 748 chars matches J7305, no Ben edits. Kit + handoff ~/_desk/J7825cc/HANDOFF.md"
+        },
+        {
+          "at": "2027-01-02T02:53Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-13T00:00:00Z"
         }
       ],
-      "remaining_action": "Read the live Field Order History channel page in Studio",
+      "remaining_action": "On 13 Jan: re-read Studio, upload Design 1 banner, set the new About text, read back, record in Channel-Kit",
       "due": "2027-01-25T18:00:00Z",
       "kind": "studio",
       "plain": "Puts the new banner and description on the channel page",
@@ -350142,6 +350152,12 @@
           "Replace About first paragraph",
           "Read back and record in Channel-Kit"
         ]
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Banner and About both say new films Tuesday, Thursday and Saturday; ww2 studio/RULES.md rule 6 starts Thursday films on 14 Jan 2027 (two a week until then), and the Chief's J7824 ruling says installation must account for the January schedule. Install on 13 Jan, the day before the first Thursday film, well before the 25 Jan due date. Chief picked Design 1 (NAS JPG SHA f3f0b763, verified). Live read 2 Jan: About 748 chars matches J7305, no Ben edits. Kit + handoff ~/_desk/J7825cc/HANDOFF.md",
+        "check_at": "2027-01-13T00:00:00Z",
+        "release": "auto"
       }
     },
     {
