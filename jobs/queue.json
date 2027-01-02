@@ -354751,25 +354751,31 @@
           "at": "2027-01-02T10:06Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-02T10:11Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Recovered 3.5 GiB free on / by removing 5 clean pushed worktrees of done jobs; verified origin/main api/checks.js targets #2556."
         }
       ],
-      "remaining_action": "Inspect J7044 precedent and board_site build/checks.js",
+      "remaining_action": "Build and deploy board_site from a clean worktree of origin/main",
       "due": "2027-01-02T14:00:00Z",
       "kind": "studio",
       "plain": "Updates the studio board so your taps reach the new message thread",
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-02T10:06Z",
+        "at": "2027-01-02T10:11Z",
         "by": "gemini",
         "plan": [
           "Inspect J7044 and board build",
           "Build and deploy board_site from clean worktree",
           "Verify live version, endpoints, and checks.js 2556",
           "Check #2283 for post-09:45Z Ben comments and copy to #2556"
-        ]
+        ],
+        "note": "Recovered 3.5 GiB free on / by removing 5 clean pushed worktrees of done jobs; verified origin/main api/checks.js target"
       }
     },
     {
