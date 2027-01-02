@@ -4,7 +4,8 @@
  * Every YouTube upload is mirrored to Instagram, Facebook and Threads through Buffer,
  * at exactly the time the video goes public on YouTube. Each post opens with the video's
  * social hook (or its title), then the description's opening paragraph, a question to
- * start the comments, and the tags as hashtags. Shorts and long trailers go out as Reels;
+ * start the comments, and the tags as hashtags. Orbit and History of Science instead follow social-rules.ts: short
+ * captions, the film's link as the first comment, and no repeats within 14 days. Shorts and long trailers go out as Reels;
  * a long with no trailer is its thumbnail on Instagram and Threads and a link card on
  * Facebook. This module turns the live YouTube record into Buffer `create_post` inputs. It makes no network calls: the CLI
  * (`scripts/buffer-mirror.ts`) fetches YouTube and an agent sends the plan through the
@@ -69,6 +70,7 @@ export type YouTubeVideo = {
  * `buffer-mirror.ts register`. Every field is optional.
  */
 import type { SocialCopy } from "@/lib/publishing/youtube-package";
+import { FACEBOOK_DELAY_MS, HELD, captionRuleProblems, repeatProblems, rulesCaption, type SocialSubject } from "@/lib/publishing/social-rules";
 export type { SocialCopy };
 
 /** Asked at the end of every post that has no question of its own. */
@@ -112,6 +114,8 @@ export type LedgerEntry = {
   media?: string | string[];
   /** A social clip or link post kept separate from uploads; reconcile only its parent long. */
   clip?: { long: string; disclosure?: ClipDisclosure };
+  /** Its captions follow the social rules. A waiting post without this is made again by the daily check. */
+  rules?: true;
 };
 
 export type Ledger = { version: 1; videos: Record<string, LedgerEntry> };
@@ -135,7 +139,14 @@ export type Plan = {
   warnings: string[];
   /** Set for a clip that is not on YouTube, or a link post: the long it belongs to. */
   clip?: { long: string; disclosure?: ClipDisclosure };
+  /** The comment to add under each post once it is out: the film's link, which the social rules keep out of the caption. */
+  firstComment?: string;
+  /** Planned under the social rules (social-rules.ts). */
+  rules?: true;
 };
+
+/** What a ledger video is about, for the 14-day rule (social-rules.ts). */
+export type SubjectOf = (videoId: string) => { film?: string | null; hook?: string };
 
 export type PlanOptions = {
   video: YouTubeVideo;
@@ -163,6 +174,8 @@ export type PlanOptions = {
   channels?: readonly BufferChannel[];
   /** Refuse longs (History of Science mirrors Shorts only). */
   shortsOnly?: boolean;
+  /** Set for a channel under the social rules (social-rules.ts): Orbit and History of Science. */
+  rules?: SubjectOf;
 };
 
 export function isShort(video: YouTubeVideo, kind?: "short" | "long"): boolean {
@@ -261,6 +274,8 @@ export type TextOptions = {
   youtubeUrl?: string;
   /** A Short's full film on YouTube: every Short post points to it. */
   filmUrl?: string;
+  /** Under the social rules: a short caption with no link. */
+  rules?: boolean;
 };
 
 /**
@@ -311,6 +326,14 @@ export function buildText(video: YouTubeVideo, channel: BufferChannel, kind: "sh
     ? stripDisclosures(openingParagraph(stripDisclosures(video.description)))
     : openingParagraph(video.description);
   const cleanedQuestion = facebookVideo ? stripDisclosures(rawQuestion) : rawQuestion;
+  if (opts.rules) {
+    return rulesCaption({
+      hook: hook || title,
+      question: facebookVideo ? stripDisclosures(rawQuestion) : rawQuestion,
+      disclosure: facebookVideo ? CLIP_DISCLOSURE_LINE : undefined,
+      tags: hashtags(video.tags, HASHTAG_LIMIT[channel], [title, hook].join(" ")),
+    });
+  }
   const first = hook || title;
   const question = cleanedQuestion || DEFAULT_QUESTION;
   let body = cleanedBody;
@@ -380,6 +403,11 @@ export function resolveTiming(
   return { mode: "none", reason: `YouTube status is ${video.privacyStatus} with no scheduled publish time; nothing to mirror` };
 }
 
+/** When one network's post goes out: under the social rules, Facebook follows Instagram and Threads. */
+function channelDueAt(dueAt: string, channel: BufferChannel, rules?: boolean): string {
+  return rules && channel === "facebook" ? new Date(Date.parse(dueAt) + FACEBOOK_DELAY_MS).toISOString() : dueAt;
+}
+
 function createInput(opts: {
   video: YouTubeVideo;
   channel: BufferChannel;
@@ -393,6 +421,7 @@ function createInput(opts: {
   youtubeUrl: string;
   /** The long a Short promotes. */
   filmUrl?: string;
+  rules?: boolean;
 }): Record<string, unknown> {
   const { video, channel, kind, social } = opts;
   // A long's trailer goes out as a Reel on Instagram and Facebook; Threads gets the thumbnail.
@@ -407,9 +436,10 @@ function createInput(opts: {
       trailer: Boolean(reel) && kind === "long",
       youtubeUrl: threadsImage || (kind === "long" && channel === "facebook" && reel) ? opts.youtubeUrl : undefined,
       filmUrl: kind === "short" ? opts.filmUrl : undefined,
+      rules: opts.rules,
     }),
   };
-  if (opts.timing.mode === "customScheduled") input.dueAt = opts.timing.dueAt;
+  if (opts.timing.mode === "customScheduled") input.dueAt = channelDueAt(opts.timing.dueAt, channel, opts.rules);
 
   if (reel) {
     const coverMs = social?.coverMs ?? DEFAULT_COVER_MS;
@@ -469,7 +499,7 @@ export function planBufferMirror(opts: PlanOptions): Plan {
   if (timing.mode === "none") {
     // Already mirrored: only keep Buffer in step (moved time, or no longer going public).
     if (entry) {
-      actions.push(...reconcileEntry(video.id, entry, video, now));
+      actions.push(...reconcileEntry(video.id, entry, video, now, Boolean(opts.rules)));
       warnings.push(timing.reason);
     } else {
       errors.push(timing.reason);
@@ -489,7 +519,22 @@ export function planBufferMirror(opts: PlanOptions): Plan {
   if (needsCreate) {
     if (!hashtags(video.tags, 1).length) errors.push("No usable video tags: restore the package tags before creating Buffer posts");
     if (!opts.social?.hook?.trim()) warnings.push("no social hook: the posts open with the YouTube title (set social.hook)");
-    if (!opts.social?.question?.trim()) warnings.push("no social question: the posts use the default question (set social.question)");
+    if (opts.rules) {
+      if (!opts.social?.hook?.trim()) errors.push("no social hook: the first line must be a written hook, not the title (set social.hook)");
+      const film = kind === "long" ? video.id : opts.parentLong?.id ?? video.id;
+      const at = timing.mode === "customScheduled" ? Date.parse(timing.dueAt) : now.getTime();
+      const subject: SocialSubject = { film, title: video.title, hook: opts.social?.hook };
+      const creating = channels.filter((c) => !entry?.channels[c]);
+      const others = Object.entries(ledger.videos)
+        .filter(([id, e]) => id !== video.id && creating.some((c) => e.channels[c]))
+        .map(([id, e]) => {
+          const known = opts.rules!(id);
+          const posted = Object.values(e.channels).map((c) => c!.recordedAt).sort().at(-1) ?? "";
+          return { videoId: id, at: e.dueAt ?? posted, film: e.clip?.long ?? known.film ?? id, title: e.title, hook: known.hook };
+        });
+      errors.push(...repeatProblems(subject, at, others).map((p) => HELD + p));
+    }
+    if (!opts.social?.question?.trim()) warnings.push(`no social question: ${opts.rules ? "the caption has none" : "the posts use the default question"} (set social.question)`);
     if (kind === "long" && !opts.trailerUrl) warnings.push("no trailer: Instagram and Facebook get the thumbnail and link card, not a Reel (add Trailer/*.mp4)");
   }
   if (kind === "short" && needsCreate) {
@@ -524,7 +569,7 @@ export function planBufferMirror(opts: PlanOptions): Plan {
     const rec = entry?.channels[channel];
     if (rec && !moves(channel)) {
       if (timing.mode === "customScheduled" && entry?.dueAt !== timing.dueAt) {
-        actions.push({ action: "edit_post", channel, input: { postId: rec.postId, mode: "customScheduled", dueAt: timing.dueAt } });
+        actions.push({ action: "edit_post", channel, input: { postId: rec.postId, mode: "customScheduled", dueAt: channelDueAt(timing.dueAt, channel, Boolean(opts.rules)) } });
       } else {
         actions.push({ action: "skip", channel, reason: "already in Buffer for this video" });
       }
@@ -557,8 +602,10 @@ export function planBufferMirror(opts: PlanOptions): Plan {
       social: opts.social,
       youtubeUrl,
       filmUrl: kind === "short" && opts.parentLong && !opts.standalone ? `https://youtu.be/${opts.parentLong.id}` : undefined,
+      rules: Boolean(opts.rules),
     });
     const text = typeof input.text === "string" ? input.text : "";
+    if (opts.rules) errors.push(...captionRuleProblems(text).map((p) => `${channel}: ${p}`));
     if (channel === "facebook" && (kind === "short" || Boolean(opts.trailerUrl)) && text.length > TEXT_LIMIT.facebook) {
       errors.push(`facebook: the caption is ${text.length} characters; facebook takes ${TEXT_LIMIT.facebook}`);
       continue;
@@ -575,7 +622,9 @@ export function planBufferMirror(opts: PlanOptions): Plan {
     // Never hand over a half-valid plan.
     return { videoId: video.id, kind, title: video.title, youtubeUrl, timing, actions: [], errors, warnings };
   }
-  return { videoId: video.id, kind, title: video.title, youtubeUrl, timing, actions: takeDownsFirst(actions), errors, warnings };
+  const film = kind === "long" ? video.id : opts.standalone ? null : opts.parentLong?.id;
+  const firstComment = opts.rules && film && actions.some((a) => a.action === "create_post") ? { firstComment: `Full film: https://youtu.be/${film}` } : {};
+  return { videoId: video.id, kind, title: video.title, youtubeUrl, timing, actions: takeDownsFirst(actions), errors, warnings, ...firstComment, ...(opts.rules ? { rules: true as const } : {}) };
 }
 
 export type ClipDisclosure = { isAiGenerated: boolean; decision: string };
@@ -854,7 +903,7 @@ export function planLinkPost(opts: LinkPostOptions): Plan {
 /** Record what Buffer returned, so the same video is never posted twice. */
 export function recordPost(
   ledger: Ledger,
-  plan: Pick<Plan, "videoId" | "kind" | "title" | "timing" | "clip">,
+  plan: Pick<Plan, "videoId" | "kind" | "title" | "timing" | "clip" | "rules">,
   channel: BufferChannel,
   postId: string | null,
   now: Date,
@@ -880,6 +929,7 @@ export function recordPost(
       mode: plan.timing.mode === "shareNow" ? "shareNow" : prev?.mode ?? "customScheduled",
       channels,
       ...(waiting.length ? { remake: waiting } : {}),
+      ...(plan.rules || prev?.rules ? { rules: true as const } : {}),
       ...(prev?.media ? { media: prev.media } : {}),
       ...(plan.clip ?? prev?.clip ? { clip: plan.clip ?? prev?.clip } : {}),
     };
@@ -912,7 +962,7 @@ function takeDownsFirst(actions: PlanAction[]): PlanAction[] {
  * Keep Buffer in step with YouTube after the fact: a moved publish time moves the
  * Buffer posts, and a video that no longer goes public takes them down.
  */
-export function reconcileEntry(videoId: string, entry: LedgerEntry, video: YouTubeVideo | null, now: Date): PlanAction[] {
+export function reconcileEntry(videoId: string, entry: LedgerEntry, video: YouTubeVideo | null, now: Date, rules = false): PlanAction[] {
   const isOut = (dueAt: string | null) => entry.mode === "shareNow" || (dueAt !== null && Date.parse(dueAt) <= now.getTime());
   const recorded = ALL_BUFFER_CHANNELS.filter((c) => entry.channels[c] && !isOut(entry.channels[c]!.dueAt ?? entry.dueAt));
   if (!recorded.length) return [];
@@ -931,7 +981,7 @@ export function reconcileEntry(videoId: string, entry: LedgerEntry, video: YouTu
       const { postId } = entry.channels[channel]!;
       return isMetaId(postId)
         ? { action: "delete_post", channel, input: { postId }, remake: true }
-        : { action: "edit_post", channel, input: { postId, mode: "customScheduled", dueAt } };
+        : { action: "edit_post", channel, input: { postId, mode: "customScheduled", dueAt: channelDueAt(dueAt, channel, rules) } };
     });
     return takeDownsFirst(actions);
   }
