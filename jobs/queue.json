@@ -1,5 +1,5 @@
 {
-  "next_id": 7862,
+  "next_id": 7863,
   "jobs": [
     {
       "id": "J0886",
@@ -353691,6 +353691,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J7862",
+      "title": "Publish J7859 WW2 acceptance companion after privacy review",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J7861 Chief follow-up: OWB ruling PR #2553 is merged at 8a7e58f7f8f97aed71c34ebc87b5f9381fa55b6c. J7859 and parent J7843 remain held until all required records are on main.\n\nPublish the second completed J7859 deliverable under the standing Claude Code privacy-review route:\nworktree: /Volumes/MiniWork/scratch/J7859-ww2\nbranch: codex/J7859-u505-acceptance\nexpected head: 3ac1790bf055ef79eb55bdeec2f4e60477166ed6\nrepo: TheLaughingGod1986/ww2-channel (PUBLIC)\n\nRead OWB jobs/reviews/J7859/HANDOFF.md and REVIEW.md. Check the original job is not cancelled. Verify the expected head and read the entire diff and commit identities against current origin/main for privacy. Preserve any newer film status changes. If already published, reuse the existing PR; otherwise push without force and open an owner-owned PR to main. Run required record/privacy checks. Stop on privacy failures. No media generation, voice calls, spend or live video changes. No merge or new VO approval is delegated by this publication job.\n\nReturn the PR URL, head and checks to the elected Chief. The remaining Chief follow-through is J7859: merge the WW2 acceptance records (which include PR #916 ancestry), OWB spend #2548 and independent review #2552 after checks, verify all required records on main, then close J7843/J7859 so the existing J7846 can proceed. Do not duplicate picture work. For jobs-only OWB evidence PRs, workflow path filters suppress automatic checks; the existing core-check.yml can be dispatched on the exact branch and its commit check read directly. Do not treat an empty PR rollup as evidence of success.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T08:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T08:21Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish the completed WW2 acceptance branch, then return its PR to Chief",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Publish the checked U-505 narration records for the final studio decision"
     }
   ],
   "focus": [

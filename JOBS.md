@@ -124,6 +124,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7859 | any | blocked | codex | – | 039 vo · chief · WW2 039: Chief ruling on J7843 v03 pickup after J7858 review |  |
 | J7860 | mini | open | – | – | review · Verify condition for J7859 |  |
 | J7861 | mini | claimed | codex | 2027-01-02T08:51Z | for codex · assembly · Publish J7859 via Claude Code after privacy review (d9188d93f1) |  |
+| J7862 | mini | open | – | – | for claudecode · assembly · Publish J7859 WW2 acceptance companion after privacy review |  |
 
 Recently finished:
 
