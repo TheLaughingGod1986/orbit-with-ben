@@ -352349,9 +352349,14 @@
           "at": "2027-01-02T09:02Z",
           "by": "relay",
           "what": "condition verification queued: J7866"
+        },
+        {
+          "at": "2027-01-02T09:06Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-02T11:15:00Z"
         }
       ],
-      "remaining_action": "Publish the completed review through Claude Code, then correct the named picture failures",
+      "remaining_action": "Chief to review and merge OWB PR #2555 (J7865), then close J7842 and queue the WW2:035 opening/S008 picture-fix rebuild.",
       "due": "2027-01-13T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the USS Texas film",
@@ -352385,9 +352390,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7842-owb codex/J7842-film-score",
-        "check_at": "2027-01-02T10:02:02+00:00",
-        "recheck_task": "J7866"
+        "condition": "PR #2555 (head 6ea38a6140, pushed by Claude Code in J7865 after privacy review) is OPEN and not yet merged to origin/main (0 CI runs recorded; WW2:035 row not yet on main). J7865 is parked for Chief to merge PR #2555 and dispose of J7842's completed FIX return (first-look FAIL at 5.32s, S008 full-bleed FAIL, captions-only mark 7/10; no UAT/Ben watch).",
+        "check_at": "2027-01-02T11:15:00Z",
+        "last_recheck": "J7866",
+        "checked_at": "2027-01-02T09:06:54+00:00",
+        "checked_by": "gemini"
       }
     },
     {
