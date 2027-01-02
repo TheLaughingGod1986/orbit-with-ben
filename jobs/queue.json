@@ -350903,9 +350903,14 @@
           "at": "2027-01-02T04:20Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Independently verified source SHA256 (2fec8e40...), exact 4-group token equivalence (2341 words, 4486/4470/4500/202 chars), 24/24 local+NAS SHA256 hashes, and clean ffmpeg/ffprobe decode (1058.980 s, 48kHz stereo)."
+        },
+        {
+          "at": "2027-01-02T04:24Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Audited all 15 voice-gate FAILs, both Whisper dropouts, 6 shared Scribe+Whisper variants, and DSP vowel-nucleus similarity: 14/15 FAILs resolved as ASR/normalization artifacts; FAIL #6 (rolling hulls->holes at 435.93s) is unanimous 4/4 ASR + DSP (+0.9724 vs holes) and cannot be waived."
         }
       ],
-      "remaining_action": "Inspecting all 15 voice-gate FAIL flags, shared Scribe+Whisper variants, Whisper dropouts, and targeted ASR re-checks",
+      "remaining_action": "Writing sanitized independent VO review report (jobs/reviews/J7830/REVIEW.md)",
       "kind": "review",
       "plain": "Check the U-boat narration and resolve the flagged words before pictures begin",
       "rerouted_from": {
@@ -350917,9 +350922,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2027-01-02T04:20Z",
+        "at": "2027-01-02T04:24Z",
         "by": "gemini",
         "plan": [
           "Inspect J7827 receipts and NAS verify",
@@ -350928,7 +350933,7 @@
           "Write independent review report",
           "Park decision for Chief and post report"
         ],
-        "note": "Independently verified source SHA256 (2fec8e40...), exact 4-group token equivalence (2341 words, 4486/4470/4500/202 char"
+        "note": "Audited all 15 voice-gate FAILs, both Whisper dropouts, 6 shared Scribe+Whisper variants, and DSP vowel-nucleus similari"
       },
       "taskKeys": [
         "WW2:039"
