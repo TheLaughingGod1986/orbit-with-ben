@@ -356510,19 +356510,33 @@
           "at": "2027-01-02T12:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T12:08Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "WW2 039: fix opening and Lange detour, round 1",
+      "remaining_action": "Checking D03 at full size and 168 px, finding whole-sentence Lange trim",
       "kind": "assembly",
       "plain": "Makes the submarine clear immediately and tightens the flashback",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2027-01-02T12:08Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check D03 and plan Lange trim",
+          "Rebuild opening order and trimmed VO",
+          "Retime captions chapters QR",
+          "Render picture and mix",
+          "Rerun checks and NAS master",
+          "Hand to QA"
+        ]
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     },
     {
       "id": "J7889",
