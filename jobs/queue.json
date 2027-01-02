@@ -349098,9 +349098,14 @@
           "at": "2027-01-02T03:29Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T03:31Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Run 3 start: stills downloader still running (A26 + C01-C10 saved since 03:20); M02 film transfer exited 1 on a muxer timestamp error, checking it now"
         }
       ],
-      "remaining_action": "Finish stills download (24 of 49 saved), crops, timed allocation, then queue one independent review",
+      "remaining_action": "Finish stills download, redo failed film transfer, crops, timed allocation, then queue one independent review",
       "due": "2027-01-07T18:00:00Z",
       "kind": "assembly",
       "plain": "Gathers the archive pictures and film for the story about the D-Day transport pilots",
@@ -349108,15 +349113,15 @@
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2027-01-02T02:35Z",
+        "at": "2027-01-02T03:31Z",
         "by": "claudecode",
         "plan": [
-          "Map script needs",
-          "Gather archive",
-          "Verify provenance and contact sheets",
-          "Publish and queue independent review"
+          "Map script + find sources",
+          "Download stills + film",
+          "Crops + timed allocation",
+          "PR + queue independent review"
         ],
-        "note": "Run 2: 24 of 49 stills saved as Wikimedia 1920px standard thumbnails before another 429; auto-retry running. Tighter sta"
+        "note": "Run 3 start: stills downloader still running (A26 + C01-C10 saved since 03:20); M02 film transfer exited 1 on a muxer ti"
       },
       "taskKeys": [
         "WW2:036"
