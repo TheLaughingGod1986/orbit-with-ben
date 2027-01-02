@@ -354230,9 +354230,14 @@
           "at": "2027-01-02T09:02Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T09:03Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Reply to new viewer comments on Orbit With Ben (daily)",
+      "remaining_action": "Check thread and approval history for J7703 before reopening",
       "kind": "review",
       "recheck_of": "J7703",
       "due": "2027-01-02T10:01:00+00:00",
@@ -354246,12 +354251,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-02T09:02Z",
+        "at": "2027-01-02T09:03Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check condition and history",
+          "Reopen J7703 with evidence",
+          "Close J7864 and report"
+        ]
       }
     },
     {
