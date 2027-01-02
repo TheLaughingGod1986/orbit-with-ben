@@ -351423,9 +351423,14 @@
           "at": "2027-01-02T05:49Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T05:49Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check every picture against its line; KEEP or exact fixes",
+      "remaining_action": "Fetch PR 915 branch and read handoff, locked script, provenance, and allocation",
       "due": "2027-01-06T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -351436,12 +351441,20 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-02T05:49Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read handoff, script, provenance, and allocation",
+          "Audit allocation against locked script and rights",
+          "Inspect full-size crops by eye",
+          "Verify chosen film reels and sections",
+          "Write review to PR 915 and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:034"
+      ]
     },
     {
       "id": "J7836",
