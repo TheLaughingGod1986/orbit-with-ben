@@ -351601,17 +351601,22 @@
           "at": "2027-01-02T04:58Z",
           "by": "codex",
           "what": "step 2 of 4 done: Both pickup transcripts exact. Joined WAV/MP3 decode clean; unchanged prefix/suffix proven byte-identical; +1.800s timings composed. LUFS before/pickup/after -19.13/-19.70/-19.70. Full standard gate and detached NAS verification running; spend PR #2548 open."
+        },
+        {
+          "at": "2027-01-02T04:59Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Joined take verified, NAS five-file hashes match, full standard gate completed (14 raw ASR flags; no pickup mismatch). Recording, exact timings, original PCM identity and loudness evidence ready for review; spend PR #2548."
         }
       ],
-      "remaining_action": "Finish the full-file voice gate and verify the NAS safety copy",
+      "remaining_action": "Commit the repair evidence, open its PR and hand over the raw gate findings for independent review",
       "due": "2027-01-05T18:00:00Z",
       "kind": "vo",
       "plain": "Reads one sentence of the U-505 film again and joins it in",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2027-01-02T04:58Z",
+        "at": "2027-01-02T04:59Z",
         "by": "codex",
         "plan": [
           "Verify lock and pickup inputs",
@@ -351619,7 +351624,7 @@
           "Join and verify timing and transcripts",
           "Commit records and hand over"
         ],
-        "note": "Both pickup transcripts exact. Joined WAV/MP3 decode clean; unchanged prefix/suffix proven byte-identical; +1.800s timin"
+        "note": "Joined take verified, NAS five-file hashes match, full standard gate completed (14 raw ASR flags; no pickup mismatch). R"
       },
       "taskKeys": [
         "WW2:039"
