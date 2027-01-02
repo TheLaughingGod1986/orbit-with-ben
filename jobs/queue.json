@@ -353093,19 +353093,29 @@
           "at": "2027-01-02T07:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T07:03Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read the latest Studio performance figures",
+      "remaining_action": "Inspect Studio read tools and verify CDP 9223 / HOS Studio sessions",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T07:02Z",
+        "of": 5,
+        "at": "2027-01-02T07:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check Studio sessions and read OWB metrics",
+          "Read HOS metrics",
+          "Write studio_ctr.json and run studio_reach.py morning",
+          "Rebuild analytics report and publish board",
+          "Commit results and finish J7857"
+        ]
       }
     }
   ],
