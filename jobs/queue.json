@@ -351997,9 +351997,14 @@
           "at": "2027-01-02T11:38Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: OWB PR #2562 ready (WW2:034 v01 4f6d26f1 scores 10/10 ready, First Look PASS, Loud Enough PASS -15.4 LUFS, QR PASS, blind reader 8.5/10), held off Ben watch for fast GBP 0 v02 caption fix (30 burned-in / 32 SRT Burt Ernest typos contradicting on-screen Bert Earnest, missing period in 'screen They found the Japanese fleet a' at 3:04, 'thin hinge strip' at 6:18; re-renders 38/100 cached shots, reuses unchanged tbf_mix_v01.wav) — Chief to order v02 fix or waive and arm awaits WW2:034"
+        },
+        {
+          "at": "2027-01-02T12:18Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T18:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief on OWB PR #2562",
+      "remaining_action": "Await caption repair and independent verification of the Avenger film",
       "due": "2027-01-09T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the TBF Avenger film",
@@ -352030,7 +352035,12 @@
       "model": "gemini-argon",
       "taskKeys": [
         "WW2:034"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 2 Jan 2027: FIX REQUIRED, no waiver or film PASS. Independent Gemini 10/10 accepted as v01 rubric evidence, captions fail. J7892 must deliver caption-only v02 and its dependent independent QA must verify exact corrected master before Ben watch. Original stays held; no new narration/music/spend. See repair and QA job briefs for all checks. OWB PR 2562 records pending merge; WW2 PR 936 already merged.",
+        "check_at": "2027-01-02T18:00:00Z"
+      }
     },
     {
       "id": "J7839",
