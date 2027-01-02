@@ -1,5 +1,5 @@
 {
-  "next_id": 7867,
+  "next_id": 7868,
   "jobs": [
     {
       "id": "J0886",
@@ -354472,6 +354472,36 @@
       "taskKeys": [
         "WW2:035"
       ]
+    },
+    {
+      "id": "J7867",
+      "title": "WW2 035 USS Texas: correct opening and shell pictures after J7842",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling J7865, 2 January 2027, Codex elected. Uphold J7842 FIX (OWB PR 2555, merged f50a40f03efabeb90561a408a020f61498bf56df). This is a bounded picture correction, not a film PASS. Read OWB jobs/reviews/J7842/REVIEW.md and WW2 035 07_Edit/J7841/HANDOFF.md (WW2 PR 929, claudecode/J7841-texas-cut, head 7c33685e). Preserve exact first-cut master 82dfe8a98f25454028eeb69b5a62a202560fd2e42b78cda4fc6fdcef4b090580 and existing source evidence.\n\n1. S001 0-5.32s: put the clear A18 Texas archive shot first and correctly labelled P21 context second, or another already-approved Texas picture if the swap fails reuse checks. Prove Texas is clear at 168px by 3s, and named by 10s, from rendered frames/captions.\n2. S008 43.14-51.70s: replace pillarboxed P01 with a clean full-bleed 16:9 crop showing the actual shell, without stretching, blur-fill or invented content. Inspect and correct every P01 use for the same clean-frame rule, retaining meaningful shell detail and credits. If the approved source cannot supply a usable crop, record the exact limitation for the reviewer instead of waiving it.\n3. Address the independent 7/10 keep-watching concern. Evaluate the specific whole-sentence cut 1:04.36-1:24.04 against the locked captions. Prefer it only if it preserves meaning, Spear/Christensen introductions, quotes, and every required subscribe beat. Record the decision and before/after timings. No new narration, words, facts, generated pictures or music. Reuse supplied audio only. If timing changes, retime captions, labels and QR; preserve the original version.\n4. Render a separately versioned candidate, run full decode, muxed-caption equivalence/timing, QR frame reads, hold/repeat checks by archive asset ID, labels, first-minute full-bleed, archive-share and final-master loudness (-16 to -13 LUFS, peak <= -1 dBTP). Include 168px opening and changed-shot still evidence. Copy the master to the film NAS with matching SHA-256 and write the receipt. Start long renders detached, never duplicate a running render. Check the already-running NAS offload and internal free space before a render; scratch belongs on MiniWork.\n\nDeliver a focused WW2 branch/PR and handoff for the dependent independent QA job. No UAT/awaits, upload, scheduling, privacy, live listing or Buffer changes. No spend. Watch target 18 Jan 20:00 and planned air 28 Jan 17:00 remain planning dates only. Do not independently score your own rebuilt cut.\n",
+      "ref": "",
+      "film": "035",
+      "stage": "edit",
+      "after": "J7842",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T09:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T09:20Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct the named picture faults, assess the pacing cut, and deliver a checked new version for independent review.",
+      "due": "2027-01-13T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes the opening ship picture and shell photographs in the USS Texas film"
     }
   ],
   "focus": [
