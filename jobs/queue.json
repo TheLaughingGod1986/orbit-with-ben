@@ -353635,21 +353635,30 @@
           "at": "2027-01-02T08:42Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T08:42Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: J7863 completed all required merges and verified main ancestry; exact-head required CI succeeded."
         }
       ],
-      "remaining_action": "Await J7862 companion publication, then verify required merges and close the narration parent",
+      "remaining_action": "Record completed acceptance and handoff",
       "kind": "chief",
       "plain": "Chief decides on the corrected U-505 narration once its review is in",
       "taskKeys": [
         "WW2:039"
       ],
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
         "at": "2027-01-02T08:42Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read independent review and exact PR diffs",
+          "Verify evidence and rule on acceptance",
+          "Merge approved records and close parent"
+        ],
+        "note": "J7863 completed all required merges and verified main ancestry; exact-head required CI succeeded."
       }
     },
     {
