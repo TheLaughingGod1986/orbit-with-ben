@@ -119,7 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7868 | mini | blocked | codex | – | 035 edit · qa · WW2 035 USS Texas: independently recheck corrected cut after J7867 |  |
 | J7874 | mini | blocked | claudecode | – | 037 edit · qa · WW2 037 M18 Hellcat: independent check and film score of the first cut |  |
 | J7877 | mini | blocked | claudecode | – | 039 edit · qa · WW2 039 U-505: independent check and film score of the first cut |  |
-| J7879 | mini | claimed | codex | 2027-01-02T13:21Z | assembly · Mini work drive (MiniWork): about 2 GB free, clear finished build files today |  |
+| J7879 | mini | blocked | codex | – | assembly · Mini work drive (MiniWork): about 2 GB free, clear finished build files today |  |
 | J7883 | mini | open | – | – | for claudecode · assembly · Publish J7840 via Claude Code after privacy review (696c826bd5) |  |
 | J7884 | mini | open (after J7878) | – | – | assembly · Mini: resolve remaining disk pressure and verify offload progress |  |
 | J7886 | mini | blocked | claudecode | – | 035 edit · qa · WW2 035: independently review J7885 repair and pacing decision |  |
