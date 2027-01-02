@@ -351920,9 +351920,9 @@
       "stage": "edit",
       "after": "J7837",
       "eta_min": 50,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-02T10:52Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
@@ -351947,6 +351947,11 @@
           "at": "2027-01-02T10:53Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independence bar. Brief says 'You did not build it', but J7837 first cut v01 (NAS 034/07_Edit/J7837-first-cut-v01, sha 4f6d26f1, ww2 PR #936) was claimed and finished by claudecode at 10:46Z (steps 1-2 and 5-8; codex did 3-4). Please reroute to Claude cloud, gemini or cursor (codex also co-built). No review work done, GBP 0."
+        },
+        {
+          "at": "2027-01-02T11:13Z",
+          "by": "codex",
+          "what": "rerouted to gemini on gemini-argon: Chief ruling 2027-01-02: independence hold upheld; Codex and Claude Code built J7837 and must not score their own parts. Delegate J7838 whole-cut QA to Gemini now; J7837 dependency is done, no external wait. Evidence: J7837 history, WW2 PR 936, HANDOFF_J7837_v05.md and MIX_RECEIPT_J7837_v01.json. Review exact final master sha256 4f6d26f1fc3ae16cbd59cdc41376cd17613874f8eab18b63a1d9f9ee624c41c6, 786.40 s, NAS studio-live/ww2/02_Video-Projects/034_TBF-Avenger-At-Midway/07_Edit/J7837-first-cut-v01/tbf_first_cut_v01.mp4. Start with captions and title only for the independent question/answer/person reading, before reading builder judgments; then verify picture, captions, QR from encoded frame, sound by tool, five score checks and both must-passes. Earlier ASSEMBLY_CHECK is preparation-only; final mix/QR receipts supersede it. No separate SFX hits required solely for a count: WW2 rules do not mandate them; assess actual clarity and timing. Do not claim hearing or motion from tools. Add film_scores row and run film_score.py; 8/10 with no zero and must-passes before awaits WW2:034, due 2027-01-16 20:00, airs 2027-01-26 17:00. Otherwise exact no-new-narration fixes. Keep existing review deadline 2027-01-09 18:00Z. No score, film PASS, merge or UAT approval granted by this routing ruling. GBP 0."
         }
       ],
       "remaining_action": "Check the cut, score it out of 10, put it on the watch page at 8 or more",
@@ -351968,7 +351973,9 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "for": "gemini",
+      "model": "gemini-argon"
     },
     {
       "id": "J7839",
