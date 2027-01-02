@@ -349988,18 +349988,28 @@
           "at": "2027-01-02T02:22Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T02:23Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Correct PR 908 evidence and return for final review",
+      "remaining_action": "Inspecting ww2 PR 908, existing NAS/iCloud banner artifacts, and J7824 review feedback",
       "kind": "thumb",
       "plain": "Checks the current banner and corrects the phone preview measurements",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T02:22Z",
+        "of": 5,
+        "at": "2027-01-02T02:23Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR 908 and artifacts",
+          "Capture fresh live channel identity",
+          "Fix phone metrics and sheets",
+          "Reconcile archive links and hashes",
+          "Push PR 908 and report"
+        ]
       }
     }
   ],
