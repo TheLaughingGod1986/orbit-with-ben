@@ -353573,10 +353573,10 @@
       "stage": "vo",
       "after": "J7858",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-02T08:42Z",
+      "eta": "2027-01-02T10:42Z",
       "created_by": "claudecode",
       "created_at": "2027-01-02T07:04Z",
       "result": "",
@@ -353630,6 +353630,11 @@
           "at": "2027-01-02T08:41Z",
           "by": "codex",
           "what": "reopened: J7860 verification satisfied and implemented in J7863: published ruling OWB 2553; WW2 930 including 916 merged at aad7e244; OWB 2548 and 2552 merged after exact-head CI run 53273186948 SUCCESS. Original acceptance stands; no new review or recording."
+        },
+        {
+          "at": "2027-01-02T08:42Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Await J7862 companion publication, then verify required merges and close the narration parent",
@@ -353637,7 +353642,15 @@
       "plain": "Chief decides on the corrected U-505 narration once its review is in",
       "taskKeys": [
         "WW2:039"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T08:42Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7860",

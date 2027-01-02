@@ -121,7 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7846 | mini | open (after J7843) | – | – | 039 picture · assembly · WW2 039 U-505: archive film and photographs for the locked script |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
-| J7859 | any | open (after J7858) | – | – | 039 vo · chief · WW2 039: Chief ruling on J7843 v03 pickup after J7858 review |  |
+| J7859 | any | claimed | codex | 2027-01-02T10:42Z | 039 vo · chief · WW2 039: Chief ruling on J7843 v03 pickup after J7858 review |  |
 | J7860 | mini | blocked | gemini | – | review · Verify condition for J7859 |  |
 | J7863 | any | open | – | – | 039 vo · chief · WW2 039: Chief release verified J7859 hold after J7860 |  |
 
