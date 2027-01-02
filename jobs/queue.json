@@ -351177,9 +351177,14 @@
           "at": "2027-01-02T04:54Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Step 2 done: audited all 116 CSV rows vs NARRATION_v06 & ARCHIVE_PROVENANCE (found M02 missing from ARCHIVE_PROVENANCE, C12/C01 missing Holland/Sept 1944 labels, A07/A08/A09 misflagged british=False & mismatched on P07/P25/P56, 19 placeholder captions incl. P28); inspected 27 of 29 used+spare full-size crops"
+        },
+        {
+          "at": "2027-01-02T04:57Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Step 3 done: all 29 used+spare full-size crops checked (5 crop fixes: A03, A05, A12, A17 borders; A14/C25 clipped helmets; A26 annotated diagram); M02 09:30-10:35, 12:25-14:35, 14:55-16:21.8 inspected directly (major catches on M_0959 staged/daylight jump door, M_1227-M_1400 gliders on tow, M_1615 past EOF & wrong shot, M_1520 anti-tank gun, M_1555/A12 near-dup)"
         }
       ],
-      "remaining_action": "Finishing full-size crop inspection and checking M02 windows against TRIAGE_M02 sheets and M02 video",
+      "remaining_action": "Finishing M02 video inspection (04:55-09:35) and checking ten spares + gap list",
       "due": "2027-01-04T18:00:00Z",
       "kind": "review",
       "model": "gemini-agy",
@@ -351190,9 +351195,9 @@
         "claudecode"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2027-01-02T04:54Z",
+        "at": "2027-01-02T04:57Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 907, script, provenance, and run allocate_j7812cc.py",
@@ -351202,7 +351207,7 @@
           "Check ten spares and gap list in ALLOCATION_J7812cc.json",
           "Write and publish independent review verdict in PR 907"
         ],
-        "note": "Step 2 done: audited all 116 CSV rows vs NARRATION_v06 & ARCHIVE_PROVENANCE (found M02 missing from ARCHIVE_PROVENANCE, "
+        "note": "Step 3 done: all 29 used+spare full-size crops checked (5 crop fixes: A03, A05, A12, A17 borders; A14/C25 clipped helmet"
       },
       "taskKeys": [
         "WW2:036"
