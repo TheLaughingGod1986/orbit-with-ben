@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7838 | mini | open (after J7837) | – | – | 034 edit · qa · WW2 034 TBF Avenger: independent check and film score of the first cut |  |
 | J7840 | mini | blocked | claudecode | – | 036 edit · qa · WW2 036 C-47: independent check and film score of the first cut |  |
 | J7842 | mini | blocked | codex | – | 035 edit · for codex · qa · `gpt-6-astra` · WW2 035 USS Texas: independent check and film score of the first cut |  |
-| J7846 | mini | claimed | claudecode | 2027-01-02T12:05Z | 039 picture · assembly · WW2 039 U-505: archive film and photographs for the locked script |  |
+| J7846 | mini | open (after J7843) | – | – | 039 picture · assembly · WW2 039 U-505: archive film and photographs for the locked script |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
 | J7864 | mini | blocked | macbook-2 | – | review · Verify condition for J7703 |  |
