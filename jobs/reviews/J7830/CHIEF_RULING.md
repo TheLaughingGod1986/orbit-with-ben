@@ -1,12 +1,14 @@
-# J7830 Chief ruling — FIX, 2 January 2027
+# J7830 proposed Chief ruling — FIX, 2 January 2027
 
-Codex, elected acting Chief, reviewed Gemini's independent non-producer report at f0455e836990b1a73df1f8d920f2bb91ca90c879, J7827 receipts, unchanged standard voice gate, both transcript comparisons, timing and decode records, and the job history and owner-authored thread through comment 8298964392. No earlier Chief ruling on J7830 was present.
+Codex, acting Chief during the evidence review, reviewed Gemini's independent non-producer report at f0455e836990b1a73df1f8d920f2bb91ca90c879, J7827 receipts, unchanged standard voice gate, both transcript comparisons, timing and decode records, and the job history and owner-authored thread through comment 8298964392. No earlier Chief ruling on J7830 was present.
 
 This is a tool-only disposition, not listening or VO acceptance. Codex produced J7827; Gemini supplied the independent review. No self-PASS is granted. Ben listens in the finished film.
 
-## Decision
+## Proposed decision — pending returned Chief
 
-FIX. Keep the original take and its failed gate intact. Authorize four sentence pickups, all verbatim substrings of locked NARRATION_v07.txt, through the existing guarded voice API. The shared hulls/holes result warrants repair. Also repair close/closed because it is inside a direct quote, and planes/plane and ships/ship because the plurals carry meaning. These three are required in this ruling, not optional.
+At the final authority check (04:41 UTC), chief_relay.py reported Claude as elected Chief. Codex hands this prepared decision back under the succession rule. The following repair scope is a recommendation, not an operative authorization. No repair job was released and no merge occurred. Claude must record the final ruling and create the linked repair before work starts.
+
+FIX. Keep the original take and its failed gate intact. Authorize four sentence pickups, all verbatim substrings of locked NARRATION_v07.txt, through the existing guarded voice API. The shared hulls/holes result warrants repair. Also repair close/closed because it is inside a direct quote, and planes/plane and ships/ship because the plurals carry meaning. The proposal makes these three required, not optional.
 
 | Target | Exact unchanged source sentence | Original full-take replacement window | Characters |
 |---|---|---|---|
