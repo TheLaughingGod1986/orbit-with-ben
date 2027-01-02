@@ -352195,9 +352195,14 @@
           "at": "2027-01-02T05:36Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T05:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Independently verify the v02 pickup, unchanged audio and raw gate findings, then return KEEP or FIX to the Chief",
+      "remaining_action": "Reading J7843 repair records",
       "kind": "review",
       "plain": "Check the repaired narration and its timing before the voice is accepted",
       "rerouted_from": {
@@ -352210,12 +352215,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-02T05:36Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read records",
+          "Verify script + hashes",
+          "Verify splice PCM + gaps + loudness",
+          "Independent transcripts + gate",
+          "Write review + park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     },
     {
       "id": "J7852",
