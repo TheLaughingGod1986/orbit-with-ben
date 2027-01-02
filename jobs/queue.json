@@ -354729,13 +354729,13 @@
       "stage": "",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-02T10:06Z",
-      "eta": "2027-01-02T10:31Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T09:47Z",
-      "result": "",
+      "result": "Board redeployed: Cloudflare Pages prod deployment 0e6fd7c1 (main, src 90e7ebfafa); live version 94eb6da9c4664b58 matches build on board.oppti.dev, studio-kanban.pages.dev, and 0e6fd7c1; /, /tracker, /ai, /api/checks, /api/checks?stamp=1, /api/data?f=board|tracker|ref|updates 200, /board 302, X-Robots-Tag noindex, nofollow; deployed checks.js (SHA-256 6ee5cf0f) routes OWB/WW2 to 2556. No test tap. #2283 has no [Ben] comment after 2027-01-02T09:45Z (only Claude move notice 8304084994), nothing to copy. GBP 0.",
       "history": [
         {
           "at": "2027-01-02T09:47Z",
@@ -354771,6 +354771,11 @@
           "at": "2027-01-02T10:13Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Confirmed #2283 has no [Ben] comments after 2027-01-02T09:45Z (only Claude move notice 8304084994); nothing to copy to #2556."
+        },
+        {
+          "at": "2027-01-02T10:13Z",
+          "by": "gemini",
+          "what": "done: Board redeployed: Cloudflare Pages prod deployment 0e6fd7c1 (main, src 90e7ebfafa); live version 94eb6da9c4664b58 matches build on board.oppti.dev, studio-kanban.pages.dev, and 0e6fd7c1; /, /tracker, /ai, /api/checks, /api/checks?stamp=1, /api/data?f=board|tracker|ref|updates 200, /board 302, X-Robots-Tag noindex, nofollow; deployed checks.js (SHA-256 6ee5cf0f) routes OWB/WW2 to 2556. No test tap. #2283 has no [Ben] comment after 2027-01-02T09:45Z (only Claude move notice 8304084994), nothing to copy. GBP 0."
         }
       ],
       "remaining_action": "Finish J7870 and post report to #2556",
@@ -354791,7 +354796,8 @@
           "Check #2283 for post-09:45Z Ben comments and copy to #2556"
         ],
         "note": "Confirmed #2283 has no [Ben] comments after 2027-01-02T09:45Z (only Claude move notice 8304084994); nothing to copy to #"
-      }
+      },
+      "done_ref": "https://0e6fd7c1.studio-kanban.pages.dev"
     },
     {
       "id": "J7871",
