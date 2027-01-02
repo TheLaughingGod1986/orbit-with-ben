@@ -352233,10 +352233,10 @@
       "stage": "edit",
       "after": "J7841",
       "eta_min": 50,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-02T08:54Z",
+      "eta": "2027-01-02T09:44Z",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
       "result": "parked for Chief: maker bar. The brief says 'You did not build it', but J7841 (the 035 first cut, ww2 PR #929, master 82dfe8a9) was done by claudecode, so claudecode cannot give this independent check and film score. Please reroute to Claude cloud, gemini, codex or cursor. Handoff with what to look at first: 07_Edit/J7841/HANDOFF.md on branch claudecode/J7841-texas-cut (P01 dark matte at 43 s, bed 18.7 LU under VO, bed 220-417 s unsampled). No work done, GBP 0.",
@@ -352275,6 +352275,11 @@
           "at": "2027-01-02T08:27Z",
           "by": "codex",
           "what": "rerouted to codex on gpt-6-astra: Chief ruling 2 Jan 2027, codex: uphold maker exclusion; claudecode built J7841 and cannot score its own cut. No independent QA or film PASS exists. Reopen J7842 for Codex as a non-builder; Claude is unavailable and Gemini supplied the crop review and bed audition, so Codex provides a fresh full-cut check. Retain dependency J7841 (done), existing deadline and original brief. Review exact master 82dfe8a98f25454028eeb69b5a62a202560fd2e42b78cda4fc6fdcef4b090580 using ww2 PR 929 / claudecode/J7841-texas-cut, 02_Video-Projects/035_USS-Texas-At-Cherbourg/07_Edit/J7841/HANDOFF.md. Independently check rendered frames, captions, labels, QR, decode, timing, holds/repeats and final-master loudness. Inspect P01 dark matte at 43s against full-bleed first-minute rule; do not waive a failure. Review music coverage and measured bed level (18.7 LU under VO), including track interval 220-417s; no invented listening or capability-only hold. Obtain an independent captions-and-title-only reading before film scoring, per scorecard README; no score/producer notes supplied to that reader. Record five film checks plus subjectSeen/subjectNamed and loudness must-passes in film_scores.json and run film_score.py. At less than 8, any zero, or failed must-pass, return named fixes needing no new narration. Only at 8 or more with no zero and every gate passing set awaits WW2:035 with original due 2027-01-18 20:00 and air 2027-01-28 17:00, then Chief review. This ruling approves routing only, not the cut, UAT, upload, schedule, new narration or spending. No external wait exists: ready for next eligible Codex run now."
+        },
+        {
+          "at": "2027-01-02T08:54Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Independent checker: verify the exact USS Texas cut, resolve picture and sound concerns, score it, and send it to Ben only if every check passes.",
