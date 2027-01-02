@@ -355474,17 +355474,22 @@
           "at": "2027-01-02T11:17Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Detached tmux J7876-render at 123/189 segments; verified C1+quote bottom band cleanly clear of cutaway and header"
+        },
+        {
+          "at": "2027-01-02T11:21Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Picture render verified (26581 frames, sha 01e4f720..., decode -xerror PASS); repeat/hold PASS (94.89% archive); finish_mix_v01 running in tmux J7876-render"
         }
       ],
-      "remaining_action": "Wait for detached tmux J7876-render to finish picture render, music mix, checks and NAS copy",
+      "remaining_action": "Finish audio mix (The Inner Sound), sfx_kit mix, QR decode on final MP4, and NAS copy",
       "due": "2027-01-17T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the U-505 film",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2027-01-02T11:17Z",
+        "at": "2027-01-02T11:21Z",
         "by": "gemini",
         "plan": [
           "Apply J7875 picture review fixes",
@@ -355494,7 +355499,7 @@
           "Run decode, label, QR, hold and repeat checks",
           "Copy master to NAS and open ww2 PR"
         ],
-        "note": "Detached tmux J7876-render at 123/189 segments; verified C1+quote bottom band cleanly clear of cutaway and header"
+        "note": "Picture render verified (26581 frames, sha 01e4f720..., decode -xerror PASS); repeat/hold PASS (94.89% archive); finish_"
       },
       "taskKeys": [
         "WW2:039"
