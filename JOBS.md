@@ -122,7 +122,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7822 | mini | open (after J7803) | – | – | 034 vo · vo · WW2 034 TBF Avenger: record the one subscribe line on its own and join it in |  |
 | J7824 | mini | blocked | gemini | – | thumb · Field Order History channel page: three banner designs that match the promise and the days |  |
 | J7825 | mini | open (after J7824) | – | – | studio · Field Order History channel page: set the chosen banner and the About text |  |
-| J7826 | mini | open | – | – | thumb · Correct J7824 banner review evidence and phone metrics |  |
+| J7826 | mini | claimed | gemini | 2027-01-02T04:22Z | thumb · Correct J7824 banner review evidence and phone metrics |  |
 
 Recently finished:
 
