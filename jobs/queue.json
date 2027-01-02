@@ -348450,17 +348450,22 @@
           "at": "2027-01-02T01:18Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J7807; stashed J7803 unsanitized elevenlabs_ledger row to unblock clean main"
+        },
+        {
+          "at": "2027-01-02T01:19Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified NARRATION_v08.txt SHA-256 against LOCK.md, live ElevenLabs balance >= reserve+budget (no overage), chaptered wrapper byte-exact (8 chapters, 11796 chars, 2077 words), dry-run passed"
         }
       ],
-      "remaining_action": "Verify NARRATION_v08.txt hash against LOCK.md, check live ElevenLabs balance, and run dry-run",
+      "remaining_action": "Record single natural VO take via vo_take.py",
       "due": "2027-01-05T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the battleship hit off Cherbourg in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-02T01:18Z",
+        "at": "2027-01-02T01:19Z",
         "by": "gemini",
         "plan": [
           "Verify lock and run dry-run",
@@ -348468,7 +348473,7 @@
           "Run second transcriber, QA, and bounded pickups",
           "Copy to NAS, open PRs, park for Chief"
         ],
-        "note": "Claimed J7807; stashed J7803 unsanitized elevenlabs_ledger row to unblock clean main"
+        "note": "Verified NARRATION_v08.txt SHA-256 against LOCK.md, live ElevenLabs balance >= reserve+budget (no overage), chaptered wr"
       },
       "taskKeys": [
         "WW2:035"
