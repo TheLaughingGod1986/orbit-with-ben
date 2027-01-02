@@ -353678,10 +353678,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-02T08:43Z",
+      "eta": "2027-01-02T10:43Z",
       "created_by": "relay",
       "created_at": "2027-01-02T07:25Z",
       "result": "",
@@ -353725,6 +353725,11 @@
           "at": "2027-01-02T08:42Z",
           "by": "codex",
           "what": "reopened: J7863 completed verified hold release; J7859 is now done and all required records merged. Administrative verification closure only."
+        },
+        {
+          "at": "2027-01-02T08:43Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Elected Chief: reopen J7859 (condition MET) and close J7860, then merge WW2 #930 (includes #916) and OWB #2548/#2552 and close J7843/J7859",
@@ -353742,7 +353747,15 @@
       "open_claim": true,
       "taskKeys": [
         "WW2:039"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T08:43Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7861",
