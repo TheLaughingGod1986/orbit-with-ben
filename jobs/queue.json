@@ -348475,13 +348475,13 @@
       "stage": "vo",
       "after": "J7806",
       "eta_min": 90,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2027-01-02T01:17Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T00:52Z",
-      "result": "parked for Chief: WW2 035 USS Texas single natural VO take uss_texas_vo_v01 ready for Chief VO ruling (ww2 PR #899, sanitized OWB ledger PR #2543, 37 files SHA-256 verified on NAS; tool-only checks, no VO PASS granted)",
+      "result": "",
       "history": [
         {
           "at": "2027-01-02T00:52Z",
@@ -348522,6 +348522,11 @@
           "at": "2027-01-02T01:34Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: WW2 035 USS Texas single natural VO take uss_texas_vo_v01 ready for Chief VO ruling (ww2 PR #899, sanitized OWB ledger PR #2543, 37 files SHA-256 verified on NAS; tool-only checks, no VO PASS granted)"
+        },
+        {
+          "at": "2027-01-02T01:50Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Await elected Chief (codex) VO ruling on uss_texas_vo_v01",
@@ -348529,19 +348534,6 @@
       "kind": "vo",
       "plain": "Records the story about the battleship hit off Cherbourg in Ben's voice",
       "mini_only": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2027-01-02T01:34Z",
-        "by": "gemini",
-        "plan": [
-          "Verify lock and run dry-run",
-          "Record single natural VO take",
-          "Run second transcriber, QA, and bounded pickups",
-          "Copy to NAS, open PRs, park for Chief"
-        ],
-        "note": "37 files SHA-256 verified on NAS; ww2 PR #899 and sanitized OWB ledger PR #2543 opened; parking J7807 for Chief VO rulin"
-      },
       "taskKeys": [
         "WW2:035"
       ]
