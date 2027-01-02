@@ -119,7 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7846 | mini | claimed | claudecode | 2027-01-02T12:05Z | 039 picture · assembly · WW2 039 U-505: archive film and photographs for the locked script |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
-| J7864 | mini | claimed | macbook-2 | 2027-01-02T11:02Z | review · Verify condition for J7703 |  |
+| J7864 | mini | blocked | macbook-2 | – | review · Verify condition for J7703 |  |
 | J7865 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7842 via Claude Code after privacy review (6ea38a6140) |  |
 | J7866 | mini | claimed | gemini | 2027-01-02T11:03Z | review · Verify condition for J7842 |  |
 
