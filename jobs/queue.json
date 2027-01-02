@@ -352059,9 +352059,14 @@
           "at": "2027-01-02T06:35Z",
           "by": "codex",
           "what": "blocked: parked for Chief: independent non-producer v02 review and disposition of raw standard gate FAIL; completed records WW2 PR #916 and spend OWB PR #2548. No duplicate recording needed."
+        },
+        {
+          "at": "2027-01-02T06:41Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T10:00:00Z"
         }
       ],
-      "remaining_action": "Independent review and Chief disposition of existing v02 pickup",
+      "remaining_action": "Await J7855 correction and independent review, then Chief acceptance and record merges",
       "due": "2027-01-05T18:00:00Z",
       "kind": "vo",
       "plain": "Reads one sentence of the U-505 film again and joins it in",
@@ -352081,6 +352086,11 @@
           "Verify and publish records"
         ],
         "note": "Recovered completed deliverable: WW2 PR 916 and OWB spend PR 2548 both open. RECORDING_v02 documents exact dual-ASR pick"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX: J7855 must deliver corrected quiet-boundary v03 and linked independent non-producer review; v02 rejected for head splice defect documented by J7851 in PR 2550. No gate waiver, VO acceptance or picture release. WW2 PR 916 still at 9438b47a; spend PR 2548 retained.",
+        "check_at": "2027-01-02T10:00:00Z"
       }
     },
     {
