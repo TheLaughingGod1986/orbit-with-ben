@@ -351928,6 +351928,11 @@
           "at": "2027-01-02T06:24Z",
           "by": "relay",
           "what": "condition verification queued: J7854"
+        },
+        {
+          "at": "2027-01-02T06:26Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-02T08:30:00Z"
         }
       ],
       "remaining_action": "Finish independent review J7851, then decide voice acceptance and the two record merges; check its outcome at 06:15 UTC",
@@ -351952,10 +351957,12 @@
         "WW2:039"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J7851 delivers its independent KEEP/FIX and evidence reference for exact WW2 PR 916 head 9438b47a; elected Chief then decides all raw gate flags, VO acceptance and both PR merges. J7851 is already claimed by claudecode; do not duplicate or delay it.",
-        "check_at": "2027-01-02T07:24:55+00:00",
-        "recheck_task": "J7854"
+        "type": "input",
+        "condition": "MET 06:27Z (J7854): J7851 done with independent FIX for exact WW2 PR 916 head 9438b47a (head unchanged, PR open); evidence OWB PR #2550 jobs/reviews/J7851/REVIEW.md. FIX = re-splice head at ~433.66 with pickup trim ~0.03, same pickup, no new TTS. Chief to rule: reopen J7843 for the re-splice, raw gate flags, VO acceptance, PRs #916/#2548/#2550.",
+        "check_at": "2027-01-02T08:30:00Z",
+        "last_recheck": "J7854",
+        "checked_at": "2027-01-02T06:26:25+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
