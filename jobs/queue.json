@@ -1,5 +1,5 @@
 {
-  "next_id": 7858,
+  "next_id": 7859,
   "jobs": [
     {
       "id": "J0886",
@@ -353117,6 +353117,36 @@
           "Commit results and finish J7857"
         ]
       }
+    },
+    {
+      "id": "J7858",
+      "title": "WW2 039: independent review of J7855 v03 pickup re-splice",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independently review the J7855 v03 corrected head splice of the WW2 039 U-505 one-sentence pickup. The producers were Claude Code (claudecode) for v03 and Codex for the pickup, so neither may review it. WW2 PR #916, head 0bd169ab, branch codex/J7843-u505-pickup. Read 02_Video-Projects/039_U-505-Boarding-Party/02_Voiceover/RECORDING_v03.md and every *_v03 record it cites. The media is in the main WW2 039 02_Voiceover folder (u505_vo_v03.wav/.mp3, u505_pickup_v02.wav), and the NAS safety copies are in J7855_final_v03.\n\nContext: the Chief ruled FIX on J7843, adopting J7851 (OWB PR #2550), because the v02 head splice cut into the onsets of both takes. v02 is superseded; do not review it as the candidate.\n\nFrom your own reads, confirm each of these:\n- the old cut at 433.650 s and the pickup trim at 0.030 s both sit in quiet, and none of the old onset is left;\n- the prefix and suffix PCM are identical to v01, and the middle equals the pickup;\n- the delta is +1.748 s, and TIMINGS_v03 (parts, closing ask 1048.008–1060.676, words monotonic) is correct;\n- both files decode clean, two transcribers give the 21 words exactly, and loudness is within 1 LU of the neighbours;\n- the local and NAS hashes match.\n\nThe raw full-file gate is FAIL with 19 flags, all outside the replaced span and in byte-identical PCM. Assess them independently and never silently waive one. lay/laid: the locked script says \"lay\", and the crop evidence depends on context. Give your own view without claiming listening.\n\nWrite KEEP/FIX in an OWB jobs/reviews/<this job>/REVIEW.md PR, and hand VO acceptance and the merge to the elected Chief. Update parent J7843 with the reference. No TTS, no credits, no picture release, no YouTube changes. Tool-only; Ben listens at the finished-film watch.\n",
+      "ref": "",
+      "film": "039",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2027-01-02T07:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T07:03Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "WW2 039: independent review of J7855 v03 pickup re-splice",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Check the corrected U-505 narration join before the Chief decides on the voice"
     }
   ],
   "focus": [

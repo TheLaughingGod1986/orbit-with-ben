@@ -126,6 +126,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7855 | mini | claimed | claudecode | 2027-01-02T08:56Z | 039 vo · assembly · WW2 039: correct pickup head splice using existing recording |  |
 | J7856 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2027-01-02 |  |
 | J7857 | mini | claimed | gemini | 2027-01-02T07:47Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J7858 | mini | open | – | – | 039 vo · for gemini · review · WW2 039: independent review of J7855 v03 pickup re-splice |  |
 
 Recently finished:
 
