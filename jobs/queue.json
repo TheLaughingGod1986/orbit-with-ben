@@ -351995,9 +351995,14 @@
           "at": "2027-01-02T06:34Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T06:34Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Re-splice existing pickup into v03 without TTS; verify quiet joins/timings, resolve lay/laid with independent review, then Chief VO acceptance and record merges.",
+      "remaining_action": "Verify locked sentence and recording tools",
       "due": "2027-01-05T18:00:00Z",
       "kind": "vo",
       "plain": "Reads one sentence of the U-505 film again and joins it in",
@@ -352011,8 +352016,11 @@
         "of": 3,
         "at": "2027-01-02T06:34Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify locked pickup and tools",
+          "Record and splice sentence",
+          "Verify and publish records"
+        ]
       }
     },
     {
