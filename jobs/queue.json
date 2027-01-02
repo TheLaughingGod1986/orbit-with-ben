@@ -348904,21 +348904,36 @@
           "at": "2027-01-02T02:46Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T02:47Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J7811; confirmed NARRATION_v06.txt SHA-256 b4d75a756d7d983ad50f677ee632eb672e6c1b1362ce9eb51646e38a05d39a77 matches LOCK.md on main"
         }
       ],
-      "remaining_action": "Record the locked script once and check it by tool",
+      "remaining_action": "Verifying LOCK.md hash, NARRATION_v06.txt, and running vo_take.py dry run",
       "due": "2027-01-06T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the D-Day transport pilots in Ben's voice",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T02:46Z",
+        "of": 6,
+        "at": "2027-01-02T02:47Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify lock & dry run",
+          "Check balance & record VO",
+          "Run Scribe & local Whisper",
+          "Check tails, decode & loudness",
+          "Repair mismatches if needed",
+          "Save records, open PR & park"
+        ],
+        "note": "Claimed J7811; confirmed NARRATION_v06.txt SHA-256 b4d75a756d7d983ad50f677ee632eb672e6c1b1362ce9eb51646e38a05d39a77 matc"
+      },
+      "taskKeys": [
+        "WW2:036"
+      ]
     },
     {
       "id": "J7812",
