@@ -350013,10 +350013,10 @@
       "stage": "vo",
       "after": "J7803",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-02T03:56Z",
+      "eta": "2027-01-02T04:26Z",
       "created_by": "claude",
       "created_at": "2027-01-02T01:09Z",
       "result": "",
@@ -350090,6 +350090,11 @@
           "at": "2027-01-02T03:55Z",
           "by": "codex",
           "what": "reopened: J7828 verified hold satisfied: 22/22 NAS hashes, base hash and retained PCM, exact v06 lock and all shifted timings verified. Tool-only VO PASS and status done merged in WW2 913; WW2 912 and OWB 2545 merged. Reopen solely for administrative completion, no new recording."
+        },
+        {
+          "at": "2027-01-02T03:56Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "J7828: finish lock/timing validation, final tool-only ruling, safe merges (WW2 PR #912, OWB PR #2545) and 034 status update",
@@ -350099,7 +350104,15 @@
       "mini_only": true,
       "taskKeys": [
         "WW2:034"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T03:56Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7823",
