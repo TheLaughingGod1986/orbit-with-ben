@@ -127,7 +127,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7844 | mini | blocked | gemini | – | 037 vo · vo · WW2 037 M18 Hellcat: narration in Ben's voice from the locked script |  |
 | J7845 | mini | open (after J7844) | – | – | 037 picture · assembly · WW2 037 M18 Hellcat: archive film and photographs for the locked script |  |
 | J7846 | mini | open (after J7843) | – | – | 039 picture · assembly · WW2 039 U-505: archive film and photographs for the locked script |  |
-| J7848 | mini | open | – | – | 039 thumbs · thumb · WW2 039 U-505: three thumbnails for the locked title |  |
+| J7848 | mini | claimed | gemini | 2027-01-02T06:29Z | 039 thumbs · thumb · WW2 039 U-505: three thumbnails for the locked title |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
 | J7851 | mini | open | – | – | 039 vo · review · WW2 039 U-505: independently check the repaired one-sentence take |  |
