@@ -351448,21 +351448,36 @@
           "at": "2027-01-02T05:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T05:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Started; J7833 review lists ~30 fixes on PR #907"
         }
       ],
-      "remaining_action": "Build the first cut with the phone code on screen",
+      "remaining_action": "Apply the J7833 picture-review fixes to the J7812 allocation",
       "due": "2027-01-10T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the C-47 film",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T05:04Z",
+        "of": 6,
+        "at": "2027-01-02T05:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Picture-review fixes",
+          "Re-run crops + allocation gates",
+          "Build timed edit list",
+          "Detached render",
+          "Checks (labels, sfx, decode, holds, QR)",
+          "NAS master + ww2 PR"
+        ],
+        "note": "Started; J7833 review lists ~30 fixes on PR #907"
+      },
+      "taskKeys": [
+        "WW2:036"
+      ]
     },
     {
       "id": "J7840",
