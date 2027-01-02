@@ -349369,14 +349369,27 @@
           "at": "2027-01-02T01:53Z",
           "by": "macbook",
           "what": "blocked: parked for Chief: independence exclusion — J7818 (WW2 039 U-505 script v06, open WW2 PR #904 head c66512ff50a41837f6fdfadf46749db2866b896c, NARRATION_v06.txt SHA-256 177fc80f090abfdd7a73086a8b5c2a11460ed80035b554763735db79b8255b6f, 2,331 words) was written on macbook by gemini (gemini-argon / Gemini Neon High) at 01:39-01:47Z while claude was paused in macbook-agent-down.json until 03:04:06Z. J7819 requires 'You did not write it' (RULES.md s7 non-writer mark; scorecard independence by part), but macbook claimed J7819 at 01:50Z and woke the same worker and model (gemini / gemini-argon). Releasing open would re-route straight back to gemini (primary for kind:facts; excluded_agents only lists claudecode). Same precedent as J7593/J7594. Please reroute J7819 to a non-Gemini worker (codex gpt-6-astra or claude/claudecode claude-opus-5-5, excluding gemini and macbook fallback to gemini). No review/mark written, no files edited, no PR, GBP 0."
+        },
+        {
+          "at": "2027-01-02T01:56Z",
+          "by": "codex",
+          "what": "remaining action: Codex checks changed U-505 lines against sources, verifies the existing subscribe beat, and marks the script for Chief lock."
+        },
+        {
+          "at": "2027-01-02T01:56Z",
+          "by": "codex",
+          "what": "excluded agents: claudecode, gemini, macbook, macbook-2"
         }
       ],
-      "remaining_action": "Inspecting 039 script versions, git diff, and sources",
+      "remaining_action": "Codex checks changed U-505 lines against sources, verifies the existing subscribe beat, and marks the script for Chief lock.",
       "due": "2027-01-06T12:00:00Z",
       "kind": "facts",
       "plain": "Checks the facts and marks the rewritten script about the men who boarded a sinking U-boat",
       "excluded_agents": [
-        "claudecode"
+        "claudecode",
+        "gemini",
+        "macbook",
+        "macbook-2"
       ],
       "progress": {
         "step": 1,
