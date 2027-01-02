@@ -350583,15 +350583,20 @@
           "at": "2027-01-02T04:08Z",
           "by": "codex",
           "what": "step 2 of 4 done: Recorded unchanged v07; 1058.98 seconds, Scribe 96.86%, -19.2 LUFS. Independent Whisper and standard gates running. Raw account-wide receipt stays private; sanitized ledger prepared in own worktree."
+        },
+        {
+          "at": "2027-01-02T04:10Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Scribe 96.86%; independent Whisper 94.73% raw. Standard gate FAIL has 15 text/date/name flags; both WAV/MP3 endpoint gates PASS, decode clean, mean -22.9dB peak -3.9dB. No failed gate waived. NAS safety copy running; handover will name unresolved shared word variants."
         }
       ],
-      "remaining_action": "Inspect dual transcripts, timing, decode and endpoint gates",
+      "remaining_action": "Save verified media receipts and hand failed text checks to independent review",
       "kind": "vo",
       "plain": "Records and checks the narration for the U-505 boarding film",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2027-01-02T04:08Z",
+        "at": "2027-01-02T04:10Z",
         "by": "codex",
         "plan": [
           "Verify lock and existing takes",
@@ -350599,7 +350604,7 @@
           "Run tool checks",
           "Commit receipts and hand over"
         ],
-        "note": "Recorded unchanged v07; 1058.98 seconds, Scribe 96.86%, -19.2 LUFS. Independent Whisper and standard gates running. Raw "
+        "note": "Scribe 96.86%; independent Whisper 94.73% raw. Standard gate FAIL has 15 text/date/name flags; both WAV/MP3 endpoint gat"
       },
       "taskKeys": [
         "WW2:039"
