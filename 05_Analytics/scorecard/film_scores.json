@@ -32,6 +32,62 @@
   ],
   "films": [
     {
+      "id": "WW2:034",
+      "cut": "v01",
+      "seconds": 786,
+      "markedAt": "2027-01-02",
+      "markedBy": "gemini (mini)",
+      "knewResult": false,
+      "measured": {
+        "storyStarts": 0.0,
+        "answerGivenAway": false,
+        "questionAsked": true,
+        "answeredAt": 626,
+        "followed": "all through",
+        "payoffs": [
+          "Two-dollar bill picked up on Midway's runway for luck, 1:39-1:47 -> still in Earnest's billfold years later, 12:42-12:50",
+          "Torpedo shut in the belly (2:19-2:23), unknown if dropped (5:51-6:03), blood-smeared bomb-bay window (8:55-9:05) and wave-off guess (10:00-10:04) -> confirmed gone over the fleet, 12:18-12:26",
+          "Four Army B-26 bombers taking off behind them to attack the same ships (2:24-2:30, 3:10-3:14) -> two wrecked B-26s blocking Midway's runway on landing, 10:02-10:16",
+          "Six Avengers led by Lt. Langdon Fieberling (0:53-0:57, 2:02-2:18) and the post-battle Midway photograph (0:49-0:53) -> Earnest stunned in the cockpit finding no formation left and Fieberling lost (10:43-11:26), closing on the 70-hole Midway photograph (12:27-12:42)"
+        ],
+        "longestPicture": 11.72,
+        "subjectSeen": 0.0,
+        "subjectNamed": 0.0,
+        "loudness": -15.4
+      },
+      "why": {
+        "opening": "Opens straight on 4 June 1942 over the Pacific at 0:00.08 with Ensign Bert Earnest, Gunner Jay Manning, and 17-year-old Radioman Harry Ferrier in a Grumman TBF Avenger; Manning dead, Harry knocked out, compass smashed, stick limp by 0:38, and the central question asked at 0:45.2-0:48.1 without giving away the trim tab, sun navigation, or one-wheel landing",
+        "question": "'How did Bert Earnest get that Avenger home?' (0:45.2-0:48.1, restated at 8:18.2-8:21.0) is corroborated by an independent zero-context blind captions-only reader (43cdcee6): partial answers only cover trim-tab climb (6:37-6:59) and sun/smoke navigation (8:24-9:17); full resolution lands at 10:16-10:26 (616-626 s, 78.3%-79.6% of 786.4 s) on the one-wheel touchdown at Midway, with explicit three-part summary complete at 10:27-10:42 (627-642 s, 79.7%-81.6%)",
+        "people": "Corroborated by blind captions-only reader (43cdcee6): Ensign Bert Earnest (0:03-12:50, 9 direct quotes) and 17-year-old Radioman Harry Ferrier (0:19-12:16, 4 direct quotes) carry the entire film from first sentence to closing billfold callback, alongside Gunner Jay Manning through his death at 3:43 and aftermath",
+        "payoff": "Four concrete planted-and-paid-off threads: $2 runway bill -> billfold years later; torpedo drop mystery -> confirmed gone; four B-26s taking off -> two wrecked on Midway runway; six Avengers / Fieberling / Midway photo -> no formation left, Fieberling lost, and the 70-hole Midway photo bookend",
+        "pictures": "Rubric 2/2: longest non-end-card static hold is S004 P18 at 11.72 s (<=12 s; END_018 paired-film end screen 13.26 s + 2.48 s fade = 15.74 s per Rule 4), 92.75% archive (715.46 s photos + 11.63 s F2 film), 0 repeats <60 s, 0 diagrams in first 60 s, 0 consecutive diagrams, 0 excluded assets, label_check.py PASS (100 labels), all 5 diagrams (D1-D5) clean with zero clipping/orphaned arrows/cable routing, early (2:53.92-3:07.92, 14.0 s) and end-card QR codes decoded from actual master frames via Apple Vision to https://www.youtube.com/@FieldOrderHistory?sub_confirmation=1. HELD off Ben's watch for a fast GBP 0 v02 caption-text fix: raw Scribe errors burned 'Burt Ernest'/'Ernest' 30 times on screen (32 in SRT) contradicting 'Bert Earnest' on photo labels and quote attributions, omitted a period in 'screen They found the Japanese fleet a' (3:04), and burned 'thin hinge strip' (6:18)",
+        "firstLook": "J7838 (gemini mini, independent of J7837 builders claudecode and codex), tbf_first_cut_v01.mp4 4f6d26f1: native 1920x1080 and 168x94 frames at 0:00.04 show full-bleed Grumman TBF-1 Avenger (P21, subjectSeen 0.0 s) clearly recognizable at phone size, with top label 'Grumman TBF-1 Avenger, March 1942' on screen from 0:00.0 (subjectNamed 0.0 s written) and 'Grumman TBF Avenger' spoken at 0:06.48-0:08.5"
+      },
+      "fixes": [
+        "Fix pilot surname/first name in prepare_captions_J7837.py before chunking (zero new narration): 'Burt' -> 'Bert' (5x) and 'Ernest'/'Ernest's' -> 'Earnest'/'Earnest's' (32x across 30 burned-in events from 0:03.30 to 12:15.56 and 32 serving SRT cues) so captions match NARRATION_v06.txt, photo labels, and quote attributions.",
+        "Add missing period after 'screen' at ~183.24 s (SRT cue 77 / burn_events[75]) so 'screen They found the Japanese fleet a' splits cleanly into 'screen.' and 'They found the Japanese fleet a'.",
+        "Fix 'thin hinge strip' -> 'thin hinged strip' at 376.78-379.46 s (SRT cue 167 / burn_events[160]) to match NARRATION_v06.txt and D4; re-render only the 38 affected cached shot parts via render_picture_J7837.py and remux with unchanged passed tbf_mix_v01.wav (6d9047d1, -15.4 LUFS / -1.4 dBTP) and corrected v02 SRT."
+      ],
+      "packaging": {
+        "title": "TBF Avenger: What It Was Like to Survive Midway",
+        "titlePlain": true,
+        "titleHook": true,
+        "thumbReads": true,
+        "thumbSameStory": true,
+        "why": {
+          "title": "48 characters, locked: names TBF Avenger plainly with a survival/inside-the-machine hook ('What It Was Like to Survive Midway') delivered in the opening 48 s",
+          "thumbnail": "Chief-picked J7805 candidate A ('HOW DID IT RETURN?', 034_J7805_A_v01.jpg, NHHC 80-G-11637; spare B 'GET HOME ALIVE') verified at 168x94 in PHONE_COMPARISON.jpg: crisp white text on solid dark top band clear of duration badge, unmistakable Midway Avenger and crew figures matching the title and opening"
+        }
+      },
+      "packFixes": [],
+      "second": {
+        "mark": 8.5,
+        "by": "gemini blind captions-only subagent 43cdcee6 (title + embedded SRT only, pre-builder-judgment)",
+        "at": "2027-01-02"
+      },
+      "note": "Independent non-builder tool + visual QA and film score by gemini (J7838, jobs/reviews/J7838/REVIEW.md) on exact studio-live cut tbf_first_cut_v01.mp4 (sha256 4f6d26f1fc3ae16cbd59cdc41376cd17613874f8eab18b63a1d9f9ee624c41c6, 85,136,101 bytes, 786.400 s, 19,660 frames, WW2 PR #936, built by claudecode + codex). Tool-only audio/motion; no listening or moving-video review claimed (chief_relay capabilities recorded empty). Tool checks PASS: decode -xerror exit 0, sfx_kit mix PASS (-15.4 LUFS / -1.4 dBTP; chapters -15.7/-15.0/-15.8/-15.2 LUFS; bed 18.1 LU under VO; unused YouTube Audio Library bed Maestro Tlakaelel), Apple Vision QR decode PASS on 4/4 early master frames (174.5-187.5 s) and 4/4 end-card master frames (772-785.2 s) to https://www.youtube.com/@FieldOrderHistory?sub_confirmation=1, label_check.py PASS (100 labels), repeat/hold PASS (max 11.72 s, 92.75% archive, 0 repeats <60 s), all 5 diagrams clean, 0 archive polish_gate fails. Rubric score 10/10 (no 0s, First Look PASS 0.0 s / 0.0 s, Loud Enough PASS -15.4 LUFS, packaging 4/4, blind captions-only reader 8.5/10). HELD off Ben's watch (jobs.py awaits not set) and parked for Chief codex for fast GBP 0 v02 caption-only repair (30 burned-in / 32 SRT 'Burt Ernest'/'Ernest' typos contradicting on-screen 'Bert Earnest', missing period in 'screen They found the Japanese fleet a' at 3:04, and 'thin hinge strip' at 6:18; re-renders only 38/100 cached shot parts, reuses unchanged tbf_mix_v01.wav)."
+    },
+    {
       "id": "WW2:033",
       "cut": "v03",
       "seconds": 957,
