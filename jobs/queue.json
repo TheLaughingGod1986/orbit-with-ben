@@ -351533,9 +351533,14 @@
           "at": "2027-01-02T06:28Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-02T06:29Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read locked NARRATION_v08, HANDOFF_J7808, ARCHIVE_PROVENANCE, ACTION_REPORT_PHOTOS, REEL_INTERVALS, TIMED_ALLOCATION (126 shots, 77 paragraphs, 37 crops); PR #921 merged at 2f68ea5e."
         }
       ],
-      "remaining_action": "Reading locked script, allocation, provenance, and locating PR #921",
+      "remaining_action": "Verifying rights rows, script-to-shot match, and anchors across all 126 shots",
       "due": "2027-01-08T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -351545,9 +351550,9 @@
         "claudecode"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-02T06:28Z",
+        "at": "2027-01-02T06:29Z",
         "by": "gemini",
         "plan": [
           "Read script, allocation, and provenance",
@@ -351555,7 +351560,8 @@
           "Inspect every crop at full size",
           "Verify chosen film sections against actual films",
           "Write KEEP/FIX review in ww2 PR and finish"
-        ]
+        ],
+        "note": "Read locked NARRATION_v08, HANDOFF_J7808, ARCHIVE_PROVENANCE, ACTION_REPORT_PHOTOS, REEL_INTERVALS, TIMED_ALLOCATION (12"
       },
       "taskKeys": [
         "WW2:035"
