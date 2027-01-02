@@ -349919,21 +349919,35 @@
           "at": "2027-01-02T03:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T03:15Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7822 after J7803 merged to ww2 main (b0450eb9); verified NARRATION_v06.txt SHA-256 c6e12a40"
         }
       ],
-      "remaining_action": "Record one sentence and join it at the marked place",
+      "remaining_action": "Inspect base VO splice gap and run vo_take.py dry-run",
       "due": "2027-01-04T18:00:00Z",
       "kind": "vo",
       "plain": "Records one extra sentence for the Midway torpedo plane film",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T03:14Z",
+        "of": 5,
+        "at": "2027-01-02T03:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect base VO & dry-run subscribe take",
+          "Record subscribe line via vo_take.py",
+          "Splice into base VO in silence & shift timings",
+          "Run decode, loudness, boundary & dual-ASR checks",
+          "Copy to NAS, open ww2 PR & park for Chief"
+        ],
+        "note": "Claimed J7822 after J7803 merged to ww2 main (b0450eb9); verified NARRATION_v06.txt SHA-256 c6e12a40"
+      },
+      "taskKeys": [
+        "WW2:034"
+      ]
     },
     {
       "id": "J7823",
