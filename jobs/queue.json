@@ -345217,10 +345217,10 @@
       "stage": "edit",
       "after": "J7702",
       "eta_min": 40,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2027-01-02T01:01Z",
+      "eta": "2027-01-02T01:41Z",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
       "result": "",
@@ -345229,6 +345229,11 @@
           "at": "2027-01-01T19:54Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2027-01-02T01:01Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Check the two repaired drawings in v03, carry the score over and set the watch card",
@@ -345236,7 +345241,15 @@
       "for": "gemini",
       "kind": "qa",
       "plain": "Checks the repaired P-40 film and sends it to Ben to watch",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T01:01Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7768",
