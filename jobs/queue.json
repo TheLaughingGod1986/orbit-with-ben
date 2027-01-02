@@ -355916,18 +355916,23 @@
           "at": "2027-01-02T12:08Z",
           "by": "codex",
           "what": "step 1 of 4 done: Inventory complete for scratch; retained prior whole-drive top30 list. Previous checkpoint recovered 92351 MiB by removing 216 clean pushed finished worktrees. PID14174 already stopped once; no second signal. Existing J7879-nas remains running; first copy failed hash equality and retained source."
+        },
+        {
+          "at": "2027-01-02T12:10Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Today verified Fw190 master local and NAS SHA256 73e2e12a...3222; J7637 done and lsof clean. Removed only 271 rebuildable segment/label renders (235162243 bytes); masters/stems/evidence retained. Archive downloads retained without fresh NAS equality proof. PR2560 updated cdc8b1bfe2; 35 mini_repair tests and relay reporting test pass."
         }
       ],
-      "remaining_action": "Reconcile existing warning PRs and verify remaining disk-copy state",
+      "remaining_action": "Finish tested warning PR and record protected items plus running copy",
       "due": "2027-01-02T15:00:00Z",
       "kind": "assembly",
       "plain": "Clears the Mac mini's work drive, where the films are built",
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2027-01-02T12:08Z",
+        "at": "2027-01-02T12:10Z",
         "by": "codex",
         "plan": [
           "Map disk use and job ownership",
@@ -355935,7 +355940,7 @@
           "Add and test drive warning",
           "Record results and hand over"
         ],
-        "note": "Inventory complete for scratch; retained prior whole-drive top30 list. Previous checkpoint recovered 92351 MiB by removi"
+        "note": "Today verified Fw190 master local and NAS SHA256 73e2e12a...3222; J7637 done and lsof clean. Removed only 271 rebuildabl"
       }
     },
     {
