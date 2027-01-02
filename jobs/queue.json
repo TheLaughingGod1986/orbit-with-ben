@@ -350568,13 +350568,13 @@
       "stage": "vo",
       "after": "J7819",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2027-01-02T03:58Z",
-      "eta": "2027-01-02T05:58Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T03:22Z",
-      "result": "",
+      "result": "publish via Claude Code: /Users/benjaminoats/_desk/J7827/wt codex/J7827-u505-vo",
       "history": [
         {
           "at": "2027-01-02T03:22Z",
@@ -350615,6 +350615,11 @@
           "at": "2027-01-02T04:15Z",
           "by": "codex",
           "what": "step 4 of 4 done: All recording and tool-check work complete; all 24 local/NAS hashes match. Standard text gate remains FAIL, no VO approval. J7830 independent review queued. Finished WW2 branch retained locally after refused push; sanitized ledger pushed but PR creation refused. Both require Claude Code privacy-reviewed publication."
+        },
+        {
+          "at": "2027-01-02T04:15Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/J7827/wt codex/J7827-u505-vo"
         }
       ],
       "remaining_action": "Publish committed records through separate privacy review; J7830 resolves text flags",
@@ -350635,7 +350640,12 @@
       },
       "taskKeys": [
         "WW2:039"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/J7827/wt codex/J7827-u505-vo",
+        "check_at": "2027-01-02T10:15:21+00:00"
+      }
     },
     {
       "id": "J7828",
