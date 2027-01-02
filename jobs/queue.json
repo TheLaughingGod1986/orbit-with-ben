@@ -1,5 +1,5 @@
 {
-  "next_id": 7868,
+  "next_id": 7869,
   "jobs": [
     {
       "id": "J0886",
@@ -354527,6 +354527,36 @@
       "due": "2027-01-13T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the opening ship picture and shell photographs in the USS Texas film"
+    },
+    {
+      "id": "J7868",
+      "title": "WW2 035 USS Texas: independently recheck corrected cut after J7867",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up to elected-Chief J7865 ruling, dependent on J7867. Independently review the rebuilt WW2:035 USS Texas cut. Read original J7842 FIX and J7867 handoff; verify the exact new master hash and differences. A worker who built the corrected picture/cut may not review its own changes: use an eligible non-builder from the QA chain, and record who produced versus checked each changed part.\n\nVerify rendered opening at 168px (Texas clearly visible by 3s, name by 10s), S008 and all corrected P01 cards full-bleed without distortion, meaningful shell detail, and no regression in credits/labels, first-minute picture, holds/repeats, archive share, captions, QR, full decode or final-master loudness. Recheck exact changed-master timing and the NAS checksum receipt. If pacing changed, verify complete sentence cuts, meaning, required subscribe beats and retimed captions/labels/QR. Get a fresh independent captions/title-only reading without producer notes or marks; retain the earlier 7/10 concern and explicitly say whether the correction addresses it. Record five checks, both must-passes and the lower opinion in the score ledger; run film_score.py. Never claim to hear audio or see motion from stills/measurements. Complete tool-only checks without a listener hold.\n\nAt a failed gate, score below 8 or a zero, return precise fixes without new narration. Only when all gates pass and film score >=8 with no zero may the Chief approve a Ben watch using WW2:035, due 2027-01-18 20:00, planned air 2027-01-28 17:00. Independent review and the existing Chief decision process still apply; this job grants no advance PASS. No spend, new narration, upload, scheduling, privacy, listing or Buffer changes. Deliver review evidence and an actionable recommendation.\n",
+      "ref": "",
+      "film": "035",
+      "stage": "edit",
+      "after": "J7867",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T09:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T09:21Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently verify the corrected picture and pacing, rescore the cut, and return a clear review decision.",
+      "due": "2027-01-18T20:00:00Z",
+      "kind": "qa",
+      "plain": "Checks the repaired USS Texas film before it reaches your watch list"
     }
   ],
   "focus": [
