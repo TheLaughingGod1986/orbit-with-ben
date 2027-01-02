@@ -351892,20 +351892,33 @@
           "at": "2027-01-02T05:19Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T05:19Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Design three candidates and recommend one",
+      "remaining_action": "Inspecting 037 sources, archive provenance, and WW2 thumbnail conventions",
       "due": "2027-01-12T18:00:00Z",
       "kind": "thumb",
       "plain": "Designs three thumbnails for the M18 Hellcat film, one with the crew in colour",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-02T05:19Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect 037 sources and WW2 thumbnail conventions",
+          "Fetch and verify SC 195544 and M18 archive photos",
+          "Build A (colour-only), B (B&W spare), and C (wordless M18)",
+          "Prove exact greyscale luminance match and 168px feed readability",
+          "Commit in worktree, open ww2 PR, and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:037"
+      ]
     },
     {
       "id": "J7848",
