@@ -350564,13 +350564,18 @@
           "at": "2027-01-02T03:51Z",
           "by": "codex",
           "what": "step 0 of 3 done: All 22 NAS file hashes match; exact v06 script hash, dual-ASR insert and all 2005 shifted word timings independently verified. PCM and decode checks running."
+        },
+        {
+          "at": "2027-01-02T03:51Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: 22/22 NAS hashes PASS; base hash and both retained PCM ranges byte-identical; v06 and shifted timings PASS; WAV, MP3 and join window decode cleanly."
         }
       ],
-      "remaining_action": "Finish retained-audio comparison and fresh decode checks",
+      "remaining_action": "Record the tool-only ruling and merge the verified narration records",
       "kind": "chief",
       "plain": "Checks the saved Avenger narration and completes its review",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2027-01-02T03:51Z",
         "by": "codex",
@@ -350579,7 +350584,7 @@
           "Review evidence and merge records",
           "Record ruling and close jobs"
         ],
-        "note": "All 22 NAS file hashes match; exact v06 script hash, dual-ASR insert and all 2005 shifted word timings independently ver"
+        "note": "22/22 NAS hashes PASS; base hash and both retained PCM ranges byte-identical; v06 and shifted timings PASS; WAV, MP3 and"
       },
       "taskKeys": [
         "WW2:034"
