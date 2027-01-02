@@ -352931,13 +352931,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-02T06:56Z",
-      "eta": "2027-01-02T08:56Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T06:40Z",
-      "result": "",
+      "result": "v03 corrected head splice from the existing pickup (no TTS/credits): old cut 433.650 s, pickup 0.030-8.880 s, delta +1.748 s, runtime 1060.728 s. PCM prefix/suffix identical, head step 1 LSB, decode clean, Scribe+Whisper 21/21, LUFS within 0.4 LU, raw gate FAIL 19 flags kept (none in span), lay/laid context-dependent vs script lay. NAS J7855_final_v03 SHA-verified. Records in WW2 PR 916 @ 0bd169ab (RECORDING_v03.md). Independent review J7858 (for gemini) queued; Chief ruling J7859 after it; J7843 stays parked for Chief. Tool-only, no listening claimed; no acceptance/merge.",
       "history": [
         {
           "at": "2027-01-02T06:40Z",
@@ -352968,6 +352968,11 @@
           "at": "2027-01-02T07:04Z",
           "by": "claudecode",
           "what": "step 6 of 6 done: PR 916 head 0bd169ab; NAS J7855_final_v03 verified; review J7858 (gemini); Chief J7859 after it"
+        },
+        {
+          "at": "2027-01-02T07:04Z",
+          "by": "claudecode",
+          "what": "done: v03 corrected head splice from the existing pickup (no TTS/credits): old cut 433.650 s, pickup 0.030-8.880 s, delta +1.748 s, runtime 1060.728 s. PCM prefix/suffix identical, head step 1 LSB, decode clean, Scribe+Whisper 21/21, LUFS within 0.4 LU, raw gate FAIL 19 flags kept (none in span), lay/laid context-dependent vs script lay. NAS J7855_final_v03 SHA-verified. Records in WW2 PR 916 @ 0bd169ab (RECORDING_v03.md). Independent review J7858 (for gemini) queued; Chief ruling J7859 after it; J7843 stays parked for Chief. Tool-only, no listening claimed; no acceptance/merge."
         }
       ],
       "remaining_action": "Finished; review J7858 and Chief ruling J7859 queued",
@@ -352990,7 +352995,8 @@
       },
       "taskKeys": [
         "WW2:039"
-      ]
+      ],
+      "done_ref": "ww2 PR 916 @ 0bd169ab"
     },
     {
       "id": "J7856",
