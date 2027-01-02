@@ -350120,19 +350120,28 @@
           "at": "2027-01-02T02:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T02:51Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Set the banner the Chief picked and the new About text",
+      "remaining_action": "Read the live Field Order History channel page in Studio",
       "due": "2027-01-25T18:00:00Z",
       "kind": "studio",
       "plain": "Puts the new banner and description on the channel page",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-02T02:51Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read live channel page",
+          "Upload Chief-picked banner",
+          "Replace About first paragraph",
+          "Read back and record in Channel-Kit"
+        ]
       }
     },
     {
