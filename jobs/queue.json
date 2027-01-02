@@ -355645,28 +355645,29 @@
           "at": "2027-01-02T11:19Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T11:19Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Steps 3-4 (NAS-checked leftovers and archive downloads) and finishing the step 5 NAS copy",
+      "remaining_action": "Inspect MiniWork and identify finished files safe to reclaim",
       "due": "2027-01-02T15:00:00Z",
       "kind": "assembly",
       "plain": "Clears the Mac mini's work drive, where the films are built",
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 4,
-        "of": 6,
-        "at": "2027-01-02T10:38Z",
-        "by": "claudecode",
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T11:19Z",
+        "by": "codex",
         "plan": [
-          "List 30 largest folders",
-          "Remove finished worktrees",
-          "Clear finished build leftovers",
-          "Free NAS-copied archive media",
-          "Check nas_offload PID 14174",
-          "mini_repair warning PR + post"
-        ],
-        "note": "MiniWork 1,747 -> 94,098 MB free. 216 worktrees removed; PID 14174 TERMed once (stuck re-hashing j7443). Step 5 is runni"
+          "Inventory and verify safe candidates",
+          "Reclaim verified files",
+          "Add warning and report"
+        ]
       }
     },
     {
