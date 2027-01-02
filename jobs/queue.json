@@ -351937,16 +351937,21 @@
           "at": "2027-01-02T05:25Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Verified colour donor exact 1280x588 alignment (0,0 shift across all 5 crew/hull patches, edge r=0.978) and exact 0.0000 MAE pre-JPEG luminance projection"
+        },
+        {
+          "at": "2027-01-02T05:27Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Visually verified full-res A/B/C, 168x94 previews beside 5 top results, and luminance proof (pre-JPEG 0.0000 MAE / 0 max diff; post-JPEG 103.89 dB PSNR, r=1.000000)"
         }
       ],
-      "remaining_action": "Building final A/B/C deliverables, luminance proof sheet, and 168px review sheet via build_j7847.py",
+      "remaining_action": "Writing CANDIDATES_J7847.md, running pr_checks.py, opening ww2 PR, and posting report",
       "due": "2027-01-12T18:00:00Z",
       "kind": "thumb",
       "plain": "Designs three thumbnails for the M18 Hellcat film, one with the crew in colour",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2027-01-02T05:25Z",
+        "at": "2027-01-02T05:27Z",
         "by": "gemini",
         "plan": [
           "Inspect 037 sources and WW2 thumbnail conventions",
@@ -351955,7 +351960,7 @@
           "Prove exact greyscale luminance match and 168px feed readability",
           "Commit in worktree, open ww2 PR, and report"
         ],
-        "note": "Verified colour donor exact 1280x588 alignment (0,0 shift across all 5 crew/hull patches, edge r=0.978) and exact 0.0000"
+        "note": "Visually verified full-res A/B/C, 168x94 previews beside 5 top results, and luminance proof (pre-JPEG 0.0000 MAE / 0 max"
       },
       "taskKeys": [
         "WW2:037"
