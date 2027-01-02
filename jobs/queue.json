@@ -347675,9 +347675,14 @@
           "at": "2027-01-02T00:08Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed; independent of writer (J7796 = Gemini/macbook-2)"
+        },
+        {
+          "at": "2027-01-02T00:09Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Input BLIND_READ_INPUT_v04 sha256 e171fde7...d10e = title + NARRATION_v04 (d3bac909...6f51) byte-identical body; fresh isolated subagent launched on one prompt file"
         }
       ],
-      "remaining_action": "Set up the v04 reader input in a clean worktree",
+      "remaining_action": "Fresh blind reader running; checking rewritten passages",
       "due": "2027-01-05T12:00:00Z",
       "kind": "review",
       "plain": "Checks the revised U-505 passages and gets an independent reader opinion",
@@ -347690,9 +347695,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-02T00:08Z",
+        "at": "2027-01-02T00:09Z",
         "by": "claudecode",
         "plan": [
           "Set up v04 input and hash",
@@ -347701,7 +347706,7 @@
           "Write review and open PR",
           "Finish job"
         ],
-        "note": "Claimed; independent of writer (J7796 = Gemini/macbook-2)"
+        "note": "Input BLIND_READ_INPUT_v04 sha256 e171fde7...d10e = title + NARRATION_v04 (d3bac909...6f51) byte-identical body; fresh i"
       },
       "excluded_agents": [
         "gemini",
