@@ -348236,21 +348236,36 @@
           "at": "2027-01-02T01:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Started detached harvest (nohup), log ~/_desk/logs/J7804-harvest.log, done file ~/_desk/logs/J7804-harvest.done, out NAS 034/03_Picture/J7804_v01"
         }
       ],
-      "remaining_action": "Find honest pictures for every line, moving film first",
+      "remaining_action": "Downloading 52 audited photos and 7 Navy film reels to the film's NAS folder (running in background)",
       "due": "2027-01-05T18:00:00Z",
       "kind": "assembly",
       "plain": "Gathers the archive pictures and film for the story about the Midway torpedo plane",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T01:09Z",
+        "of": 6,
+        "at": "2027-01-02T01:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Download audited photos and Navy film",
+          "Search more TBF and carrier-attack film",
+          "Map each script paragraph to pictures",
+          "Eyes-on check, crops and contact sheets",
+          "Save to NAS with hashes",
+          "WW2 PR and queue picture review"
+        ],
+        "note": "Started detached harvest (nohup), log ~/_desk/logs/J7804-harvest.log, done file ~/_desk/logs/J7804-harvest.done, out NAS"
+      },
+      "taskKeys": [
+        "WW2:034"
+      ]
     },
     {
       "id": "J7805",
