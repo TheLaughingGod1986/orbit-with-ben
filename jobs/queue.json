@@ -348440,21 +348440,34 @@
           "at": "2027-01-02T01:17Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:18Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J7807; stashed J7803 unsanitized elevenlabs_ledger row to unblock clean main"
         }
       ],
-      "remaining_action": "Record the locked script once and check it by tool",
+      "remaining_action": "Verify NARRATION_v08.txt hash against LOCK.md, check live ElevenLabs balance, and run dry-run",
       "due": "2027-01-05T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the battleship hit off Cherbourg in Ben's voice",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T01:17Z",
+        "of": 4,
+        "at": "2027-01-02T01:18Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify lock and run dry-run",
+          "Record single natural VO take",
+          "Run second transcriber, QA, and bounded pickups",
+          "Copy to NAS, open PRs, park for Chief"
+        ],
+        "note": "Claimed J7807; stashed J7803 unsanitized elevenlabs_ledger row to unblock clean main"
+      },
+      "taskKeys": [
+        "WW2:035"
+      ]
     },
     {
       "id": "J7808",
