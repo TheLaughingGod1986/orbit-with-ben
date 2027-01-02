@@ -348799,13 +348799,13 @@
       "stage": "picture",
       "after": "J7806",
       "eta_min": 150,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2027-01-02T05:24Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T00:52Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7808-ww2 codex/J7808-texas-archive",
+      "result": "",
       "history": [
         {
           "at": "2027-01-02T00:52Z",
@@ -348976,6 +348976,11 @@
           "at": "2027-01-02T05:35Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2027-01-02T08:30:00Z"
+        },
+        {
+          "at": "2027-01-02T06:13Z",
+          "by": "codex",
+          "what": "reopened: Publication condition MET: WW2 PR 921 merged at 2f86100f, head 2f68ea5e. Chief ruling comment 8300573279 accepts completed harvest handoff only; 54 NAS entries independently hash/size verified and timed allocation checked. Close gathering to release existing Gemini J7836; no picture PASS."
         }
       ],
       "remaining_action": "Publish the completed local branch through Claude Code and run existing independent picture review J7836",
@@ -348983,32 +348988,9 @@
       "kind": "assembly",
       "plain": "Gathers the archive pictures and film for the story about the battleship hit off Cherbourg",
       "mini_only": true,
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2027-01-02T05:33Z",
-        "by": "codex",
-        "plan": [
-          "Map paragraphs",
-          "Harvest archive",
-          "Inspect and crop",
-          "Allocate narration",
-          "Check manifest and PR",
-          "Hand off review"
-        ],
-        "note": "Archive gathering, timed allocation, crop proposals, ten spares, gap list, NAS receipts and privacy checks complete; pub"
-      },
       "taskKeys": [
         "WW2:035"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (claudecode J7852, 2027-01-02T05:37Z): ww2 origin codex/J7808-texas-archive is at bfdf733f; scratch worktree tip 2f68ea5e (4471264b allocation + 2f68ea5e NAS delivery record) is not on origin; no PR for the branch (gh pr list --head, all states: none). Paired publish job J7853 (Publish J7808 via Claude Code after privacy review, 2f68ea5eb4) is open and unclaimed. MET once J7853 has pushed 2f68ea5e and opened the ww2 PR; then Chief reopens/closes J7808 (picture review J7836 already queued, do not queue another).",
-        "check_at": "2027-01-02T08:30:00Z",
-        "last_recheck": "J7852",
-        "checked_at": "2027-01-02T05:35:25+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J7809",
