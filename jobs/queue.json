@@ -350045,9 +350045,14 @@
           "at": "2027-01-02T03:41Z",
           "by": "codex",
           "what": "condition recorded; next verification 2027-01-02T05:00:00Z"
+        },
+        {
+          "at": "2027-01-02T03:42Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T05:00:00Z"
         }
       ],
-      "remaining_action": "Complete J7828 saved-media verification and record final tool-only VO ruling",
+      "remaining_action": "J7828: finish lock/timing validation, final ruling and safe record merges; media rehash already verified",
       "due": "2027-01-04T18:00:00Z",
       "kind": "vo",
       "plain": "Records one extra sentence for the Midway torpedo plane film",
@@ -350071,7 +350076,7 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief review: documentary splice checks accepted; final VO acceptance and PR merges require J7828 independent saved-media verification. NAS read probe stalled; no independent hash claim. No rerecording.",
+        "condition": "Chief review update: independent NAS probe completed successfully: all 22 manifest hashes and sizes match; retained PCM before 173.595s and after 173.605s (+10.380s) is byte-identical; duration 783.92s. Documentary dual-ASR, silence gaps and levels support acceptance. J7828 completes exact lock/timing validation, final tool-only ruling, safe merges and stage update. Earlier NAS-stall note superseded.",
         "check_at": "2027-01-02T05:00:00Z"
       }
     },
