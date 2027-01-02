@@ -348909,17 +348909,22 @@
           "at": "2027-01-02T02:47Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J7811; confirmed NARRATION_v06.txt SHA-256 b4d75a756d7d983ad50f677ee632eb672e6c1b1362ce9eb51646e38a05d39a77 matches LOCK.md on main"
+        },
+        {
+          "at": "2027-01-02T02:48Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Dry run PASS: NARRATION_v06.txt (sha b4d75a75, 1,981 words, 11,033 submitted chars across 8 chapters) verified byte-for-byte; expected ~5,340 credits; live balance & no-overage confirmed"
         }
       ],
-      "remaining_action": "Verifying LOCK.md hash, NARRATION_v06.txt, and running vo_take.py dry run",
+      "remaining_action": "Recording full 8-chapter take with vo_take.py (natural preset, 10,000-credit reserve)",
       "due": "2027-01-06T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the D-Day transport pilots in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2027-01-02T02:47Z",
+        "at": "2027-01-02T02:48Z",
         "by": "gemini",
         "plan": [
           "Verify lock & dry run",
@@ -348929,7 +348934,7 @@
           "Repair mismatches if needed",
           "Save records, open PR & park"
         ],
-        "note": "Claimed J7811; confirmed NARRATION_v06.txt SHA-256 b4d75a756d7d983ad50f677ee632eb672e6c1b1362ce9eb51646e38a05d39a77 matc"
+        "note": "Dry run PASS: NARRATION_v06.txt (sha b4d75a75, 1,981 words, 11,033 submitted chars across 8 chapters) verified byte-for-"
       },
       "taskKeys": [
         "WW2:036"
