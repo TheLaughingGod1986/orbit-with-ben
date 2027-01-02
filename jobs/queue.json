@@ -355228,9 +355228,14 @@
           "at": "2027-01-02T10:48Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:48Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J7875; locating gatherer PR and 039 U-505 assets"
         }
       ],
-      "remaining_action": "Check every picture against its line; KEEP or exact fixes",
+      "remaining_action": "Inspecting gatherer ww2 PR, locked script, and gathered assets",
       "due": "2027-01-08T18:00:00Z",
       "kind": "review",
       "plain": "Checks the gathered U-505 pictures against each line of the script",
@@ -355248,12 +355253,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-02T10:48Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect gatherer PR and locked script",
+          "Check allocation, dates, labels and rights",
+          "Inspect every crop at full size",
+          "Check film sections M03/M04 and clips",
+          "Write review in gatherer PR and report"
+        ],
+        "note": "Claimed J7875; locating gatherer PR and 039 U-505 assets"
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     },
     {
       "id": "J7876",
