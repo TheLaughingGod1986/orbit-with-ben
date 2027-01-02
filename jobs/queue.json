@@ -351713,13 +351713,13 @@
       "stage": "edit",
       "after": "J7835",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2027-01-02T09:09Z",
-      "eta": "2027-01-02T11:09Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
-      "result": "",
+      "result": "Waiting for: A suitable unused unfamiliar YouTube Audio Library bed is present in the authorized local library with provenance. Blue Pearl and Sleeping Prophet are already used by J7839 and J7841; Melancholy Lake rejected. Disk must recover headroom: mini_repair completed without recovery, active checksum offload retained, about 259 MiB free after clearing disposable scratch npm cache.",
       "history": [
         {
           "at": "2027-01-02T04:48Z",
@@ -351860,6 +351860,16 @@
           "at": "2027-01-02T09:12Z",
           "by": "codex",
           "what": "step 4 of 8 done: Latest v04 handoff retained; v03 workprint render exited 0. Newly supplied Blue Pearl and Sleeping Prophet already used by C-47 and Texas; Melancholy Lake rejected. mini_repair recovered no space; confirmed disposable npm scratch cache cleared, but only 259 MiB free and checksum offload already active."
+        },
+        {
+          "at": "2027-01-02T09:12Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: A suitable unused unfamiliar YouTube Audio Library bed is present in the authorized local library with provenance. Blue Pearl and Sleeping Prophet are already used by J7839 and J7841; Melancholy Lake rejected. Disk must recover headroom: mini_repair completed without recovery, active checksum offload retained, about 259 MiB free after clearing disposable scratch npm cache."
+        },
+        {
+          "at": "2027-01-02T09:12Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T15:15:00Z"
         }
       ],
       "remaining_action": "Supply an unused local bed and recover disk space, then finish the Avenger mix and master",
@@ -351886,7 +351896,12 @@
       },
       "taskKeys": [
         "WW2:034"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "A suitable unused unfamiliar YouTube Audio Library bed is present in the authorized local library with provenance. Blue Pearl and Sleeping Prophet are already used by J7839 and J7841; Melancholy Lake rejected. Disk must recover headroom: mini_repair completed without recovery, active checksum offload retained, about 259 MiB free after clearing disposable scratch npm cache.",
+        "check_at": "2027-01-02T15:15:00Z"
+      }
     },
     {
       "id": "J7838",
