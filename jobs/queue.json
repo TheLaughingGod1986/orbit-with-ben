@@ -350563,15 +350563,20 @@
           "at": "2027-01-02T04:00Z",
           "by": "codex",
           "what": "step 1 of 4 done: Hash and 2341 words verified; no existing take in local or NAS film folder. Dry run 13664 submitted chars, live prepaid balance sufficient; no active reservation found. Disk offload already running, no second copy started."
+        },
+        {
+          "at": "2027-01-02T04:05Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: First two of four unchanged-text API sections recorded. Initial 13664-character request rejected by provider limit; NAS retry stopped before generation because NFS flock unsupported. Local guarded recording is active in tmux J7827-voice-local; independent checks wait in J7827-check. No second active recorder."
         }
       ],
-      "remaining_action": "Record exact v07 with approved voice under the shared pool lock",
+      "remaining_action": "Finish recording, then verify both transcriptions and audio measurements",
       "kind": "vo",
       "plain": "Records and checks the narration for the U-505 boarding film",
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2027-01-02T04:00Z",
+        "at": "2027-01-02T04:05Z",
         "by": "codex",
         "plan": [
           "Verify lock and existing takes",
@@ -350579,7 +350584,7 @@
           "Run tool checks",
           "Commit receipts and hand over"
         ],
-        "note": "Hash and 2341 words verified; no existing take in local or NAS film folder. Dry run 13664 submitted chars, live prepaid "
+        "note": "First two of four unchanged-text API sections recorded. Initial 13664-character request rejected by provider limit; NAS "
       },
       "taskKeys": [
         "WW2:039"
