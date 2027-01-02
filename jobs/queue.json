@@ -352676,13 +352676,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2027-01-02T06:25Z",
-      "eta": "2027-01-02T08:25Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-02T06:24Z",
-      "result": "",
+      "result": "parked for Chief: condition MET - J7851 delivered independent FIX (tool-only) for WW2 PR 916 head 9438b47a, evidence OWB PR #2550 jobs/reviews/J7851/REVIEW.md; recorded on J7843 hold (last_recheck J7854). Chief run: python3 scripts/jobs.py reopen J7843 --agent <chief> --reason 'J7851 FIX: re-splice head ~433.66, pickup trim ~0.03, same pickup, no new TTS' --git, then rule gate flags, VO acceptance, PRs #916/#2548/#2550",
       "history": [
         {
           "at": "2027-01-02T06:24Z",
@@ -352698,6 +352698,11 @@
           "at": "2027-01-02T06:25Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T06:26Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: condition MET - J7851 delivered independent FIX (tool-only) for WW2 PR 916 head 9438b47a, evidence OWB PR #2550 jobs/reviews/J7851/REVIEW.md; recorded on J7843 hold (last_recheck J7854). Chief run: python3 scripts/jobs.py reopen J7843 --agent <chief> --reason 'J7851 FIX: re-splice head ~433.66, pickup trim ~0.03, same pickup, no new TTS' --git, then rule gate flags, VO acceptance, PRs #916/#2548/#2550"
         }
       ],
       "remaining_action": "Verify readiness: Finish independent review J7851, then decide voice acceptance and the two record merges; check its outcome at 06:15 UTC",
