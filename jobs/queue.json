@@ -352963,15 +352963,20 @@
           "at": "2027-01-02T06:59Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: v03 verified: prefix identical to 433.650, suffix identical from v01 440.752 = v03 442.500, middle = pickup sample-exact; head splice step 1 LSB, head gap 1.05 s, tail gap 1.21 s; decode clean; Whisper crop hears all 21 words; LUFS -18.9 / -19.1 / -19.5"
+        },
+        {
+          "at": "2027-01-02T07:04Z",
+          "by": "claudecode",
+          "what": "step 6 of 6 done: PR 916 head 0bd169ab; NAS J7855_final_v03 verified; review J7858 (gemini); Chief J7859 after it"
         }
       ],
-      "remaining_action": "NAS copy (tmux J7855-nas) and full voice gate (tmux J7855-gate2) running; then PR 916 records",
+      "remaining_action": "Finished; review J7858 and Chief ruling J7859 queued",
       "kind": "assembly",
       "plain": "Fixes the narration join without recording again",
       "progress": {
-        "step": 3,
+        "step": 6,
         "of": 6,
-        "at": "2027-01-02T06:59Z",
+        "at": "2027-01-02T07:04Z",
         "by": "claudecode",
         "plan": [
           "Measure quiet cut points",
@@ -352981,7 +352986,7 @@
           "Update WW2 PR 916 records",
           "Queue independent review, return J7843"
         ],
-        "note": "v03 verified: prefix identical to 433.650, suffix identical from v01 440.752 = v03 442.500, middle = pickup sample-exact"
+        "note": "PR 916 head 0bd169ab; NAS J7855_final_v03 verified; review J7858 (gemini); Chief J7859 after it"
       },
       "taskKeys": [
         "WW2:039"
