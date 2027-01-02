@@ -351629,27 +351629,32 @@
           "at": "2027-01-02T05:48Z",
           "by": "claudecode",
           "what": "step 1 of 6 done: Run 2 started; step 1 (PR #917) already done"
+        },
+        {
+          "at": "2027-01-02T05:52Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: Step 2 done: TIMED_PLAN_J7839cc on c47_skytrain_vo_v02 word times, 119 shots, max hold 12.36 s (D02, build in stages), no repeat <60 s; ww2 PR #922 efc4db83 (stacked on #917)"
         }
       ],
-      "remaining_action": "Re-time the allocation to the v02 VO word times and build the edit list",
+      "remaining_action": "Build the edit list and renderer from the 033 J7701 kit, then the detached render",
       "due": "2027-01-10T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the C-47 film",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2027-01-02T05:48Z",
+        "at": "2027-01-02T05:52Z",
         "by": "claudecode",
         "plan": [
           "Picture-review fixes",
-          "Re-run crops + allocation gates",
-          "Build timed edit list",
+          "Re-time allocation to the real VO",
+          "Build timed edit list + renderer",
           "Detached render",
           "Checks (labels, sfx, decode, holds, QR)",
-          "NAS master + ww2 PR"
+          "Music mix, NAS master + ww2 PR"
         ],
-        "note": "Run 2 started; step 1 (PR #917) already done"
+        "note": "Step 2 done: TIMED_PLAN_J7839cc on c47_skytrain_vo_v02 word times, 119 shots, max hold 12.36 s (D02, build in stages), n"
       },
       "taskKeys": [
         "WW2:036"
