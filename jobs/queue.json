@@ -351962,9 +351962,14 @@
           "at": "2027-01-02T11:29Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2027-01-02T11:31Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Master SHA-256 4f6d26f1 verified; cold captions-only reading complete (blind reader subagent running)"
         }
       ],
-      "remaining_action": "Inspecting WW2 034 first cut, manifests, provenance and prior reviews",
+      "remaining_action": "Running independent tool checks on master MP4, audio, captions and labels",
       "due": "2027-01-09T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the TBF Avenger film",
@@ -351977,9 +351982,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2027-01-02T11:29Z",
+        "at": "2027-01-02T11:31Z",
         "by": "gemini",
         "plan": [
           "Inspect cut and prior reviews",
@@ -351988,7 +351993,8 @@
           "Score film and must-passes",
           "Update film_scores.json and review",
           "Stage for Ben or park fixes for Chief"
-        ]
+        ],
+        "note": "Master SHA-256 4f6d26f1 verified; cold captions-only reading complete (blind reader subagent running)"
       },
       "for": "gemini",
       "model": "gemini-argon",
