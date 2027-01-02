@@ -121,6 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7827 | mini | blocked | codex | – | 039 vo · vo · WW2 039 U-505: record locked v07 and verify the voice take |  |
 | J7830 | mini | open | – | – | 039 vo · review · WW2 039 U-505: independently review v07 voice and failed text flags | J7827 |
 | J7831 | mini | open | – | – | review · Verify condition for J7827 |  |
+| J7832 | mini | open | – | – | for claudecode · assembly · Publish J7827 via Claude Code after privacy review (1bdd687331) |  |
 
 Recently finished:
 
