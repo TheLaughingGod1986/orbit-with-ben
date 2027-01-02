@@ -348140,23 +348140,29 @@
           "at": "2027-01-02T01:03Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-02T01:04Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Verified v05 SHA-256 against LOCK.md on J7802 branch; natural dry run passed, 1975 words, 10768 submitted characters, reserve 10000. Existing NAS offload already running."
         }
       ],
-      "remaining_action": "Verify the script hash, voice settings and live recording guards",
+      "remaining_action": "Record the locked narration and run transcription, decode and level checks",
       "due": "2027-01-04T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the Midway torpedo plane in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-02T01:03Z",
+        "at": "2027-01-02T01:04Z",
         "by": "codex",
         "plan": [
           "Verify lock and recording guards",
           "Record and check narration",
           "Preserve media and submit records"
-        ]
+        ],
+        "note": "Verified v05 SHA-256 against LOCK.md on J7802 branch; natural dry run passed, 1975 words, 10768 submitted characters, re"
       },
       "taskKeys": [
         "WW2:034"
