@@ -354538,13 +354538,13 @@
       "stage": "edit",
       "after": "J7842",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-02T09:23Z",
-      "eta": "2027-01-02T11:23Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T09:20Z",
-      "result": "",
+      "result": "WW2 035 corrected cut first_cut_v02, SHA-256 cf73fcf8c05c4652b85e7eaa434b30b38432352d244d98b68f1594fc4a7c204e, on NAS 07_Edit/J7867/first_cut_v02 and hash-verified. A18 opening (Texas clear at 168px from frame 0, spoken 6.5s); all 5 P01 matte cards now full-bleed shell crop (0,500,930,1023, 2.065x; limitation: whole shell and faces can't both fit 16:9); whole-sentence cut 1:04.36-1:24.04 taken (VO 64.00->85.00 in silence, -21.00 s, 867.8->846.8 s), A22/A23 into S003/S004 to keep repeats >=60s. Checks: decode, captions 189 exactly equal, QR 5/5 plus none before the window, hold/repeat by source, labels 123, first-minute full-bleed, -15.4 LUFS/-1.6 dBTP: all PASS. ww2 PR #934 (stacked on #929), handoff 07_Edit/J7867/HANDOFF.md. Tool-only, no self-score; original v01 kept.",
       "history": [
         {
           "at": "2027-01-02T09:20Z",
@@ -354575,6 +354575,11 @@
           "at": "2027-01-02T09:38Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: first_cut_v02 cf73fcf8 on NAS 07_Edit/J7867/first_cut_v02, all tool checks PASS; ww2 PR #934 (stacked on #929) head ba99d8f9."
+        },
+        {
+          "at": "2027-01-02T09:38Z",
+          "by": "claudecode",
+          "what": "done: WW2 035 corrected cut first_cut_v02, SHA-256 cf73fcf8c05c4652b85e7eaa434b30b38432352d244d98b68f1594fc4a7c204e, on NAS 07_Edit/J7867/first_cut_v02 and hash-verified. A18 opening (Texas clear at 168px from frame 0, spoken 6.5s); all 5 P01 matte cards now full-bleed shell crop (0,500,930,1023, 2.065x; limitation: whole shell and faces can't both fit 16:9); whole-sentence cut 1:04.36-1:24.04 taken (VO 64.00->85.00 in silence, -21.00 s, 867.8->846.8 s), A22/A23 into S003/S004 to keep repeats >=60s. Checks: decode, captions 189 exactly equal, QR 5/5 plus none before the window, hold/repeat by source, labels 123, first-minute full-bleed, -15.4 LUFS/-1.6 dBTP: all PASS. ww2 PR #934 (stacked on #929), handoff 07_Edit/J7867/HANDOFF.md. Tool-only, no self-score; original v01 kept."
         }
       ],
       "remaining_action": "Done; independent recheck next",
