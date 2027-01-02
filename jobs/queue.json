@@ -354673,9 +354673,14 @@
           "at": "2027-01-02T10:27Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:27Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Independently verify the corrected picture and pacing, rescore the cut, and return a clear review decision.",
+      "remaining_action": "Check the corrected USS Texas master and independently assess whether it is ready to watch",
       "due": "2027-01-04T18:00:00Z",
       "kind": "qa",
       "plain": "Checks the repaired USS Texas film before it reaches your watch list",
@@ -354692,12 +354697,19 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2027-01-02T10:27Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify inputs and independence",
+          "Check corrected master and captions",
+          "Independent reading and film score",
+          "Record evidence and recommendation"
+        ]
+      },
+      "taskKeys": [
+        "WW2:035"
+      ]
     },
     {
       "id": "J7869",
