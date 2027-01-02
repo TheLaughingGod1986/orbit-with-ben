@@ -351431,10 +351431,10 @@
       "stage": "edit",
       "after": "J7833",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2027-01-02T05:04Z",
-      "eta": "2027-01-02T07:04Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
       "result": "",
@@ -351458,6 +351458,11 @@
           "at": "2027-01-02T05:09Z",
           "by": "claudecode",
           "what": "step 1 of 6 done: Step 1 done: J7833 fixes applied, gates exit 0 (792.4 s, 119 shots, 88.9% archive), 7 crops re-cut to NAS crops_cc_v02_J7839, M02 provenance row; ww2 PR #917 (stacked on #907) a3de1d12"
+        },
+        {
+          "at": "2027-01-02T05:10Z",
+          "by": "claudecode",
+          "what": "released: Step 1/6 done (ww2 PR #917 a3de1d12, stacked on #907): J7833 picture-review fixes applied, allocate gates exit 0, 7 crops re-cut to NAS 03_Picture/J7812/crops_cc_v02_J7839. Handoff jobs/reviews/J7839/HANDOFF.md on that branch. Next: re-time to c47_skytrain_vo_v02 word times, edit list, detached render, checks, NAS master. Open for Chief: M02 ~3x upscale waiver. Released at a clean point: the build is longer than one run."
         }
       ],
       "remaining_action": "Re-time the fixed allocation to the real VO, then build the cut",
