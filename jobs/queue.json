@@ -351571,21 +351571,33 @@
           "at": "2027-01-02T04:51Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T04:52Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Record one sentence and join it in silence",
+      "remaining_action": "Verify the locked sentence and original voice files before recording",
       "due": "2027-01-05T18:00:00Z",
       "kind": "vo",
       "plain": "Reads one sentence of the U-505 film again and joins it in",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T04:51Z",
+        "of": 4,
+        "at": "2027-01-02T04:52Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify lock and pickup inputs",
+          "Record one sentence",
+          "Join and verify timing and transcripts",
+          "Commit records and hand over"
+        ]
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     },
     {
       "id": "J7844",
