@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
 | J7874 | mini | open (after J7873) | – | – | 037 edit · qa · WW2 037 M18 Hellcat: independent check and film score of the first cut |  |
 | J7883 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7840 via Claude Code after privacy review (696c826bd5) |  |
-| J7884 | mini | claimed | claudecode | 2027-01-02T12:37Z | assembly · Mini: resolve remaining disk pressure and verify offload progress |  |
+| J7884 | mini | blocked | claudecode | – | assembly · Mini: resolve remaining disk pressure and verify offload progress |  |
 | J7886 | mini | open (after J7885) | – | – | 035 edit · qa · WW2 035: independently review J7885 repair and pacing decision |  |
 | J7888 | mini | open | – | – | 039 edit · assembly · WW2 039: fix opening and Lange detour, round 1 |  |
 | J7889 | mini | open (after J7888) | – | – | 039 edit · qa · WW2 039: independently recheck corrected cut |  |

@@ -356250,13 +356250,13 @@
       "stage": "",
       "after": "J7878",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2027-01-02T12:17Z",
-      "eta": "2027-01-02T12:37Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T11:25Z",
-      "result": "",
+      "result": "parked for Chief: capacity exhausted on the offload route (only 1,825 MB of /tmp qualifies; the live offload is progressing, not stalled). Recovery proposal in OWB PR #2564 jobs/reviews/J7884/REPORT.md: (1) merge HOS PR #1432 (desk watcher reprinted pending chief-role bodies every 2 min; watch.log 3.27 GB, +~220 MB/day), refresh the watcher, then rotate watch.log (~3.2 GB); (2) allow moving finished ~/_desk job kits older than 48 h to MiniWork (~85 GB free); (3) let offload PID 24533 finish (~12:45Z); (4) agent-state retention is a Chief call. Internal 8,054 -> 8,038 MiB; GBP 0; nothing deleted.",
       "history": [
         {
           "at": "2027-01-02T11:25Z",
@@ -356277,6 +356277,11 @@
           "at": "2027-01-02T12:27Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Internal 8,038 MiB free. Offload PID 24533 is live (~26 MB/min on j7477-v05) but only 1,825 MB of /tmp qualifies. Writer found: HOS desk watch.log 3.27 GB, +~220 MB/day; fix in HOS PR #1432. Report in OWB PR #2564."
+        },
+        {
+          "at": "2027-01-02T12:27Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: capacity exhausted on the offload route (only 1,825 MB of /tmp qualifies; the live offload is progressing, not stalled). Recovery proposal in OWB PR #2564 jobs/reviews/J7884/REPORT.md: (1) merge HOS PR #1432 (desk watcher reprinted pending chief-role bodies every 2 min; watch.log 3.27 GB, +~220 MB/day), refresh the watcher, then rotate watch.log (~3.2 GB); (2) allow moving finished ~/_desk job kits older than 48 h to MiniWork (~85 GB free); (3) let offload PID 24533 finish (~12:45Z); (4) agent-state retention is a Chief call. Internal 8,054 -> 8,038 MiB; GBP 0; nothing deleted."
         }
       ],
       "remaining_action": "Hand the recovery proposal to the Chief",
