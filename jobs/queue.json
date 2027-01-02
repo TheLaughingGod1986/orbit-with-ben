@@ -353644,13 +353644,25 @@
           "at": "2027-01-02T08:20Z",
           "by": "codex",
           "what": "reopened: Chief review: whole diff and 13 privacy tests pass. Manual Studio core run 53271335509 SUCCESS at exact d9188d93f1; PR rollup omits workflow_dispatch checks. Authorize safe_merge chief-exception for rollup absence only, citing this run; no failed check waived."
+        },
+        {
+          "at": "2027-01-02T08:21Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication completed by Claude Code; elected Chief owns this assigned merge review and queue closure."
         }
       ],
       "remaining_action": "Privacy-review and publish J7859's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@d9188d93f1",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     }
   ],
   "focus": [
