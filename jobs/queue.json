@@ -1,5 +1,5 @@
 {
-  "next_id": 7859,
+  "next_id": 7860,
   "jobs": [
     {
       "id": "J0886",
@@ -353147,6 +353147,35 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Check the corrected U-505 narration join before the Chief decides on the voice"
+    },
+    {
+      "id": "J7859",
+      "title": "WW2 039: Chief ruling on J7843 v03 pickup after J7858 review",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Chief ruling on parent J7843 (WW2 039 U-505 pickup), now the corrected take exists. J7855 (claudecode) carried out your FIX ruling: it re-spliced the same existing pickup into u505_vo_v03. No TTS or credits were used, and spend PR #2548 is unchanged. The result is pushed to WW2 PR #916, head 0bd169ab; see 02_Voiceover/RECORDING_v03.md and the *_v03 records.\n\nEvidence: the old cut is at 433.650 s (-91.5 dB) and the pickup is kept from 0.030 to 8.880 s (-83.5 dB head). Delta +1.748 s, runtime 1060.728 s. The prefix and suffix PCM are identical to v01, the middle equals the pickup, and the head step is 1 LSB. Gaps are 1.05 s and 1.21 s. Decode is clean. Scribe and Whisper both give the 21 words. LUFS is -18.9 / -19.1 / -19.5. The closing ask is at 1048.008–1060.676, and the early ask is unchanged. The raw gate is FAIL with 19 flags, none in the replaced span, all in byte-identical PCM. lay/laid depends on crop context (the 20 s crop hears \"lay\", the 15 s crop \"laid\"), and the script says \"lay\". The NAS copy in J7855_final_v03 is SHA-verified. v02 is superseded.\n\nThe independent non-producer review is J7858 (for gemini), and this job waits for it. Rule on VO acceptance, the inherited gate flags and the merge of PR #916 / #2548, then close J7843. Tool-only; no listening claimed.\n",
+      "ref": "",
+      "film": "039",
+      "stage": "vo",
+      "after": "J7858",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2027-01-02T07:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T07:04Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 039: Chief ruling on J7843 v03 pickup after J7858 review",
+      "kind": "chief",
+      "plain": "Chief decides on the corrected U-505 narration once its review is in"
     }
   ],
   "focus": [
