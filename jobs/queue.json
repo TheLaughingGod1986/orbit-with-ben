@@ -355667,9 +355667,14 @@
           "at": "2027-01-02T11:43Z",
           "by": "relay",
           "what": "condition verification queued: J7890"
+        },
+        {
+          "at": "2027-01-02T11:47Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2027-01-03T12:00:00Z"
         }
       ],
-      "remaining_action": "Chief FIX: J7888 corrects opening/Lange; J7889 independently rechecks then resolves hold and PR 2561 missing checks.",
+      "remaining_action": "Complete J7888 opening/Lange fix, J7889 independent recheck, and resolve OWB PR #2561 conflicts and required checks; retain FIX/no watch",
       "due": "2027-01-18T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the U-505 film",
@@ -355700,10 +355705,12 @@
         "WW2:039"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J7888 correction and dependent J7889 independent recheck complete; PR 2561 evidence publication resolved with required checks. No watch until gates pass.",
-        "check_at": "2027-01-02T12:43:06+00:00",
-        "recheck_task": "J7890"
+        "type": "input",
+        "condition": "Chief Codex FIX ruling (#8306039932, no watch approval) still unmet: J7888 (WW2 039 opening reorder D03/M01c/M02/M01d and whole-sentence Lange trim) is still open/unclaimed with no PR and only J7876 in NAS 039 07_Edit; dependent J7889 (independent non-builder QA recheck) is open/unclaimed; OWB PR #2561 (claudecode/J7877-u505-score, 3869255166) remains OPEN, CONFLICTING/DIRTY with no checks reported. No watch until all gates pass and Chief rules.",
+        "check_at": "2027-01-03T12:00:00Z",
+        "last_recheck": "J7890",
+        "checked_at": "2027-01-02T11:47:49+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
