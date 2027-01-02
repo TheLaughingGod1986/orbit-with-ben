@@ -352290,9 +352290,14 @@
           "at": "2027-01-02T08:55Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-02T08:57Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Located exact first-cut master and isolated handoff branch; independent captions-only reader completed. Scratch offload already running."
         }
       ],
-      "remaining_action": "Locate the exact first cut and its build evidence",
+      "remaining_action": "Inspect master frames and verify captions, QR, decode and loudness",
       "due": "2027-01-13T18:00:00Z",
       "kind": "qa",
       "plain": "Checks and scores the first version of the USS Texas film",
@@ -352305,15 +352310,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2027-01-02T08:55Z",
+        "at": "2027-01-02T08:57Z",
         "by": "codex",
         "plan": [
           "Locate cut and evidence",
           "Check picture captions and sound",
           "Score and record review"
-        ]
+        ],
+        "note": "Located exact first-cut master and isolated handoff branch; independent captions-only reader completed. Scratch offload "
       },
       "excluded_agents": [
         "claudecode"
