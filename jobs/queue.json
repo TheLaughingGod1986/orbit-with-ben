@@ -353294,13 +353294,13 @@
       "stage": "vo",
       "after": "J7858",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2027-01-02T07:18Z",
-      "eta": "2027-01-02T09:18Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2027-01-02T07:04Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J7859-owb codex/J7859-chief-ruling",
       "history": [
         {
           "at": "2027-01-02T07:04Z",
@@ -353331,6 +353331,11 @@
           "at": "2027-01-02T07:24Z",
           "by": "codex",
           "what": "step 2 of 3 done: Local work complete: OWB d9188d93f1 and WW2 3ac1790b, both clean. Privacy 13 tests, WW2 2 tests, all 24 record checks and channel check pass. Parent hold updated; merges blocked by rejected push."
+        },
+        {
+          "at": "2027-01-02T07:24Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J7859-owb codex/J7859-chief-ruling"
         }
       ],
       "remaining_action": "Claude Code publishes both handoff branches; elected Chief merges records and closes J7843",
@@ -353350,7 +353355,12 @@
       },
       "taskKeys": [
         "WW2:039"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J7859-owb codex/J7859-chief-ruling",
+        "check_at": "2027-01-02T13:24:57+00:00"
+      }
     }
   ],
   "focus": [
