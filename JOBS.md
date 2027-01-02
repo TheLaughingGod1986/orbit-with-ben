@@ -121,7 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7877 | mini | blocked | claudecode | – | 039 edit · qa · WW2 039 U-505: independent check and film score of the first cut |  |
 | J7879 | mini | blocked | codex | – | assembly · Mini work drive (MiniWork): about 2 GB free, clear finished build files today |  |
 | J7883 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7840 via Claude Code after privacy review (696c826bd5) |  |
-| J7884 | mini | open (after J7878) | – | – | assembly · Mini: resolve remaining disk pressure and verify offload progress |  |
+| J7884 | mini | claimed | claudecode | 2027-01-02T12:37Z | assembly · Mini: resolve remaining disk pressure and verify offload progress |  |
 | J7886 | mini | blocked | claudecode | – | 035 edit · qa · WW2 035: independently review J7885 repair and pacing decision |  |
 | J7888 | mini | open | – | – | 039 edit · assembly · WW2 039: fix opening and Lange detour, round 1 |  |
 | J7889 | mini | open (after J7888) | – | – | 039 edit · qa · WW2 039: independently recheck corrected cut |  |
