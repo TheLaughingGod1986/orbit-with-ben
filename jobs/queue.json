@@ -350558,22 +350558,28 @@
           "at": "2027-01-02T03:58Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-02T04:00Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Hash and 2341 words verified; no existing take in local or NAS film folder. Dry run 13664 submitted chars, live prepaid balance sufficient; no active reservation found. Disk offload already running, no second copy started."
         }
       ],
-      "remaining_action": "Verify locked narration, existing takes and prepaid voice balance",
+      "remaining_action": "Record exact v07 with approved voice under the shared pool lock",
       "kind": "vo",
       "plain": "Records and checks the narration for the U-505 boarding film",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-02T03:58Z",
+        "at": "2027-01-02T04:00Z",
         "by": "codex",
         "plan": [
           "Verify lock and existing takes",
           "Record approved narration",
           "Run tool checks",
           "Commit receipts and hand over"
-        ]
+        ],
+        "note": "Hash and 2341 words verified; no existing take in local or NAS film folder. Dry run 13664 submitted chars, live prepaid "
       },
       "taskKeys": [
         "WW2:039"
