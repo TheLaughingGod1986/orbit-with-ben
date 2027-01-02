@@ -353203,16 +353203,21 @@
           "at": "2027-01-02T07:09Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2027-01-02T07:10Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read WW2 PR #916 (0bd169ab), RECORDING_v03.md, all *_v03 records, J7851 PR #2550, and J7830 review"
         }
       ],
-      "remaining_action": "Read PR #916, v03 records, and J7851 context",
+      "remaining_action": "Independently verify PCM splice boundaries, prefix/suffix identity, and local/NAS hashes",
       "for": "gemini",
       "kind": "review",
       "plain": "Check the corrected U-505 narration join before the Chief decides on the voice",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2027-01-02T07:09Z",
+        "at": "2027-01-02T07:10Z",
         "by": "gemini",
         "plan": [
           "Read PR #916 & v03 records",
@@ -353220,7 +353225,8 @@
           "Verify timings, decode, ASR & loudness",
           "Assess 19 gate flags & lay/laid",
           "Write REVIEW.md PR & update J7843"
-        ]
+        ],
+        "note": "Read WW2 PR #916 (0bd169ab), RECORDING_v03.md, all *_v03 records, J7851 PR #2550, and J7830 review"
       },
       "taskKeys": [
         "WW2:039"
