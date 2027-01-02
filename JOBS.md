@@ -120,7 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7827 | mini | blocked | codex | – | 039 vo · vo · WW2 039 U-505: record locked v07 and verify the voice take |  |
 | J7830 | mini | claimed | gemini | 2027-01-02T06:17Z | 039 vo · review · WW2 039 U-505: independently review v07 voice and failed text flags | J7827 |
 | J7831 | mini | open | – | – | review · Verify condition for J7827 |  |
-| J7832 | mini | claimed | claudecode | 2027-01-02T04:51Z | for claudecode · assembly · Publish J7827 via Claude Code after privacy review (1bdd687331) |  |
+| J7832 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J7827 via Claude Code after privacy review (1bdd687331) |  |
 | J7833 | mini | blocked | claudecode | – | 036 picture · review · `gemini-agy` · WW2 036 C-47: independent picture review of the archive harvest and allocation | ww2 PR #907 eb780fef |
 
 Recently finished:
