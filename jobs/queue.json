@@ -352957,16 +352957,21 @@
           "at": "2027-01-02T06:47Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Read Overview Lifetime (7 subscribers, 266.3 watch hours, 18 Nov-31 Dec 2026) and 14/14 public videos via film_hours_read.py on CDP 9222 (sum 267.0914 h)"
+        },
+        {
+          "at": "2027-01-02T06:48Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Strict dated importer succeeded cleanly in isolated worktree (board.json, film_hours.json, studio_read.json updated; main checkout untouched)"
         }
       ],
-      "remaining_action": "Importing dated Studio totals and verifying generated analytics in clean worktree",
+      "remaining_action": "Committing analytics from clean worktree and opening PR for Chief review",
       "due": "2027-01-02T06:40:57Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2027-01-02T06:47Z",
+        "at": "2027-01-02T06:48Z",
         "by": "gemini",
         "plan": [
           "Read channel and film totals from Studio",
@@ -352974,7 +352979,7 @@
           "Commit analytics from clean worktree",
           "Post report and finish job"
         ],
-        "note": "Read Overview Lifetime (7 subscribers, 266.3 watch hours, 18 Nov-31 Dec 2026) and 14/14 public videos via film_hours_rea"
+        "note": "Strict dated importer succeeded cleanly in isolated worktree (board.json, film_hours.json, studio_read.json updated; mai"
       }
     }
   ],
