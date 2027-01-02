@@ -1119,6 +1119,7 @@ class Relay(unittest.TestCase):
             "def repair(apply, repos=None, do_caches=True, scan=True):\n"
             f"    open({str(calls)!r}, 'a').write('x')\n"
             "    return {'before_mb': 110, 'after_mb': 25000, 'caches': [], 'worktrees': ['/private/tmp/a: remove (clean)'],\n"
+            "            'miniwork': 'MiniWork: 1,747 MB free; WARNING under 20 GB',\n"
             "            'checkouts': [{'repo': '/x/orbit-with-ben', 'ok': True, 'actions': ['moved 7 untracked file(s)']}],\n"
             "            'biggest': []}\n")
         os.environ["CHIEF_MIN_FREE_MB"] = str(10 ** 9)  # the disk counts as low
@@ -1135,6 +1136,7 @@ class Relay(unittest.TestCase):
         self.assertIn("repaired the Mini", post)
         self.assertIn("110 MB -> 25,000 MB free", post)
         self.assertIn("moved 7 untracked file(s)", post)
+        self.assertIn("MiniWork: 1,747 MB free; WARNING under 20 GB", post)
         self.assertEqual(json.loads((cr.STATE / "chief" / "heal.json").read_text())["after_mb"], 25000)
 
     def test_a_low_disk_moves_old_scratch_to_the_nas_and_says_so(self):

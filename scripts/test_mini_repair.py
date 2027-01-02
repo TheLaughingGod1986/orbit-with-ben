@@ -650,10 +650,6 @@ class DeskWorktrees(unittest.TestCase):
         self.assertTrue(wt.exists())
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class MiniWorkReport(unittest.TestCase):
     def test_threshold_and_missing_mount(self):
         with patch.object(pathlib.Path, "is_mount", return_value=True), patch.object(mr, "free_mb", return_value=20479):
@@ -664,3 +660,9 @@ class MiniWorkReport(unittest.TestCase):
             self.assertIn("not mounted", mr.miniwork_report())
         with patch.object(pathlib.Path, "is_mount", return_value=True), patch.object(mr, "free_mb", side_effect=OSError):
             self.assertIn("unavailable", mr.miniwork_report())
+        with patch.object(pathlib.Path, "is_mount", side_effect=OSError):
+            self.assertIn("unavailable", mr.miniwork_report())
+
+
+if __name__ == "__main__":
+    unittest.main()

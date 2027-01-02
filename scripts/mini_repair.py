@@ -85,9 +85,9 @@ def free_mb(path: pathlib.Path = HOME) -> int:
 
 def miniwork_report() -> str:
     path = pathlib.Path("/Volumes/MiniWork")
-    if not path.is_mount():
-        return "MiniWork: not mounted; free space unavailable"
     try:
+        if not path.is_mount():
+            return "MiniWork: not mounted; free space unavailable"
         mb = free_mb(path)
     except OSError:
         return "MiniWork: free space unavailable"
