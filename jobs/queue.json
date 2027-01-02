@@ -1,5 +1,5 @@
 {
-  "next_id": 7830,
+  "next_id": 7831,
   "jobs": [
     {
       "id": "J0886",
@@ -350811,6 +350811,35 @@
       "taskKeys": [
         "WW2:034"
       ]
+    },
+    {
+      "id": "J7830",
+      "title": "WW2 039 U-505: independently review v07 voice and failed text flags",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer review of WW2 039 U-505 locked v07 narration produced in J7827. Read committed branch codex/J7827-u505-vo in /Users/benjaminoats/_desk/J7827/wt (RECORDING_v01.md and all voice receipts). Producer does not self-PASS. Exact source SHA256 2fec8e407542c43fe6d0499fa4577cf59ee9ac34f8e42b20d3f615aeded46fed; 2341 words. Full original media and both ASR outputs are durable locally at /Users/benjaminoats/YouTube/ww2/02_Video-Projects/039_U-505-Boarding-Party/02_Voiceover, hashed by MEDIA_MANIFEST_v01.json. NAS copy check continues in tmux J7827-nas-verify; consult log/done and /Users/benjaminoats/_desk/J7827/NAS_VERIFIED.json, never assume verified from destination presence.\n\nRecord source/input identity, source-token equivalence across four API groups, actual timing, full decode and endpoint results. Scribe 96.86%; independent Whisper 94.73% raw. Standard voice gate FAIL has 15 named flags. Inspect all, plus shared variants hulls/holes near 7:18, close/closed near 5:59, planes/plane, ships/ship, surfaced/surface; name phonetics; Whisper-only report dropouts near 2:18 and 5:24; date and number normalization issues. Do not waive a real failed check or claim listening from measurements. Tool-only evidence is sufficient for a reasoned ruling; Ben listens in finished film. Keep raw parts, short tails and 0.70s joins. Early ask 204.28-214.10s, QR around 203-217s; closing pair/ask 1046.26-1058.928s. No words were changed in input. No fresh whole-film recording, spend, uploads, scheduling or picture generation authorized by this review. If exact pickups are necessary, scope them explicitly as a linked repair with unchanged source words and live prepaid guard. KEEP advances only after flags resolved; FIX names each required action. Picture job after acceptance uses v07/actual timings, never historical v06 estimates.\n\nPublication: WW2 push was refused by automatic approval review; original J7827 uses the mandated Claude Code privacy-review handoff. Ledger branch codex/J7827-voice-ledger exists in /Users/benjaminoats/_desk/J7827/owb and on origin, but PR creation was refused; do not retry or bypass. Complete separate privacy review through the authorized publication process before any PR or merge. Review can inspect local evidence without public export. No request for Ben approval.\n",
+      "ref": "J7827",
+      "film": "039",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T04:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:14Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 039 U-505: independently review v07 voice and failed text flags",
+      "kind": "review",
+      "plain": "Check the U-boat narration and resolve the flagged words before pictures begin"
     }
   ],
   "focus": [

@@ -119,6 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7812 | mini | claimed | claudecode | 2027-01-02T06:43Z | 036 picture · assembly · WW2 036 C-47: archive film and photographs for the locked script |  |
 | J7825 | mini | blocked | claudecode | – | studio · Field Order History channel page: set the chosen banner and the About text |  |
 | J7827 | mini | claimed | codex | 2027-01-02T05:58Z | 039 vo · vo · WW2 039 U-505: record locked v07 and verify the voice take |  |
+| J7830 | mini | open | – | – | 039 vo · review · WW2 039 U-505: independently review v07 voice and failed text flags | J7827 |
 
 Recently finished:
 
