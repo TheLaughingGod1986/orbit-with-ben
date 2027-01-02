@@ -126,7 +126,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7856 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2027-01-02 |  |
 | J7859 | any | blocked | codex | – | 039 vo · chief · WW2 039: Chief ruling on J7843 v03 pickup after J7858 review |  |
 | J7860 | mini | open | – | – | review · Verify condition for J7859 |  |
-| J7861 | mini | open | – | – | for claudecode · assembly · Publish J7859 via Claude Code after privacy review (d9188d93f1) |  |
+| J7861 | mini | claimed | claudecode | 2027-01-02T07:56Z | for claudecode · assembly · Publish J7859 via Claude Code after privacy review (d9188d93f1) |  |
 
 Recently finished:
 
