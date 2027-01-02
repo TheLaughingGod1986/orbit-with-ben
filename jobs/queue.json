@@ -355337,17 +355337,22 @@
           "at": "2027-01-02T11:45Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Gemini resumed J7873 from claudecode handoff a6cdbc82 on /Volumes/MiniWork/J7873cc; inspecting handoff, J7871 track assignment, and P90 NARA original"
+        },
+        {
+          "at": "2027-01-02T11:52Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Steps 2-3 done: P90 recropped from NARA 57_archive (all 7 recrops SHA-verified on NAS); WORDS_v02_J7873.json chapter-locked; TIMELINE_J7873_v01.json (121 slots, 92.39% archive, label_check PASS, repeat_hold PASS); animated G01-G06 rendered & visually checked; 77 quote overlays (0 unmatched), 437 SRT cues, 360px QR [289.4-303.4s] + end card [990.373-1000.373s], GROWTH/DECAY SHA verified"
         }
       ],
-      "remaining_action": "Finish P90 recrop, build timeline/labels/drawings/quotes/QR/captions, start detached render",
+      "remaining_action": "Inspect smoke frames, launch detached full picture render + mix + checks + NAS copy in tmux",
       "due": "2027-01-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the M18 Hellcat film",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 6,
-        "at": "2027-01-02T11:45Z",
+        "at": "2027-01-02T11:52Z",
         "by": "gemini",
         "plan": [
           "Patch allocation for review fixes",
@@ -355357,7 +355362,7 @@
           "Checks (label, mix, decode, hold, repeat)",
           "NAS master + ww2 PR"
         ],
-        "note": "Gemini resumed J7873 from claudecode handoff a6cdbc82 on /Volumes/MiniWork/J7873cc; inspecting handoff, J7871 track assi"
+        "note": "Steps 2-3 done: P90 recropped from NARA 57_archive (all 7 recrops SHA-verified on NAS); WORDS_v02_J7873.json chapter-loc"
       },
       "taskKeys": [
         "WW2:037"
