@@ -1,5 +1,5 @@
 {
-  "next_id": 7826,
+  "next_id": 7827,
   "jobs": [
     {
       "id": "J0886",
@@ -349944,6 +349944,35 @@
       "due": "2027-01-25T18:00:00Z",
       "kind": "studio",
       "plain": "Puts the new banner and description on the channel page"
+    },
+    {
+      "id": "J7826",
+      "title": "Correct J7824 banner review evidence and phone metrics",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Codex acting-Chief review of J7824: FIX evidence before final approval. Design 1 is the preferred creative direction: clear face, interior and readable promise in inspected phone and all-device sheets. Keep existing assets; no upload or spend. Update ww2 PR 908: (1) fresh read-only channel/Studio banner and identity capture with timestamp, compare against stored baseline and rebuild comparisons if different; label synthetic UI mockups as mockups rather than live screenshots. (2) Correct phone typography metrics: render_phone_card uses 366px banner width inside a 390px card, while metrics use 390/1546. Design 1 actual nominal sizes are 15.15px and 10.42px, not 16.1/11.1; report actual inset width and assess smaller phone width too. (3) Reconcile history's abandoned M18 candidate with final U-505 and add direct official archive record links/rights evidence for final three images. Verify artifact hashes. Return to Chief on this PR with corrected evidence; no redesign required unless phone inspection fails. Original J7824 stays held pending this follow-up and final Chief review. No live change authorised.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2027-01-02T02:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T02:20Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct PR 908 evidence and return for final review",
+      "kind": "thumb",
+      "plain": "Checks the current banner and corrects the phone preview measurements"
     }
   ],
   "focus": [
