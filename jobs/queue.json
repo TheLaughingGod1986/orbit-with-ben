@@ -354827,21 +354827,38 @@
           "at": "2027-01-02T10:15Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T10:15Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Download and log five unused, unfamiliar tracks",
+      "remaining_action": "Inspecting existing music logs and opening Field Order History Studio Audio Library on port 9222",
       "due": "2027-01-02T20:00:00Z",
       "kind": "studio",
       "plain": "Finds five pieces of free music for the next films",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-02T10:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check used tracks and Studio Audio Library",
+          "Download and screen candidate tracks",
+          "Run blind audition with two controls",
+          "Save five tracks to NAS and log metadata",
+          "Assign tracks to films and open ww2 PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:034",
+        "WW2:037",
+        "WW2:038",
+        "WW2:039",
+        "WW2:040"
+      ]
     },
     {
       "id": "J7872",
