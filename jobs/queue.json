@@ -349053,10 +349053,10 @@
       "stage": "script",
       "after": "",
       "eta_min": 50,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook",
+      "since": "2027-01-02T01:16Z",
+      "eta": "2027-01-02T02:06Z",
       "created_by": "claude",
       "created_at": "2027-01-02T00:52Z",
       "result": "",
@@ -349065,6 +349065,11 @@
           "at": "2027-01-02T00:52Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2027-01-02T01:16Z",
+          "by": "macbook",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Check every spoken number, date, name and quote against its source",
@@ -349073,7 +349078,15 @@
       "plain": "Checks every fact in the script about the B-26 bombers",
       "excluded_agents": [
         "claudecode"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T01:16Z",
+        "by": "macbook",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7821",
