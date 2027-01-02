@@ -354734,18 +354734,23 @@
           "at": "2027-01-02T10:22Z",
           "by": "codex",
           "what": "step 5 of 6 done: Removed 40 finished clean pushed worktrees and three SHA-256-matched OWB 031 narration duplicates; no Time Machine snapshots. Free space now about 10 GiB. Preserved dirty, unique, cancelled and active work."
+        },
+        {
+          "at": "2027-01-02T10:24Z",
+          "by": "codex",
+          "what": "step 6 of 6 done: Recovered about 7 GiB: 40 safe finished worktrees and 325,885,674 bytes of verified narration duplicates. Final free space approximately 10.4 GiB; 20/40 GB target remains unmet. Diagnosis and receipt complete."
         }
       ],
-      "remaining_action": "Publish the verified cleanup record and final disk-growth report",
+      "remaining_action": "Publish the completed disk-recovery records",
       "due": "2027-01-02T13:00:00Z",
       "kind": "assembly",
       "plain": "Frees space on the Mac mini before its disk fills up",
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 5,
+        "step": 6,
         "of": 6,
-        "at": "2027-01-02T10:22Z",
+        "at": "2027-01-02T10:24Z",
         "by": "codex",
         "plan": [
           "Check Chrome clones",
@@ -354755,7 +354760,7 @@
           "Check snapshots",
           "Identify growth and report"
         ],
-        "note": "Removed 40 finished clean pushed worktrees and three SHA-256-matched OWB 031 narration duplicates; no Time Machine snaps"
+        "note": "Recovered about 7 GiB: 40 safe finished worktrees and 325,885,674 bytes of verified narration duplicates. Final free spa"
       }
     },
     {
