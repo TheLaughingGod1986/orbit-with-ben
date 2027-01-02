@@ -130,7 +130,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7848 | mini | claimed | gemini | 2027-01-02T06:29Z | 039 thumbs · thumb · WW2 039 U-505: three thumbnails for the locked title |  |
 | J7849 | mini | blocked | – | – | 038 vo · vo · WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script |  |
 | J7850 | mini | blocked | – | – | 040 vo · vo · WW2 040 B-26: narration in Ben's voice from the locked script |  |
-| J7851 | mini | open | – | – | 039 vo · review · WW2 039 U-505: independently check the repaired one-sentence take |  |
+| J7851 | mini | claimed | claudecode | 2027-01-02T07:36Z | 039 vo · review · WW2 039 U-505: independently check the repaired one-sentence take |  |
 | J7853 | mini | open | – | – | for claudecode · assembly · Publish J7808 via Claude Code after privacy review (2f68ea5eb4) |  |
 
 Recently finished:
