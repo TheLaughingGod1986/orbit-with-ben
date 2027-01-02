@@ -348924,17 +348924,22 @@
           "at": "2027-01-02T02:59Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Dual-ASR + decode/loudness/tails done: 100% sent-text match, all decodes clean, 8/8 tails intact, Scribe 96.31%, Whisper base.en 94.47%; found concordant error 'to the' -> 'of a' at 270.7s (all 3 models) and 'experienced' -> 'experience' at 259.3s"
+        },
+        {
+          "at": "2027-01-02T03:04Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Recorded 2 single-take pickups (P01 59cr, P02 34cr; both 100% Scribe PASS; total 4,947 settled cr); spliced in silence into c47_skytrain_vo_v02.wav (779.458s, -19.3 LUFS, all joins <= -49.7 dB peak, decode clean)"
         }
       ],
-      "remaining_action": "Recording targeted single-take pickup(s) for concordant meaning-changing error and splicing in silence",
+      "remaining_action": "Writing sanitized WW2 VO records and OWB ledger PRs, verifying NAS hashes, and parking for Chief",
       "due": "2027-01-06T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the D-Day transport pilots in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2027-01-02T02:59Z",
+        "at": "2027-01-02T03:04Z",
         "by": "gemini",
         "plan": [
           "Verify lock & dry run",
@@ -348944,7 +348949,7 @@
           "Repair mismatches if needed",
           "Save records, open PR & park"
         ],
-        "note": "Dual-ASR + decode/loudness/tails done: 100% sent-text match, all decodes clean, 8/8 tails intact, Scribe 96.31%, Whisper"
+        "note": "Recorded 2 single-take pickups (P01 59cr, P02 34cr; both 100% Scribe PASS; total 4,947 settled cr); spliced in silence i"
       },
       "taskKeys": [
         "WW2:036"
