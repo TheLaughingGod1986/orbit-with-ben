@@ -351751,17 +351751,22 @@
           "at": "2027-01-02T05:12Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Completed tool QA: Scribe 97.79%, Whisper base.en 96.23%, 9/9 tails & decode clean, opening timings on target (name 1.0s, Q 35-42s, story 43s); small.en spot-checks confirmed 3 concordant sentence errors (cushioned/Received/had)"
+        },
+        {
+          "at": "2027-01-02T05:15Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Recorded 3 bounded single-take pickups (P01 60 cr, P02 16 cr, P03 44 cr; all 100% Scribe PASS; total 6,204 settled cr) and spliced in silence into m18_hellcat_vo_v02 (997.873 s, -19.5 LUFS, all 6 joins <= -79 dB RMS, decode clean)"
         }
       ],
-      "remaining_action": "Check silence boundaries, record 3 bounded single-take pickups via vo_take.py, and splice in silence into m18_hellcat_vo_v02",
+      "remaining_action": "Generate sanitized records, sync all media and evidence to NAS with SHA-256 verification",
       "due": "2027-01-08T18:00:00Z",
       "kind": "vo",
       "plain": "Records the M18 Hellcat tank destroyer story in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2027-01-02T05:12Z",
+        "at": "2027-01-02T05:15Z",
         "by": "gemini",
         "plan": [
           "Verify lock & dry run",
@@ -351771,7 +351776,7 @@
           "Sync media & hashes to NAS",
           "Open ww2 & OWB PRs and park"
         ],
-        "note": "Completed tool QA: Scribe 97.79%, Whisper base.en 96.23%, 9/9 tails & decode clean, opening timings on target (name 1.0s"
+        "note": "Recorded 3 bounded single-take pickups (P01 60 cr, P02 16 cr, P03 44 cr; all 100% Scribe PASS; total 6,204 settled cr) a"
       },
       "taskKeys": [
         "WW2:037"
