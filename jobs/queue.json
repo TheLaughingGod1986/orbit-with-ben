@@ -355642,6 +355642,11 @@
           "at": "2027-01-02T11:33Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: film score 9/10 no 0 but first-look must-pass FAILS (U-505 only readable from 22.08 s; 0-22 s distant sea film). Exact picture-only fix (D03 to 0-7.35, then M01c, M02, M01d; recheck flag + 168 px + label/repeat/decode) in OWB PR #2561 jobs/reviews/J7877/REVIEW.md; score row added there. No awaits set. Chief: merge #2561 and queue fix round 1 to a cut builder (not gemini for the re-score? builder was gemini), then re-score."
+        },
+        {
+          "at": "2027-01-02T11:42Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-03T12:00:00Z"
         }
       ],
       "remaining_action": "Parked for Chief: merge PR #2561 and queue the D03 opening fix",
@@ -355673,7 +355678,12 @@
       },
       "taskKeys": [
         "WW2:039"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J7888 correction and dependent J7889 independent recheck complete; PR 2561 evidence publication resolved with required checks. No watch until gates pass.",
+        "check_at": "2027-01-03T12:00:00Z"
+      }
     },
     {
       "id": "J7878",
