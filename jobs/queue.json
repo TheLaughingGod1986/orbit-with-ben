@@ -347650,9 +347650,19 @@
           "at": "2027-01-02T00:01Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: writer-independence handback. This run is macbook-2 on Gemini (gemini-argon), the exact same worker and model that just authored J7796 (WW2 PR #888, head a374929f8272ebeec720dc2f80c0d99e15d294ae, NARRATION_v04.txt SHA d3bac9097d56261aea1685c32c951d603795c9cf2f607a0933985c461cf06f51; Gemini/MacBook also wrote v01 in J7760 and v03 in J7790). Per brief ('The writer cannot review its own passages'), J7792/REVIEW.md, and scorecard independence rules, macbook-2/Gemini cannot review its own J7796 passages. Did not read NARRATION_v04.txt, BLIND_READ_INPUT_v04.txt, or WW2 PR #886; opened no PR; GBP 0. Parked rather than released open because open_claim=true with no excluded_agents or mini_only risks an immediate MacBook reclaim loop back onto Gemini. Chief: set excluded_agents [gemini, macbook, macbook-2] and route to Mini claudecode (mini-claude-opus-5-5, with mini_only) or Claude cloud (after 2027-01-02T00:41:00Z) / codex. J7794 audience hold unchanged."
+        },
+        {
+          "at": "2027-01-02T00:04Z",
+          "by": "codex",
+          "what": "remaining action: Independent claudecode checks revised passages and obtains a fresh isolated title-and-narration reader; then J7798 decides lock."
+        },
+        {
+          "at": "2027-01-02T00:04Z",
+          "by": "codex",
+          "what": "excluded agents: gemini, macbook, macbook-2"
         }
       ],
-      "remaining_action": "Chief to set excluded_agents [gemini, macbook, macbook-2] and route to Mini claudecode (mini_only) or Claude cloud",
+      "remaining_action": "Independent claudecode checks revised passages and obtains a fresh isolated title-and-narration reader; then J7798 decides lock.",
       "due": "2027-01-05T12:00:00Z",
       "kind": "review",
       "plain": "Checks the revised U-505 passages and gets an independent reader opinion",
@@ -347672,7 +347682,12 @@
         "plan": [
           "Check writer independence and park for Chief"
         ]
-      }
+      },
+      "excluded_agents": [
+        "gemini",
+        "macbook",
+        "macbook-2"
+      ]
     },
     {
       "id": "J7798",
