@@ -356272,23 +356272,29 @@
           "at": "2027-01-02T12:18Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-02T12:27Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Internal 8,038 MiB free. Offload PID 24533 is live (~26 MB/min on j7477-v05) but only 1,825 MB of /tmp qualifies. Writer found: HOS desk watch.log 3.27 GB, +~220 MB/day; fix in HOS PR #1432. Report in OWB PR #2564."
         }
       ],
-      "remaining_action": "Measuring free space and sampling the running NAS offload copy",
+      "remaining_action": "Hand the recovery proposal to the Chief",
       "kind": "assembly",
       "plain": "Checks the slow archive copy and safely frees more working space",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2027-01-02T12:18Z",
+        "at": "2027-01-02T12:27Z",
         "by": "claudecode",
         "plan": [
           "Measure disk and sample the offload copy",
           "Safe cleanup if allowed",
           "Record receipt in a PR",
           "Hold or hand back to Chief"
-        ]
+        ],
+        "note": "Internal 8,038 MiB free. Offload PID 24533 is live (~26 MB/min on j7477-v05) but only 1,825 MB of /tmp qualifies. Writer"
       }
     },
     {
