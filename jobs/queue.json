@@ -351731,17 +351731,22 @@
           "at": "2027-01-02T05:06Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Verified LOCK.md SHA-256 (4b29016d), 9-chapter byte-for-byte wrapper (13,826 chars, 2,556 words), live balance above reserve with no overage, and clean vo_take dry run"
+        },
+        {
+          "at": "2027-01-02T05:10Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Recorded m18_hellcat_vo_v01 (999.76 s, -19.5 LUFS, Scribe 97.79%, 46 mismatch runs, 6,084 settled cr across 9 chapters)"
         }
       ],
-      "remaining_action": "Record m18_hellcat_vo_v01 via vo_take.py (natural preset, --floor 10000) under elevenlabs lock",
+      "remaining_action": "Run local faster-whisper base.en transcription, decode/loudness/tail audit, and 2-way transcript crosscheck",
       "due": "2027-01-08T18:00:00Z",
       "kind": "vo",
       "plain": "Records the M18 Hellcat tank destroyer story in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2027-01-02T05:06Z",
+        "at": "2027-01-02T05:10Z",
         "by": "gemini",
         "plan": [
           "Verify lock & dry run",
@@ -351751,7 +351756,7 @@
           "Sync media & hashes to NAS",
           "Open ww2 & OWB PRs and park"
         ],
-        "note": "Verified LOCK.md SHA-256 (4b29016d), 9-chapter byte-for-byte wrapper (13,826 chars, 2,556 words), live balance above res"
+        "note": "Recorded m18_hellcat_vo_v01 (999.76 s, -19.5 LUFS, Scribe 97.79%, 46 mismatch runs, 6,084 settled cr across 9 chapters)"
       },
       "taskKeys": [
         "WW2:037"
