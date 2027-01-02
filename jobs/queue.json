@@ -355608,10 +355608,10 @@
       "stage": "",
       "after": "",
       "eta_min": 75,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2027-01-02T11:19Z",
-      "eta": "2027-01-02T12:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T10:26Z",
       "result": "",
@@ -355660,6 +355660,11 @@
           "at": "2027-01-02T11:22Z",
           "by": "codex",
           "what": "step 0 of 3 done: Partial inventory ongoing; 90 GiB free already; no deletions. Warning implemented and 35 tests pass, PR 2560. Inventory /private/tmp/J7879-inventory.txt."
+        },
+        {
+          "at": "2027-01-02T11:22Z",
+          "by": "codex",
+          "what": "released: Clean checkpoint: PR 2560 warning tested (35 pass). No deletions, MiniWork ~90 GiB free. Inventory du still scanning, output /private/tmp/J7879-inventory.txt; report /private/tmp/J7879-report.md. Complete inventory and NAS hash verification before cleanup; PID 14174 absent."
         }
       ],
       "remaining_action": "Finish disk inventory and verify safe cleanup candidates; review warning PR 2560",
