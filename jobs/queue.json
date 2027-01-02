@@ -352299,10 +352299,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-02T08:44Z",
+      "eta": "2027-01-02T09:14Z",
       "created_by": "claude",
       "created_at": "2027-01-02T04:48Z",
       "result": "",
@@ -352426,6 +352426,11 @@
           "at": "2027-01-02T08:43Z",
           "by": "codex",
           "what": "reopened: J7859 acceptance complete; J7863 merged WW2 930 including 916 and OWB 2548/2552/2553, with required checks and ancestry verified. Close completed narration, no new recording."
+        },
+        {
+          "at": "2027-01-02T08:44Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Publish and merge J7859 acceptance records, WW2 916 and OWB 2548; then close this parent to release J7846. Voice review complete.",
@@ -352436,7 +352441,15 @@
       "taskKeys": [
         "WW2:039"
       ],
-      "escalated_at": "2027-01-02T07:51Z"
+      "escalated_at": "2027-01-02T07:51Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T08:44Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7844",
