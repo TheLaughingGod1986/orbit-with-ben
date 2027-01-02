@@ -350530,13 +350530,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T03:47Z",
-      "eta": "2027-01-02T05:47Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T03:41Z",
-      "result": "",
+      "result": "Tool-only VO PASS for WW2:034 locked v06. Independently verified 22 NAS hashes, retained PCM, shifted timings and decode. WW2 PRs 912 and 913 and OWB 2545 merged. J7822 hold released for administrative closure; no new recording or spend.",
       "history": [
         {
           "at": "2027-01-02T03:41Z",
@@ -350582,6 +350582,11 @@
           "at": "2027-01-02T03:55Z",
           "by": "codex",
           "what": "step 3 of 3 done: Ruling/status and both evidence PRs merged; parent hold verified and released for administrative closure."
+        },
+        {
+          "at": "2027-01-02T03:55Z",
+          "by": "codex",
+          "what": "done: Tool-only VO PASS for WW2:034 locked v06. Independently verified 22 NAS hashes, retained PCM, shifted timings and decode. WW2 PRs 912 and 913 and OWB 2545 merged. J7822 hold released for administrative closure; no new recording or spend."
         }
       ],
       "remaining_action": "Close the completed review and its original narration job",
@@ -350601,7 +350606,8 @@
       },
       "taskKeys": [
         "WW2:034"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/913"
     },
     {
       "id": "J7829",
