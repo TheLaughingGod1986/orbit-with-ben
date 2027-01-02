@@ -350640,6 +350640,11 @@
           "at": "2027-01-02T04:15Z",
           "by": "relay",
           "what": "condition verification queued: J7831"
+        },
+        {
+          "at": "2027-01-02T04:24Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2027-01-02T08:30:00Z"
         }
       ],
       "remaining_action": "Publish committed records through separate privacy review; J7830 resolves text flags",
@@ -350662,10 +350667,12 @@
         "WW2:039"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/J7827/wt codex/J7827-u505-vo",
-        "check_at": "2027-01-02T05:15:51+00:00",
-        "recheck_task": "J7831"
+        "type": "input",
+        "condition": "Unmet (J7831 check): WW2 PR #914 (J7827 VO records, head f79092a9) is OPEN, not merged, parked for Chief via J7832; companion OWB ledger branch codex/J7827-voice-ledger has no PR; J7830 independent review of the 15 text flags still claimed by gemini. Reopen once #914 is merged and the ledger is published.",
+        "check_at": "2027-01-02T08:30:00Z",
+        "last_recheck": "J7831",
+        "checked_at": "2027-01-02T04:24:18+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
