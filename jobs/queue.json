@@ -349448,9 +349448,14 @@
           "at": "2027-01-02T01:35Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-02T01:37Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Channel UCu94mInMFosxu3W0H6jlI6Q confirmed. Six live descriptions match package files (no Ben edits); each has the subscribe line, link to be appended. 019 QiNeRPm4tsI is not on the channel any more (not in the uploads list or videos.list): skipped."
         }
       ],
-      "remaining_action": "Read the seven live descriptions and the package files",
+      "remaining_action": "Update six descriptions by the Data API and read back",
       "due": "2027-01-04T18:00:00Z",
       "kind": "listing",
       "plain": "Adds a subscribe link to the descriptions of the next films before they go out",
@@ -349467,17 +349472,26 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-02T01:35Z",
+        "at": "2027-01-02T01:37Z",
         "by": "claudecode",
         "plan": [
           "Read live and package files",
           "Update descriptions by API",
           "New pinned comment versions",
           "ww2 PR"
-        ]
-      }
+        ],
+        "note": "Channel UCu94mInMFosxu3W0H6jlI6Q confirmed. Six live descriptions match package files (no Ben edits); each has the subsc"
+      },
+      "taskKeys": [
+        "WW2:022",
+        "WW2:026",
+        "WW2:032",
+        "WW2:024",
+        "WW2:025",
+        "WW2:031"
+      ]
     },
     {
       "id": "J7824",
