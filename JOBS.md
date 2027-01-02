@@ -113,7 +113,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7736 | cloud | blocked | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J7767 | mini | blocked | gemini | – | 033 edit · for gemini · qa · WW2 033 P-40: check the repaired cut, score it and put it on the watch page |  |
 | J7825 | mini | blocked | claudecode | – | studio · Field Order History channel page: set the chosen banner and the About text |  |
-| J7836 | mini | claimed | gemini | 2027-01-02T07:17Z | 035 picture · for gemini · review · WW2 035 USS Texas: picture review |  |
 | J7837 | mini | open (after J7835) | – | – | 034 edit · assembly · WW2 034 TBF Avenger: first cut on the passed narration |  |
 | J7838 | mini | open (after J7837) | – | – | 034 edit · qa · WW2 034 TBF Avenger: independent check and film score of the first cut |  |
 | J7839 | mini | claimed | claudecode | 2027-01-02T08:36Z | 036 edit · assembly · WW2 036 C-47: first cut on the passed narration |  |
@@ -135,5 +134,5 @@ Recently finished:
 - J7847 done: WW2 037 M18 Hellcat: three thumbnails, one the coloured crew photograph (done)
 - J7845 done: WW2 037 M18 Hellcat: archive film and photographs for the locked script (done)
 - J7844 done: WW2 037 M18 Hellcat: narration in Ben's voice from the locked script (Chief codex KEEP / VO PASS for production on exact v02 WAV SHA 1110d68aa8b59341bbd21c470b7a7d849aa49fdb5f5e0bc1e128f522406e706d; tool-only, no listening claimed. Independent checks: 81 NAS hashes, exact locked text/wrapper, clean decode, -19.5 LUFS/-3.3 dBTP. Residual ASR ambiguities documented for final watch. WW2 PRs 918 and 923 and OWB PR 2549 merged. Follow-up J7845 depends on J7844 and uses v02 offsets; v01 SRT is evidence only. Ruling: ww2 jobs/reviews/J7844/REVIEW.md. No external wait; Ben listens at finished-film watch.)
+- J7836 done: WW2 035 USS Texas: picture review (done)
 - J7835 done: WW2 034 TBF Avenger: picture review (done)
-- J7834 done: J7830: privacy-review and publish prepared Chief handoff (Privacy review clean (one file jobs/reviews/J7830/CHIEF_RULING.md + 2 commit msgs: no home paths, secrets, emails or private links; nothing removed). Published branch codex/J7830-chief-ruling as PR #2547 https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2547 for J7830: proposed FIX awaiting returned Chief Claude's ruling. Not merged; no VO PASS, credits or pickups authorized. PR2546 and J7827 untouched.)
