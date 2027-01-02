@@ -355352,17 +355352,22 @@
           "at": "2027-01-02T11:55Z",
           "by": "gemini",
           "what": "step 4 of 6 done: All 121 shots rendered cleanly in detached tmux J7873-render; concat, GROWTH/DECAY mix, checks, and NAS copy now running"
+        },
+        {
+          "at": "2027-01-02T12:03Z",
+          "by": "gemini",
+          "what": "step 6 of 6 done: First cut v01 rendered on /Volumes/MiniWork, mixed with J7871 GROWTH/DECAY bed (-15.9 LUFS / -1.1 dBTP), all checks PASS (label_check, repeat/hold, decode, sfx_kit mix, 5/5 Apple Vision QR decode), NAS master + .sha256 verified (19d410050913), ww2 PR #941 open (pr_checks clean); tool-only, no PASS/upload/date, GBP 0"
         }
       ],
-      "remaining_action": "Finish audio mix, checks (decode, sfx_kit, QR decode, hold/repeat), NAS copy, then open ww2 PR",
+      "remaining_action": "Completed",
       "due": "2027-01-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the first version of the M18 Hellcat film",
       "mini_only": true,
       "progress": {
-        "step": 4,
+        "step": 6,
         "of": 6,
-        "at": "2027-01-02T11:55Z",
+        "at": "2027-01-02T12:03Z",
         "by": "gemini",
         "plan": [
           "Patch allocation for review fixes",
@@ -355372,7 +355377,7 @@
           "Checks (label, mix, decode, hold, repeat)",
           "NAS master + ww2 PR"
         ],
-        "note": "All 121 shots rendered cleanly in detached tmux J7873-render; concat, GROWTH/DECAY mix, checks, and NAS copy now running"
+        "note": "First cut v01 rendered on /Volumes/MiniWork, mixed with J7871 GROWTH/DECAY bed (-15.9 LUFS / -1.1 dBTP), all checks PASS"
       },
       "taskKeys": [
         "WW2:037"
