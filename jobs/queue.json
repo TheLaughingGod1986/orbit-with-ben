@@ -351621,17 +351621,22 @@
           "at": "2027-01-02T04:59Z",
           "by": "codex",
           "what": "step 3 of 4 done: Joined take verified, NAS five-file hashes match, full standard gate completed (14 raw ASR flags; no pickup mismatch). Recording, exact timings, original PCM identity and loudness evidence ready for review; spend PR #2548."
+        },
+        {
+          "at": "2027-01-02T05:02Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Repair evidence committed/pushed as WW2 PR #916 (9438b47a); spend OWB PR #2548 (095e7887a5). Both checks green. Master/pickup NAS hashes verified. Independent review queued; no VO PASS, merge or picture release claimed."
         }
       ],
-      "remaining_action": "Commit the repair evidence, open its PR and hand over the raw gate findings for independent review",
+      "remaining_action": "Independent reviewer checks the repaired take and raw gate findings; Chief then decides VO acceptance and both PRs",
       "due": "2027-01-05T18:00:00Z",
       "kind": "vo",
       "plain": "Reads one sentence of the U-505 film again and joins it in",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2027-01-02T04:59Z",
+        "at": "2027-01-02T05:02Z",
         "by": "codex",
         "plan": [
           "Verify lock and pickup inputs",
@@ -351639,7 +351644,7 @@
           "Join and verify timing and transcripts",
           "Commit records and hand over"
         ],
-        "note": "Joined take verified, NAS five-file hashes match, full standard gate completed (14 raw ASR flags; no pickup mismatch). R"
+        "note": "Repair evidence committed/pushed as WW2 PR #916 (9438b47a); spend OWB PR #2548 (095e7887a5). Both checks green. Master/p"
       },
       "taskKeys": [
         "WW2:039"
