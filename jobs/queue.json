@@ -347680,9 +347680,14 @@
           "at": "2027-01-02T00:09Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Input BLIND_READ_INPUT_v04 sha256 e171fde7...d10e = title + NARRATION_v04 (d3bac909...6f51) byte-identical body; fresh isolated subagent launched on one prompt file"
+        },
+        {
+          "at": "2027-01-02T00:10Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Fresh reader (Opus 5.5 subagent, 1 Read of the prompt file only): 6.5/10; leave line = flashback opener; flags nine-men question vs answer mismatch"
         }
       ],
-      "remaining_action": "Fresh blind reader running; checking rewritten passages",
+      "remaining_action": "Check rewritten passages against sources and quotes",
       "due": "2027-01-05T12:00:00Z",
       "kind": "review",
       "plain": "Checks the revised U-505 passages and gets an independent reader opinion",
@@ -347695,9 +347700,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2027-01-02T00:09Z",
+        "at": "2027-01-02T00:10Z",
         "by": "claudecode",
         "plan": [
           "Set up v04 input and hash",
@@ -347706,7 +347711,7 @@
           "Write review and open PR",
           "Finish job"
         ],
-        "note": "Input BLIND_READ_INPUT_v04 sha256 e171fde7...d10e = title + NARRATION_v04 (d3bac909...6f51) byte-identical body; fresh i"
+        "note": "Fresh reader (Opus 5.5 subagent, 1 Read of the prompt file only): 6.5/10; leave line = flashback opener; flags nine-men "
       },
       "excluded_agents": [
         "gemini",
