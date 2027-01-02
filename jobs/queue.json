@@ -347980,9 +347980,14 @@
           "at": "2027-01-02T00:19Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T00:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Apply exact J7798 corrections and obtain independent review before lock",
+      "remaining_action": "Reading J7797 fixes and v04 narration",
       "kind": "review",
       "plain": "Corrects the U-505 question and factual wording, then checks the revised script independently",
       "rerouted_from": {
@@ -347995,12 +348000,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2027-01-02T00:19Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J7797 fixes + v04",
+          "Write v05 + diff + synced files",
+          "Fresh isolated blind read",
+          "Commit to PR 888 branch",
+          "Park re-mark for non-writer reviewer"
+        ]
+      },
+      "taskKeys": [
+        "WW2:039"
+      ]
     }
   ],
   "focus": [
