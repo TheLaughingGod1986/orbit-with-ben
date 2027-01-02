@@ -349272,20 +349272,30 @@
           "at": "2027-01-02T01:30Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:32Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Mark the script and its title, and name each fix by line",
+      "remaining_action": "Read full NARRATION_v02.txt, archive provenance, and scorecard rules",
       "due": "2027-01-07T18:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Marks the script about the B-26 bombers before it is recorded",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-02T01:30Z",
+        "step": 1,
+        "of": 5,
+        "at": "2027-01-02T01:32Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read v02 narration, sources, scorecard and archive leads",
+          "Score topic, title, thumbnail idea and script (out of 10 and 8)",
+          "Place required early subscribe line into NARRATION_v03.txt",
+          "Write review report and run local checks",
+          "Push macbook/J7821 PR, report on thread and finish job"
+        ]
       }
     },
     {
