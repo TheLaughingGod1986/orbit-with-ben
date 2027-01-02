@@ -650,5 +650,25 @@ class DeskWorktrees(unittest.TestCase):
         self.assertTrue(wt.exists())
 
 
+class MiniWorkWarning(unittest.TestCase):
+    """J7879: the report warns when the Mini's working SSD is mounted and under 20 GB free."""
+
+    def test_warns_under_20_gb_and_is_quiet_above_or_unmounted(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pathlib.Path(d)
+            with patch.object(mr, "free_mb", return_value=1_747):
+                line = mr.miniwork_warning(p)
+            self.assertIn("MiniWork under 20 GB free (1,747 MB", line)
+            with patch.object(mr, "free_mb", return_value=25 * 1024):
+                self.assertEqual(mr.miniwork_warning(p), "")
+        self.assertEqual(mr.miniwork_warning(pathlib.Path(d) / "gone"), "")
+
+    def test_repair_report_carries_the_line(self):
+        with patch.object(mr, "miniwork_warning", return_value="MiniWork under 20 GB free (1 MB at x)"), \
+                patch.object(mr, "prune_worktrees", return_value=[]):
+            rep = mr.repair(False, repos=[], do_caches=False, scan=False, do_checkouts=False)
+        self.assertEqual(rep["miniwork"], "MiniWork under 20 GB free (1 MB at x)")
+
+
 if __name__ == "__main__":
     unittest.main()

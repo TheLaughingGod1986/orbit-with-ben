@@ -83,6 +83,22 @@ def free_mb(path: pathlib.Path = HOME) -> int:
     return shutil.disk_usage(str(path)).free // (1024 * 1024)
 
 
+MINIWORK = pathlib.Path(os.environ.get("MINIWORK", "/Volumes/MiniWork"))
+
+
+def miniwork_warning(path: pathlib.Path | None = None, floor_mb: int = 20 * 1024) -> str:
+    """One report line when the Mini's working SSD is mounted and under 20 GB free (J7879: it reached 1.7 GB)."""
+    path = MINIWORK if path is None else path
+    try:
+        if not path.is_dir():
+            return ""
+        free = free_mb(path)
+    except OSError:
+        return ""
+    return (f"MiniWork under {floor_mb // 1024} GB free ({free:,} MB at {path}): remove finished worktrees and "
+            f"move finished build scratch to the NAS (AGENTS.md 'Keep the Mini's disk free')") if free < floor_mb else ""
+
+
 def run(cmd: list, cwd=None, timeout: int = 600) -> subprocess.CompletedProcess:
     try:
         return subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=timeout)
@@ -675,6 +691,7 @@ def repair(apply: bool, repos=None, do_caches: bool = True, scan: bool = True,
     if scan:
         report["biggest"] = [f"{mb:>8,} MB  {p}" for mb, p in biggest()]
     report["after_mb"] = free_mb()
+    report["miniwork"] = miniwork_warning()
     return report
 
 
@@ -701,6 +718,8 @@ def main(argv=None) -> int:
         print("\n".join("  " + x for x in rep["biggest"]))
     if rep["after_mb"] < 20 * 1024:
         print(f"Still under 20 GB free ({rep['after_mb']:,} MB): move the version-before-last render scratch to the NAS.")
+    if rep.get("miniwork"):
+        print(rep["miniwork"])
     stuck = [c for c in rep["checkouts"] if not c["ok"]]
     return 1 if a.apply and stuck else 0
 

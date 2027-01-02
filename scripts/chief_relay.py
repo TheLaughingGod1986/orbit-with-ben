@@ -2980,13 +2980,14 @@ def self_heal(at: dt.datetime) -> bool:
     gone = [w for w in rep["worktrees"] if ": remove (" in w]
     log(f"heal: {rep['before_mb']} MB -> {rep['after_mb']} MB free; {'; '.join(acts) or 'checkouts fine'}; "
         f"{len(gone)} temp worktree(s) removed")
-    if acts or gone or rep["after_mb"] - rep["before_mb"] > 100 or rep["after_mb"] < min_mb:
+    if acts or gone or rep["after_mb"] - rep["before_mb"] > 100 or rep["after_mb"] < min_mb or rep.get("miniwork"):
         big = "; ".join(x.strip() for x in rep["biggest"][:4])
         notify(f"Chief relay: repaired the Mini (scripts/mini_repair.py): {rep['before_mb']:,} MB -> "
                f"{rep['after_mb']:,} MB free. {' '.join(acts) or 'Checkouts pull cleanly.'}"
                + (f" {len(gone)} clean temp worktree(s) removed." if gone else "")
                + (f" Still under {min_mb // 1024} GB free: move the version-before-last render scratch to the NAS "
-                  f"(AGENTS.md 'Render scratch'). Biggest: {big}" if rep["after_mb"] < min_mb else ""))
+                  f"(AGENTS.md 'Render scratch'). Biggest: {big}" if rep["after_mb"] < min_mb else "")
+               + (f" {rep['miniwork']}." if rep.get("miniwork") else ""))
     if rep["after_mb"] < hard_mb:
         push_heartbeat(at, "disk-full", note=f"{rep['after_mb']} MB free after repair; render scratch must move to the NAS")
         return False
