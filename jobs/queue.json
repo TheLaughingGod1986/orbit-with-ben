@@ -351752,9 +351752,14 @@
           "at": "2027-01-02T05:02Z",
           "by": "codex",
           "what": "blocked: parked for Chief: repair delivered in WW2 PR #916 and spend OWB PR #2548; independent non-producer review J7851 must disposition raw voice-gate flags before VO acceptance and merges"
+        },
+        {
+          "at": "2027-01-02T05:40Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2027-01-02T06:15:00Z"
         }
       ],
-      "remaining_action": "Independent reviewer checks the repaired take and raw gate findings; Chief then decides VO acceptance and both PRs",
+      "remaining_action": "Finish independent review J7851, then decide voice acceptance and the two record merges; check its outcome at 06:15 UTC",
       "due": "2027-01-05T18:00:00Z",
       "kind": "vo",
       "plain": "Reads one sentence of the U-505 film again and joins it in",
@@ -351774,7 +351779,12 @@
       },
       "taskKeys": [
         "WW2:039"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J7851 delivers its independent KEEP/FIX and evidence reference for exact WW2 PR 916 head 9438b47a; elected Chief then decides all raw gate flags, VO acceptance and both PR merges. J7851 is already claimed by claudecode; do not duplicate or delay it.",
+        "check_at": "2027-01-02T06:15:00Z"
+      }
     },
     {
       "id": "J7844",
