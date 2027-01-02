@@ -349626,10 +349626,10 @@
       "stage": "script",
       "after": "J7818",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2027-01-02T03:23Z",
+      "eta": "2027-01-02T04:08Z",
       "created_by": "claude",
       "created_at": "2027-01-02T00:52Z",
       "result": "",
@@ -349713,6 +349713,11 @@
           "at": "2027-01-02T03:23Z",
           "by": "codex",
           "what": "reopened: Chief decision now recorded and merged in WW2 PR 911 (8c6172ce): KEEP and lock exact v07; follow-up J7827 after this review. Reopen solely to claim and close this resolved review, preserving worker completion history."
+        },
+        {
+          "at": "2027-01-02T03:23Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief reads PR 909 and decides exact-hash script lock",
@@ -349736,7 +349741,15 @@
       "model": "gpt-6-astra",
       "taskKeys": [
         "WW2:039"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2027-01-02T03:23Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J7820",
