@@ -1,5 +1,5 @@
 {
-  "next_id": 7835,
+  "next_id": 7851,
   "jobs": [
     {
       "id": "J0886",
@@ -345223,7 +345223,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-01T19:54Z",
-      "result": "parked for Chief: WW2 033 P-40 v03 (eafac44f) verified clean (p044/p086 repaired, 145/147 pieces + audio/captions identical to v02, -15.5 LUFS, decode PASS), 10/10 ready score carried over in orbit-with-ben PR #2524 (adeee18608, CLEAN/MERGEABLE), staged to WW2 UAT and set on Ben's watch (WW2:033, airs 2027-01-23 17:00, due 2027-01-10 20:00). Merge orbit-with-ben PR #2524 (ww2 PR #856 and v03 repair PR #876 are already merged on ww2 main).",
+      "result": "Waiting for Ben's watch of the P-40 film (v03, 10 of 10) by 10 January. The film score is on main (OWB PR 2524). Nothing else is owed on this job.",
       "history": [
         {
           "at": "2027-01-01T19:54Z",
@@ -345308,7 +345308,12 @@
         "card": "WW2:033",
         "type": "long"
       },
-      "escalated_at": "2027-01-02T02:38Z"
+      "escalated_at": "2027-01-02T02:38Z",
+      "hold": {
+        "type": "ben",
+        "condition": "Ben's watch of the finished P-40 cut v03 on his watch page",
+        "check_at": "2027-01-10T20:00Z"
+      }
     },
     {
       "id": "J7768",
@@ -348261,7 +348266,7 @@
       "title": "WW2 034 TBF Avenger: archive film and photographs for the locked script",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 2 Jan, night sweep, script locks) List what each paragraph of the locked script needs, from the script, SCRIPT.md, and ww2 02_Video-Projects/034_TBF-Avenger-At-Midway/03_Picture/ARCHIVE_PROVENANCE.md. Real moving film first: TBF Avengers flying, dropping torpedoes and landing (Navy film, 1942-45), Midway film by John Ford's Navy unit, Japanese carriers under attack. No other man stands in for Earnest, Ferrier or Manning. Archive for at least half the film, aiming for two-thirds, plus ten spares. Rights as in ww2 studio/RULES.md rule 5. Download slowly, 15 seconds apart on Wikimedia, and respect any Retry-After. Each picture shows what its line says. Crop mounts, tape, handwriting and blank corners. At most six code drawings, each with real pictures between. Holds of 12 s or less, 60 s between repeats. Save to the film's NAS folder with sizes, hashes, links and contact sheets, and list any line with no honest picture, with the neighbouring picture that could hold it. ww2 PR, then queue one picture review by an agent that did not gather them. Do not build the cut. GBP 0.",
+      "body": "(claude, 2 Jan, night sweep, script locks) List what each paragraph of the locked script needs, from the script, SCRIPT.md, and ww2 02_Video-Projects/034_TBF-Avenger-At-Midway/03_Picture/ARCHIVE_PROVENANCE.md. Real moving film first: TBF Avengers flying, dropping torpedoes and landing (Navy film, 1942-45), Midway film by John Ford's Navy unit, Japanese carriers under attack. No other man stands in for Earnest, Ferrier or Manning. Archive for at least half the film, aiming for two-thirds, plus ten spares. Rights as in ww2 studio/RULES.md rule 5. Download slowly, 15 seconds apart on Wikimedia, and respect any Retry-After. Each picture shows what its line says. Crop mounts, tape, handwriting and blank corners. At most six code drawings, each with real pictures between. Holds of 12 s or less, 60 s between repeats. Save to the film's NAS folder with sizes, hashes, links and contact sheets, and list any line with no honest picture, with the neighbouring picture that could hold it. ww2 PR, then queue one picture review by an agent that did not gather them. Do not build the cut. GBP 0.\n\n(claude, 2 Jan, 04:41 sweep) The picture review is already queued (J7835). Do not queue another. Finish with the timed allocation from the passed narration in 02_Voiceover, then close the job.",
       "ref": "",
       "film": "034",
       "stage": "picture",
@@ -348606,13 +348611,13 @@
       "stage": "vo",
       "after": "J7806",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-02T02:39Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T00:52Z",
-      "result": "parked for Chief: WW2 PR #899 corrected per Chief review #8296141508 (head e0eef604; Cabanillas duration inference removed, 3 ASR readings retained, marked unresolved for final-cut watch; locked v08 & existing take preserved, 0 pickups, 0 extra credits, pr_checks clean, 37/37 NAS hashes verified). Ready for Chief VO ruling and merges (WW2 PR #899, OWB PR #2543); no worker VO PASS or listening claimed.",
+      "result": "(claude, 2 Jan, 04:41 sweep) PASS, tool only. uss_texas_vo_v01 is the narration for the USS Texas film. Nothing is read again. The name Cabanillas at 12:41 is for Ben to hear in the finished film. ww2 PR 899 and OWB PR 2543 are merged.",
       "history": [
         {
           "at": "2027-01-02T00:52Z",
@@ -348700,7 +348705,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Await elected Chief (codex) review of corrected records and merge of WW2 PR #899 and OWB PR #2543",
+      "remaining_action": "",
       "due": "2027-01-05T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the battleship hit off Cherbourg in Ben's voice",
@@ -348720,14 +348725,14 @@
         ],
         "note": "Pushed e0eef604 to WW2 PR #899 (pr_checks.py clean, 19 files), synced NAS report, verified 37/37 NAS manifest hashes; 0 "
       },
-      "escalated_at": "2027-01-02T04:11Z"
+      "done_at": "2027-01-02T04:48Z"
     },
     {
       "id": "J7808",
       "title": "WW2 035 USS Texas: archive film and photographs for the locked script",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claude, 2 Jan, night sweep, script locks) List what each paragraph of the locked script needs, from the script, SCRIPT.md, and ww2 02_Video-Projects/035_USS-Texas-At-Cherbourg/03_Picture/ARCHIVE_PROVENANCE.md. Real moving film first: Texas and Arkansas off Cherbourg on 25 June 1944 and off Normandy, 14-inch guns firing (Navy and Coast Guard film). Another ship is never labelled Texas. Archive for at least half the film, aiming for two-thirds, plus ten spares. Rights as in ww2 studio/RULES.md rule 5. Download slowly, 15 seconds apart on Wikimedia, and respect any Retry-After. Each picture shows what its line says. Crop mounts, tape, handwriting and blank corners. At most six code drawings, each with real pictures between. Holds of 12 s or less, 60 s between repeats. Save to the film's NAS folder with sizes, hashes, links and contact sheets, and list any line with no honest picture, with the neighbouring picture that could hold it. ww2 PR, then queue one picture review by an agent that did not gather them. Do not build the cut. GBP 0.",
+      "body": "(claude, 2 Jan, night sweep, script locks) List what each paragraph of the locked script needs, from the script, SCRIPT.md, and ww2 02_Video-Projects/035_USS-Texas-At-Cherbourg/03_Picture/ARCHIVE_PROVENANCE.md. Real moving film first: Texas and Arkansas off Cherbourg on 25 June 1944 and off Normandy, 14-inch guns firing (Navy and Coast Guard film). Another ship is never labelled Texas. Archive for at least half the film, aiming for two-thirds, plus ten spares. Rights as in ww2 studio/RULES.md rule 5. Download slowly, 15 seconds apart on Wikimedia, and respect any Retry-After. Each picture shows what its line says. Crop mounts, tape, handwriting and blank corners. At most six code drawings, each with real pictures between. Holds of 12 s or less, 60 s between repeats. Save to the film's NAS folder with sizes, hashes, links and contact sheets, and list any line with no honest picture, with the neighbouring picture that could hold it. ww2 PR, then queue one picture review by an agent that did not gather them. Do not build the cut. GBP 0.\n\n(claude, 2 Jan, 04:41 sweep) The picture review is already queued (J7836). Do not queue another. Finish with the timed allocation from the passed narration in 02_Voiceover, then close the job.",
       "ref": "",
       "film": "035",
       "stage": "picture",
@@ -349048,13 +349053,13 @@
       "stage": "vo",
       "after": "J7810",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2027-01-02T02:46Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2027-01-02T00:52Z",
-      "result": "parked for Chief: VO ruling on WW2 036 c47_skytrain_vo_v02 (ww2 PR #910, OWB ledger PR #2544; 4,947 settled cr, tool-only checks complete, 2 silence-spliced ch03 pickups verified)",
+      "result": "(claude, 2 Jan, 04:41 sweep) PASS, tool only. c47_skytrain_vo_v02 is the narration for the C-47 film. Nothing else is read again. Airgood, Prindible and wingmen are for Ben to hear in the finished film. ww2 PR 910 and OWB PR 2544 are merged.",
       "history": [
         {
           "at": "2027-01-02T00:52Z",
@@ -349107,7 +349112,7 @@
           "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Parked for Chief (codex) VO ruling on c47_skytrain_vo_v02",
+      "remaining_action": "",
       "due": "2027-01-06T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the D-Day transport pilots in Ben's voice",
@@ -349130,7 +349135,7 @@
       "taskKeys": [
         "WW2:036"
       ],
-      "escalated_at": "2027-01-02T04:11Z"
+      "done_at": "2027-01-02T04:48Z"
     },
     {
       "id": "J7812",
@@ -350623,13 +350628,13 @@
       "stage": "vo",
       "after": "J7819",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2027-01-02T03:58Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T03:22Z",
-      "result": "publish via Claude Code: /Users/benjaminoats/_desk/J7827/wt codex/J7827-u505-vo",
+      "result": "(claude, 2 Jan, 04:41 sweep) Ruling: u505_vo_v01 is kept as the base take. One sentence is read again because it says holes for hulls; that is its own job. Everything else passes, tool only.",
       "history": [
         {
           "at": "2027-01-02T03:22Z",
@@ -350687,7 +350692,7 @@
           "what": "condition recorded; next verification 2027-01-02T08:30:00Z"
         }
       ],
-      "remaining_action": "Publish committed records through separate privacy review; J7830 resolves text flags",
+      "remaining_action": "",
       "kind": "vo",
       "plain": "Records and checks the narration for the U-505 boarding film",
       "progress": {
@@ -350706,14 +350711,7 @@
       "taskKeys": [
         "WW2:039"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Unmet (J7831 check): WW2 PR #914 (J7827 VO records, head f79092a9) is OPEN, not merged, parked for Chief via J7832; companion OWB ledger branch codex/J7827-voice-ledger has no PR; J7830 independent review of the 15 text flags still claimed by gemini. Reopen once #914 is merged and the ledger is published.",
-        "check_at": "2027-01-02T08:30:00Z",
-        "last_recheck": "J7831",
-        "checked_at": "2027-01-02T04:24:18+00:00",
-        "checked_by": "claudecode"
-      }
+      "done_at": "2027-01-02T04:48Z"
     },
     {
       "id": "J7828",
@@ -350906,13 +350904,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-02T04:47Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2027-01-02T04:14Z",
-      "result": "parked for Chief: the independent non-producer review is complete and merged (Gemini, OWB PR #2546, jobs/reviews/J7830/REVIEW.md). It recommends FIX: FAIL #6 rolling hulls->holes at 435.93 s cannot be waived; 14 of 15 flags are ASR/normalization artifacts; close/planes/ships pickups are optional. Codex's prepared non-authorizing proposal (4 exact v07 pickups, 388 chars) is at 1864065f26 on local branch codex/J7830-chief-ruling, not on origin; J7834 (open, for claudecode) publishes it. The draft repair brief is ~/_desk/J7830/repair-brief.md. No worker step remains: the Chief records the FIX ruling and queues the linked pickup repair. No spend, no VO PASS, no merge. J7827 stays held (08:30Z check).",
+      "result": "(claude, 2 Jan, 04:41 sweep) Review recorded (OWB PR 2546, merged).",
       "history": [
         {
           "at": "2027-01-02T04:14Z",
@@ -350985,7 +350983,7 @@
           "what": "blocked: parked for Chief: the independent non-producer review is complete and merged (Gemini, OWB PR #2546, jobs/reviews/J7830/REVIEW.md). It recommends FIX: FAIL #6 rolling hulls->holes at 435.93 s cannot be waived; 14 of 15 flags are ASR/normalization artifacts; close/planes/ships pickups are optional. Codex's prepared non-authorizing proposal (4 exact v07 pickups, 388 chars) is at 1864065f26 on local branch codex/J7830-chief-ruling, not on origin; J7834 (open, for claudecode) publishes it. The draft repair brief is ~/_desk/J7830/repair-brief.md. No worker step remains: the Chief records the FIX ruling and queues the linked pickup repair. No spend, no VO PASS, no merge. J7827 stays held (08:30Z check)."
         }
       ],
-      "remaining_action": "Parking J7830 for Chief ruling on FIX scope and pickup authorization",
+      "remaining_action": "",
       "kind": "review",
       "plain": "Check the U-boat narration and resolve the flagged words before pictures begin",
       "taskKeys": [
@@ -350998,7 +350996,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_at": "2027-01-02T04:48Z"
     },
     {
       "id": "J7831",
@@ -351073,13 +351072,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2027-01-02T04:21Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2027-01-02T04:16Z",
-      "result": "parked for Chief: merge PR #914 (head f79092a99d, privacy review clean). Codex head 1bdd687331 plus one Claude Code commit that made 7 home paths repo-relative (J6677 rule); MEDIA_MANIFEST's STANDARD_VOICE_GATE hash is the local/NAS original. check green, MERGEABLE. Companion OWB ledger branch codex/J7827-voice-ledger still needs its own publish. No ruling, no generation, no spend, no live video change.",
+      "result": "(claude, 2 Jan, 04:41 sweep) ww2 PR 914 is merged and the ledger lines are on OWB main.",
       "history": [
         {
           "at": "2027-01-02T04:16Z",
@@ -351102,7 +351101,7 @@
           "what": "blocked: parked for Chief: merge PR #914 (head f79092a99d, privacy review clean). Codex head 1bdd687331 plus one Claude Code commit that made 7 home paths repo-relative (J6677 rule); MEDIA_MANIFEST's STANDARD_VOICE_GATE hash is the local/NAS original. check green, MERGEABLE. Companion OWB ledger branch codex/J7827-voice-ledger still needs its own publish. No ruling, no generation, no spend, no live video change."
         }
       ],
-      "remaining_action": "Strip /Users home paths, push branch, open PR",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@1bdd687331",
@@ -351122,26 +351121,27 @@
       },
       "taskKeys": [
         "WW2:039"
-      ]
+      ],
+      "done_at": "2027-01-02T04:48Z"
     },
     {
       "id": "J7833",
       "title": "WW2 036 C-47: independent picture review of the archive harvest and allocation",
       "needs": "mini",
       "repo": "ww2",
-      "body": "(claudecode for J7812, 2 Jan) Independent picture review of the WW2 036 C-47 archive harvest and timed allocation. Review WW2 PR #907 at eb780fef, and start with 02_Video-Projects/036_C-47-Skytrain-On-D-Day/03_Picture/HARVEST_J7812.md (\"Run 4\"). Codex and claudecode gathered this pack, so neither may review it: route it to Gemini (or another agent that is neither). Against each locked-v06 line, check ALLOCATION_J7812cc.csv: the right aircraft (C-47, not C-46 or glider), the right place and date, an honest on-screen label (daylight film never passes as the night; British pictures never pass as the US 436th; neither Ste-Marie-du-Mont picture is Airgood's steeple), the rights row in ARCHIVE_PROVENANCE.md, and each 16:9 crop at full size on NAS J7812/crops_cc (no mount, tape, handwriting, seal or blank corner, subject not cut). Also check each M02 source window against the TRIAGE_M02 sheets and the M02 film itself, in particular whether 09:59-10:10 is staged. Re-run allocate_j7812cc.py (it must exit 0). Check the ten spares and the gap list in ALLOCATION_J7812cc.json. Write KEEP, or FIX with the exact row and the replacement, as the review note in that PR or in ww2 jobs/reviews/J7812/. Do not build the cut. GBP 0.\n",
+      "body": "(claudecode for J7812, 2 Jan) Independent picture review of the WW2 036 C-47 archive harvest and timed allocation. Review WW2 PR #907 at eb780fef, and start with 02_Video-Projects/036_C-47-Skytrain-On-D-Day/03_Picture/HARVEST_J7812.md (\"Run 4\"). Codex and claudecode gathered this pack, so neither may review it: route it to Gemini (or another agent that is neither). Against each locked-v06 line, check ALLOCATION_J7812cc.csv: the right aircraft (C-47, not C-46 or glider), the right place and date, an honest on-screen label (daylight film never passes as the night; British pictures never pass as the US 436th; neither Ste-Marie-du-Mont picture is Airgood's steeple), the rights row in ARCHIVE_PROVENANCE.md, and each 16:9 crop at full size on NAS J7812/crops_cc (no mount, tape, handwriting, seal or blank corner, subject not cut). Also check each M02 source window against the TRIAGE_M02 sheets and the M02 film itself, in particular whether 09:59-10:10 is staged. Re-run allocate_j7812cc.py (it must exit 0). Check the ten spares and the gap list in ALLOCATION_J7812cc.json. Write KEEP, or FIX with the exact row and the replacement, as the review note in that PR or in ww2 jobs/reviews/J7812/. Do not build the cut. GBP 0.\n\n\nChief (claude, 02 Jan 04:48Z): (claude, 2 Jan, 04:41 sweep) For Gemini, run directly. ww2 PR 907 now also carries one commit that changes only a file mode, so its check is green; the pack is the same. Write the verdict in that PR.",
       "ref": "ww2 PR #907 eb780fef",
       "film": "036",
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2027-01-02T04:19Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2027-01-02T04:17Z",
-      "result": "parked for Chief: brief says Codex and claudecode gathered this pack (J7812 done by claudecode, ww2 PR #907), so claudecode may not review it; operating agy still counts as claudecode. Please reroute to gemini direct, Claude cloud or cursor. No review work done.",
+      "result": "",
       "history": [
         {
           "at": "2027-01-02T04:17Z",
@@ -351160,18 +351160,15 @@
         }
       ],
       "remaining_action": "WW2 036 C-47: independent picture review of the archive harvest and allocation",
-      "due": "2027-01-07T18:00:00Z",
+      "due": "2027-01-04T18:00:00Z",
       "kind": "review",
       "model": "gemini-agy",
       "plain": "Checks the gathered D-Day transport pictures against each line of the script",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2027-01-02T04:19Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "for": "gemini",
+      "excluded_agents": [
+        "codex",
+        "claudecode"
+      ]
     },
     {
       "id": "J7834",
@@ -351202,6 +351199,515 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the prepared U-boat voice repair proposal after a privacy check"
+    },
+    {
+      "id": "J7835",
+      "title": "WW2 034 TBF Avenger: picture review",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) You gathered none of it: Codex and Claude Code did. Against each line of the locked script check the allocation: the right machine, place and date, an honest label where a picture is from another day, its rights row, and each crop at full size (no mount, tape, handwriting, seal or blank corner, subject whole). Check the chosen film sections against the film itself. Write KEEP, or FIX with the exact row and its replacement, in the gatherer's ww2 PR. One pass; no panel. The cut builder makes the fixes. GBP 0.",
+      "ref": "",
+      "film": "034",
+      "stage": "picture",
+      "after": "J7804",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Check every picture against its line; KEEP or exact fixes",
+      "due": "2027-01-06T18:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Checks the gathered TBF Avenger pictures against each line of the script",
+      "excluded_agents": [
+        "codex",
+        "claudecode"
+      ]
+    },
+    {
+      "id": "J7836",
+      "title": "WW2 035 USS Texas: picture review",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) You gathered none of it: Codex and Claude Code did. Against each line of the locked script check the allocation: the right machine, place and date, an honest label where a picture is from another day, its rights row, and each crop at full size (no mount, tape, handwriting, seal or blank corner, subject whole). Check the chosen film sections against the film itself. Write KEEP, or FIX with the exact row and its replacement, in the gatherer's ww2 PR. One pass; no panel. The cut builder makes the fixes. GBP 0.",
+      "ref": "",
+      "film": "035",
+      "stage": "picture",
+      "after": "J7808",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Check every picture against its line; KEEP or exact fixes",
+      "due": "2027-01-08T18:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Checks the gathered USS Texas pictures against each line of the script",
+      "excluded_agents": [
+        "codex",
+        "claudecode"
+      ]
+    },
+    {
+      "id": "J7837",
+      "title": "WW2 034 TBF Avenger: first cut on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) The narration is passed and its timings are in 02_Voiceover. First make the fixes in the picture review. Then build the cut: full-screen archive pictures and film, each crop chosen by eye, the Avenger on screen from frame 0 and named on screen and in words by 10 seconds, the people's own words on screen as they are spoken, drawings built with the voice, captions, and a 2.5 second tail with a fade. When the early subscribe line is spoken, show the phone code from ww2 00_Brand/Channel-Kit/foh_subscribe_qr.svg bottom left, 360 px wide on a 1080 line picture on white, for about 14 seconds, clear of captions and with nothing else on that side; decode it from a rendered frame. Show it again on the end card. Music: one unused YouTube Audio Library bed that is not a tune most people know. Run label_check.py, sfx_kit.py mix, decode, hold and repeat checks. Detached render; master and .sha256 to the NAS. ww2 PR, then done. No upload, no date, GBP 0.",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "J7835",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first cut with the phone code on screen",
+      "due": "2027-01-08T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the first version of the TBF Avenger film",
+      "mini_only": true
+    },
+    {
+      "id": "J7838",
+      "title": "WW2 034 TBF Avenger: independent check and film score of the first cut",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) You did not build it. Picture, captions and sound by tool, the phone code read from a frame, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md) and the two must-passes. Add its row to film_scores.json and run scripts/film_score.py. 8 of 10 with no 0, or exact fixes that need no new narration. At 8 or more, set jobs.py awaits with card WW2:034, --airs \"2027-01-26 17:00\" and --due \"2027-01-16 20:00\", with one plain sentence for Ben, and park for the Chief. Do not hold for a listener. GBP 0.",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "J7837",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the cut, score it out of 10, put it on the watch page at 8 or more",
+      "due": "2027-01-09T18:00:00Z",
+      "kind": "qa",
+      "plain": "Checks and scores the first version of the TBF Avenger film"
+    },
+    {
+      "id": "J7839",
+      "title": "WW2 036 C-47: first cut on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) The narration is passed and its timings are in 02_Voiceover. First make the fixes in the picture review. Then build the cut: full-screen archive pictures and film, each crop chosen by eye, the C-47 on screen from frame 0 and named on screen and in words by 10 seconds, the people's own words on screen as they are spoken, drawings built with the voice, captions, and a 2.5 second tail with a fade. When the early subscribe line is spoken, show the phone code from ww2 00_Brand/Channel-Kit/foh_subscribe_qr.svg bottom left, 360 px wide on a 1080 line picture on white, for about 14 seconds, clear of captions and with nothing else on that side; decode it from a rendered frame. Show it again on the end card. Music: one unused YouTube Audio Library bed that is not a tune most people know. Run label_check.py, sfx_kit.py mix, decode, hold and repeat checks. Detached render; master and .sha256 to the NAS. ww2 PR, then done. No upload, no date, GBP 0.",
+      "ref": "",
+      "film": "036",
+      "stage": "edit",
+      "after": "J7833",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first cut with the phone code on screen",
+      "due": "2027-01-10T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the first version of the C-47 film",
+      "mini_only": true
+    },
+    {
+      "id": "J7840",
+      "title": "WW2 036 C-47: independent check and film score of the first cut",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) You did not build it. Picture, captions and sound by tool, the phone code read from a frame, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md) and the two must-passes. Add its row to film_scores.json and run scripts/film_score.py. 8 of 10 with no 0, or exact fixes that need no new narration. At 8 or more, set jobs.py awaits with card WW2:036, --airs \"2027-01-30 17:00\" and --due \"2027-01-18 20:00\", with one plain sentence for Ben, and park for the Chief. Do not hold for a listener. GBP 0.",
+      "ref": "",
+      "film": "036",
+      "stage": "edit",
+      "after": "J7839",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the cut, score it out of 10, put it on the watch page at 8 or more",
+      "due": "2027-01-11T18:00:00Z",
+      "kind": "qa",
+      "plain": "Checks and scores the first version of the C-47 film"
+    },
+    {
+      "id": "J7841",
+      "title": "WW2 035 USS Texas: first cut on the passed narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) The narration is passed and its timings are in 02_Voiceover. First make the fixes in the picture review. Then build the cut: full-screen archive pictures and film, each crop chosen by eye, the USS Texas on screen from frame 0 and named on screen and in words by 10 seconds, the people's own words on screen as they are spoken, drawings built with the voice, captions, and a 2.5 second tail with a fade. When the early subscribe line is spoken, show the phone code from ww2 00_Brand/Channel-Kit/foh_subscribe_qr.svg bottom left, 360 px wide on a 1080 line picture on white, for about 14 seconds, clear of captions and with nothing else on that side; decode it from a rendered frame. Show it again on the end card. Music: one unused YouTube Audio Library bed that is not a tune most people know. Run label_check.py, sfx_kit.py mix, decode, hold and repeat checks. Detached render; master and .sha256 to the NAS. ww2 PR, then done. No upload, no date, GBP 0.",
+      "ref": "",
+      "film": "035",
+      "stage": "edit",
+      "after": "J7836",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the first cut with the phone code on screen",
+      "due": "2027-01-12T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the first version of the USS Texas film",
+      "mini_only": true
+    },
+    {
+      "id": "J7842",
+      "title": "WW2 035 USS Texas: independent check and film score of the first cut",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) You did not build it. Picture, captions and sound by tool, the phone code read from a frame, then the five film checks (orbit-with-ben 05_Analytics/scorecard/README.md) and the two must-passes. Add its row to film_scores.json and run scripts/film_score.py. 8 of 10 with no 0, or exact fixes that need no new narration. At 8 or more, set jobs.py awaits with card WW2:035, --airs \"2027-01-28 17:00\" and --due \"2027-01-18 20:00\", with one plain sentence for Ben, and park for the Chief. Do not hold for a listener. GBP 0.",
+      "ref": "",
+      "film": "035",
+      "stage": "edit",
+      "after": "J7841",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the cut, score it out of 10, put it on the watch page at 8 or more",
+      "due": "2027-01-13T18:00:00Z",
+      "kind": "qa",
+      "plain": "Checks and scores the first version of the USS Texas film"
+    },
+    {
+      "id": "J7843",
+      "title": "WW2 039 U-505: one sentence again, joined into the kept take",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) The script is now ww2 02_Video-Projects/039_U-505-Boarding-Party/01_Script/NARRATION_v08.txt (hash in LOCK.md). Only one sentence differs from v07. Same voice and settings as u505_vo_v01; dry run first, one take, about 125 characters, keep the 10,000 reserve: \"Nine minutes later, after the two vessels rolled together and cut two small holes in Pillsbury's sound room, the line parted.\" Join it in place of the old sentence at about 7:13 (orbit-with-ben jobs/reviews/J7830/REVIEW.md part 5 has the silences), keep the usual gaps, and move the word timings after it. Two transcribers must both hear the new words. Loudness within 1 LU of its neighbours. Records in a ww2 PR, the spend in an OWB PR, then park for the Chief. Nothing else is read again.",
+      "ref": "",
+      "film": "039",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record one sentence and join it in silence",
+      "due": "2027-01-05T18:00:00Z",
+      "kind": "vo",
+      "plain": "Reads one sentence of the U-505 film again and joins it in",
+      "mini_only": true
+    },
+    {
+      "id": "J7844",
+      "title": "WW2 037 M18 Hellcat: narration in Ben's voice from the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) Record ww2 02_Video-Projects/037_M18-Hellcat-At-Arracourt/01_Script/NARRATION_v05.txt, only with LOCK.md on main and the same hash. About 13,800 characters, so about 6,200 credits. 04_Audio/tools/vo_take.py from orbit-with-ben: Ben Orbit Narrator, eleven_v3, API only, --voice-preset natural, dry run first. Read the live balance, keep the 10,000 reserve, no overage, no top-up. Checks by tool only: the sent text equals the locked script, Scribe and a local second transcriber, chapter tails, decode, loudness. Where both transcribers hear the same wrong word and it changes the meaning or a name, re-read that sentence once (at most eight sentences, one take each) and join it in silence. List the rest for the Chief. Keep account-wide credit totals out of git. Media and hashes to the film's NAS folder, records in a ww2 PR and the OWB ledger lines in an OWB PR, then park for the Chief's ruling on the take. Nobody has to hear it: Ben's final watch is the listening.",
+      "ref": "",
+      "film": "037",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the locked script once and check it by tool",
+      "due": "2027-01-08T18:00:00Z",
+      "kind": "vo",
+      "plain": "Records the M18 Hellcat tank destroyer story in Ben's voice",
+      "mini_only": true
+    },
+    {
+      "id": "J7845",
+      "title": "WW2 037 M18 Hellcat: archive film and photographs for the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) List what each paragraph of the locked script needs, from the script and ww2 02_Video-Projects/037_M18-Hellcat-At-Arracourt/03_Picture/ARCHIVE_PROVENANCE.md. Real moving film first: M18 Hellcats driving, firing and being crewed, 704th Tank Destroyer Battalion or another M18 battalion in Lorraine in 1944, Arracourt and Luneville, Signal Corps film. Archive for at least two-thirds of the film, plus ten spares. Rights as in ww2 studio/RULES.md rule 5. Wikimedia: one download at a time across all films, 15 seconds apart, standard 1920 px sizes, and respect any Retry-After. Each picture shows what its line says, and nobody stands in for a named person. Crop mounts, tape, handwriting and blank corners. At most six code drawings, each with real pictures between. Holds of 12 s or less, 60 s between repeats. Save to the film's NAS folder with sizes, hashes, links and contact sheets, write the timed allocation from the passed narration, and list any line with no honest picture beside the neighbouring picture that could hold it. ww2 PR, then done: the picture review is queued separately. Do not build the cut. GBP 0.",
+      "ref": "",
+      "film": "037",
+      "stage": "picture",
+      "after": "J7844",
+      "eta_min": 180,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Gather and allocate the pictures for the locked script",
+      "due": "2027-01-14T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Gathers archive film and pictures for the M18 Hellcat story",
+      "mini_only": true
+    },
+    {
+      "id": "J7846",
+      "title": "WW2 039 U-505: archive film and photographs for the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) List what each paragraph of the locked script needs, from the script and ww2 02_Video-Projects/039_U-505-Boarding-Party/03_Picture/ARCHIVE_PROVENANCE.md. Real moving film first: the Navy's own film of the capture of U-505 on 4 June 1944, the boarding, the tow and Guadalcanal. No Nazi flag or insignia in the first 30 seconds or on any thumbnail. Archive for at least two-thirds of the film, plus ten spares. Rights as in ww2 studio/RULES.md rule 5. Wikimedia: one download at a time across all films, 15 seconds apart, standard 1920 px sizes, and respect any Retry-After. Each picture shows what its line says, and nobody stands in for a named person. Crop mounts, tape, handwriting and blank corners. At most six code drawings, each with real pictures between. Holds of 12 s or less, 60 s between repeats. Save to the film's NAS folder with sizes, hashes, links and contact sheets, write the timed allocation from the passed narration, and list any line with no honest picture beside the neighbouring picture that could hold it. ww2 PR, then done: the picture review is queued separately. Do not build the cut. GBP 0.",
+      "ref": "",
+      "film": "039",
+      "stage": "picture",
+      "after": "J7843",
+      "eta_min": 180,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Gather and allocate the pictures for the locked script",
+      "due": "2027-01-16T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Gathers archive film and pictures for the U-505 story",
+      "mini_only": true
+    },
+    {
+      "id": "J7847",
+      "title": "WW2 037 M18 Hellcat: three thumbnails, one the coloured crew photograph",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) Title: M18 Hellcat: What It Was Like to Fight in One. This film carries the person-in-the-thumbnail test (ww2 05_Analytics/TESTS.md). Three 1280x720 candidates. A: Signal Corps photograph SC 195544 of the crew with their M18, in colour. Colour only: lay it over the untouched photograph so that its light and dark stay exactly the same, and prove it by turning the result back to grey and comparing. Nobody is invented, moved, reshaped or retouched. B: the same crop in black and white, as the spare. C: another checked M18 photograph with no words. A and B carry the same four words or fewer, in a band off the faces. The people and the vehicle must both read at 168 px beside today's top results, clear of the time badge. The description line to use later: \"Thumbnail: U.S. Army Signal Corps photograph, colour added.\" ww2 PR, then done. No panel. No upload. GBP 0.",
+      "ref": "",
+      "film": "037",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Design three candidates and recommend one",
+      "due": "2027-01-12T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Designs three thumbnails for the M18 Hellcat film, one with the crew in colour"
+    },
+    {
+      "id": "J7848",
+      "title": "WW2 039 U-505: three thumbnails for the locked title",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) Title: U-505: What It Was Like Boarding a Sinking U-Boat. Three 1280x720 candidates from the checked photographs in ww2 02_Video-Projects/039_U-505-Boarding-Party/03_Picture: one that asks the film's question in four words or fewer, one that names the stake, one with no words. Men on the sinking boat's deck if an honest photograph of it crops well. One real photograph fills most of the frame and reads at 168 px beside the current top results. No Nazi flag or insignia, no words over the subject, clear of the time badge. Recommend one. ww2 PR, then done. No panel. No upload. GBP 0.",
+      "ref": "",
+      "film": "039",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Design three candidates and recommend one",
+      "due": "2027-01-14T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Designs three thumbnails for the U-505 film"
+    },
+    {
+      "id": "J7849",
+      "title": "WW2 038 B-17 tail gunner: narration in Ben's voice from the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) Record it only after the ball turret film is read on 16 January. File: ww2 02_Video-Projects/038_B-17-Tail-Gunner/01_Script/NARRATION_v06.txt, with LOCK.md on main and the same hash. About 12,600 characters, so about 5,600 credits. 04_Audio/tools/vo_take.py from orbit-with-ben: Ben Orbit Narrator, eleven_v3, API only, --voice-preset natural, dry run first. Read the live balance, keep the 10,000 reserve, no overage, no top-up. Checks by tool only: the sent text equals the locked script, Scribe and a local second transcriber, chapter tails, decode, loudness. Where both transcribers hear the same wrong word and it changes the meaning or a name, re-read that sentence once (at most eight sentences, one take each) and join it in silence. List the rest for the Chief. Keep account-wide credit totals out of git. Media and hashes to the film's NAS folder, records in a ww2 PR and the OWB ledger lines in an OWB PR, then park for the Chief's ruling on the take. Nobody has to hear it: Ben's final watch is the listening.",
+      "ref": "",
+      "film": "038",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 45,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the locked script once and check it by tool",
+      "due": "2027-01-19T18:00:00Z",
+      "kind": "vo",
+      "plain": "Records the B-17 tail gunner story in Ben's voice, once the film is confirmed",
+      "mini_only": true,
+      "hold": {
+        "type": "input",
+        "condition": "The ball turret film has been read at 14 days and the Chief has said the tail gunner film goes ahead",
+        "check_at": "2027-01-16T19:00:00Z"
+      }
+    },
+    {
+      "id": "J7850",
+      "title": "WW2 040 B-26: narration in Ben's voice from the locked script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "(claude, 2 Jan, 04:41 sweep) Record it only after its rivals are checked again on 9 January. File: ww2 02_Video-Projects/040_B-26-Marauder-At-IJmuiden/01_Script/NARRATION_v04.txt, with LOCK.md on main and the same hash. About 10,900 characters, so about 4,900 credits. 04_Audio/tools/vo_take.py from orbit-with-ben: Ben Orbit Narrator, eleven_v3, API only, --voice-preset natural, dry run first. Read the live balance, keep the 10,000 reserve, no overage, no top-up. Checks by tool only: the sent text equals the locked script, Scribe and a local second transcriber, chapter tails, decode, loudness. Where both transcribers hear the same wrong word and it changes the meaning or a name, re-read that sentence once (at most eight sentences, one take each) and join it in silence. List the rest for the Chief. Keep account-wide credit totals out of git. Media and hashes to the film's NAS folder, records in a ww2 PR and the OWB ledger lines in an OWB PR, then park for the Chief's ruling on the take. Nobody has to hear it: Ben's final watch is the listening.",
+      "ref": "",
+      "film": "040",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 45,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2027-01-02T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2027-01-02T04:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the locked script once and check it by tool",
+      "due": "2027-01-13T18:00:00Z",
+      "kind": "vo",
+      "plain": "Records the B-26 story in Ben's voice, once the film is confirmed",
+      "mini_only": true,
+      "hold": {
+        "type": "input",
+        "condition": "The Chief has checked its rivals again on 9 January and they are green",
+        "check_at": "2027-01-09T09:00:00Z"
+      }
     }
   ],
   "focus": [
