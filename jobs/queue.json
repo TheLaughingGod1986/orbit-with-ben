@@ -351736,17 +351736,22 @@
           "at": "2027-01-02T05:10Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Recorded m18_hellcat_vo_v01 (999.76 s, -19.5 LUFS, Scribe 97.79%, 46 mismatch runs, 6,084 settled cr across 9 chapters)"
+        },
+        {
+          "at": "2027-01-02T05:12Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Completed tool QA: Scribe 97.79%, Whisper base.en 96.23%, 9/9 tails & decode clean, opening timings on target (name 1.0s, Q 35-42s, story 43s); small.en spot-checks confirmed 3 concordant sentence errors (cushioned/Received/had)"
         }
       ],
-      "remaining_action": "Run local faster-whisper base.en transcription, decode/loudness/tail audit, and 2-way transcript crosscheck",
+      "remaining_action": "Check silence boundaries, record 3 bounded single-take pickups via vo_take.py, and splice in silence into m18_hellcat_vo_v02",
       "due": "2027-01-08T18:00:00Z",
       "kind": "vo",
       "plain": "Records the M18 Hellcat tank destroyer story in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2027-01-02T05:10Z",
+        "at": "2027-01-02T05:12Z",
         "by": "gemini",
         "plan": [
           "Verify lock & dry run",
@@ -351756,7 +351761,7 @@
           "Sync media & hashes to NAS",
           "Open ww2 & OWB PRs and park"
         ],
-        "note": "Recorded m18_hellcat_vo_v01 (999.76 s, -19.5 LUFS, Scribe 97.79%, 46 mismatch runs, 6,084 settled cr across 9 chapters)"
+        "note": "Completed tool QA: Scribe 97.79%, Whisper base.en 96.23%, 9/9 tails & decode clean, opening timings on target (name 1.0s"
       },
       "taskKeys": [
         "WW2:037"
