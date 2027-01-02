@@ -348559,21 +348559,36 @@
           "at": "2027-01-02T01:41Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T01:43Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Started J7808_v01 download on NAS 035/03_Picture, 15 s apart, Retry-After respected"
         }
       ],
-      "remaining_action": "Find honest pictures for every line, moving film first",
+      "remaining_action": "Slow download of 54 Commons stills and 4 Navy film reels to the NAS running detached (nohup, log ~/_desk/logs/J7808-dl.log, done file ~/_desk/logs/J7808-dl.done)",
       "due": "2027-01-06T18:00:00Z",
       "kind": "assembly",
       "plain": "Gathers the archive pictures and film for the story about the battleship hit off Cherbourg",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2027-01-02T01:41Z",
+        "of": 6,
+        "at": "2027-01-02T01:43Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Download candidate stills and reels",
+          "List each paragraph's picture needs",
+          "Inspect reels and stills, pick and crop",
+          "Find gap pictures and spares",
+          "Contact sheets, manifest, ww2 PR",
+          "Queue independent picture review"
+        ],
+        "note": "Started J7808_v01 download on NAS 035/03_Picture, 15 s apart, Retry-After respected"
+      },
+      "taskKeys": [
+        "WW2:035"
+      ]
     },
     {
       "id": "J7809",
