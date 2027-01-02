@@ -348482,17 +348482,22 @@
           "at": "2027-01-02T01:23Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Recorded single natural take uss_texas_vo_v01: 865.3 s, -19.3 LUFS, Scribe 96.05% (61 runs), 5,190 settled credits (request_history_counter)"
+        },
+        {
+          "at": "2027-01-02T01:27Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Dual-ASR (Scribe 96.05%, Whisper base.en 91.52%, small.en spot-checks), opening timing (0:36.8-0:42.0 < 0:45), decode, loudness (-19.3 LUFS), and all 8 chapter tails complete; 0 concordant wrong words, 0 pickups needed"
         }
       ],
-      "remaining_action": "Run local second transcriber, decode/loudness/tail QA, and check for agreed-error pickups",
+      "remaining_action": "Preserve media and hashes on NAS, commit sanitized records and ledger PRs, park for Chief",
       "due": "2027-01-05T12:00:00Z",
       "kind": "vo",
       "plain": "Records the story about the battleship hit off Cherbourg in Ben's voice",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2027-01-02T01:23Z",
+        "at": "2027-01-02T01:27Z",
         "by": "gemini",
         "plan": [
           "Verify lock and run dry-run",
@@ -348500,7 +348505,7 @@
           "Run second transcriber, QA, and bounded pickups",
           "Copy to NAS, open PRs, park for Chief"
         ],
-        "note": "Recorded single natural take uss_texas_vo_v01: 865.3 s, -19.3 LUFS, Scribe 96.05% (61 runs), 5,190 settled credits (requ"
+        "note": "Dual-ASR (Scribe 96.05%, Whisper base.en 91.52%, small.en spot-checks), opening timing (0:36.8-0:42.0 < 0:45), decode, l"
       },
       "taskKeys": [
         "WW2:035"
