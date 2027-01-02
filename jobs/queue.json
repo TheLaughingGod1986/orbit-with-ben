@@ -355911,25 +355911,31 @@
           "at": "2027-01-02T12:07Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2027-01-02T12:08Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Inventory complete for scratch; retained prior whole-drive top30 list. Previous checkpoint recovered 92351 MiB by removing 216 clean pushed finished worktrees. PID14174 already stopped once; no second signal. Existing J7879-nas remains running; first copy failed hash equality and retained source."
         }
       ],
-      "remaining_action": "Map MiniWork folders to job states and inspect the stalled offload",
+      "remaining_action": "Reconcile existing warning PRs and verify remaining disk-copy state",
       "due": "2027-01-02T15:00:00Z",
       "kind": "assembly",
       "plain": "Clears the Mac mini's work drive, where the films are built",
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2027-01-02T12:07Z",
+        "at": "2027-01-02T12:08Z",
         "by": "codex",
         "plan": [
           "Map disk use and job ownership",
           "Remove verified finished leftovers",
           "Add and test drive warning",
           "Record results and hand over"
-        ]
+        ],
+        "note": "Inventory complete for scratch; retained prior whole-drive top30 list. Previous checkpoint recovered 92351 MiB by removi"
       }
     },
     {
