@@ -354756,16 +354756,21 @@
           "at": "2027-01-02T10:11Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Recovered 3.5 GiB free on / by removing 5 clean pushed worktrees of done jobs; verified origin/main api/checks.js targets #2556."
+        },
+        {
+          "at": "2027-01-02T10:11Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Deployed studio-kanban prod deployment 0e6fd7c1 (main, src 90e7ebfafa, version 94eb6da9c4664b58) from clean worktree."
         }
       ],
-      "remaining_action": "Build and deploy board_site from a clean worktree of origin/main",
+      "remaining_action": "Verify live version, endpoints, deployed checks.js 2556, and check #2283 for post-09:45Z [Ben] comments",
       "due": "2027-01-02T14:00:00Z",
       "kind": "studio",
       "plain": "Updates the studio board so your taps reach the new message thread",
       "mini_only": true,
       "urgent": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
         "at": "2027-01-02T10:11Z",
         "by": "gemini",
@@ -354775,7 +354780,7 @@
           "Verify live version, endpoints, and checks.js 2556",
           "Check #2283 for post-09:45Z Ben comments and copy to #2556"
         ],
-        "note": "Recovered 3.5 GiB free on / by removing 5 clean pushed worktrees of done jobs; verified origin/main api/checks.js target"
+        "note": "Deployed studio-kanban prod deployment 0e6fd7c1 (main, src 90e7ebfafa, version 94eb6da9c4664b58) from clean worktree."
       }
     },
     {
