@@ -350571,9 +350571,14 @@
           "at": "2027-01-02T03:43Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2027-01-02T03:44Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J7829; starting verification of J7822 waiting condition"
         }
       ],
-      "remaining_action": "Verify readiness: J7828: finish lock/timing validation, final ruling and safe record merges; media rehash already verified",
+      "remaining_action": "Inspecting J7822, J7828, studio thread, PR #912 and PR #2545 to verify waiting condition",
       "kind": "review",
       "recheck_of": "J7822",
       "mini_only": true,
@@ -350590,11 +350595,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2027-01-02T03:43Z",
+        "at": "2027-01-02T03:44Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J7822, J7828 & PR/thread state",
+          "Verify waiting condition & gates",
+          "Update J7822 hold/status and finish J7829"
+        ],
+        "note": "Claimed J7829; starting verification of J7822 waiting condition"
+      },
+      "taskKeys": [
+        "WW2:034"
+      ]
     }
   ],
   "focus": [
