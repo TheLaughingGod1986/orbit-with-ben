@@ -127,7 +127,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7886 | mini | open (after J7885) | – | – | 035 edit · qa · WW2 035: independently review J7885 repair and pacing decision |  |
 | J7888 | mini | open | – | – | 039 edit · assembly · WW2 039: fix opening and Lange detour, round 1 |  |
 | J7889 | mini | open (after J7888) | – | – | 039 edit · qa · WW2 039: independently recheck corrected cut |  |
-| J7890 | mini | open | – | – | review · Verify condition for J7877 |  |
+| J7890 | mini | claimed | macbook-2 | 2027-01-02T13:46Z | review · Verify condition for J7877 |  |
 
 Recently finished:
 
