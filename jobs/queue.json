@@ -349538,9 +349538,14 @@
           "at": "2027-01-02T02:38Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2027-01-02T02:38Z",
+          "by": "codex",
+          "what": "step 1 of 5 done: Read full routing history: PR 904 c66512ff is required, Gemini authored v06, early ask already present. Restored five-step plan; no Gemini review launched."
         }
       ],
-      "remaining_action": "Read the U-505 revision and source evidence, then run Gemini facts check",
+      "remaining_action": "Codex independently verifies exact v06 changed lines; Gemini is excluded as writer",
       "due": "2027-01-06T12:00:00Z",
       "kind": "facts",
       "plain": "Checks the facts and marks the rewritten script about the men who boarded a sinking U-boat",
@@ -349551,15 +349556,18 @@
         "macbook-2"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2027-01-02T02:38Z",
         "by": "codex",
         "plan": [
-          "Read script changes and sources",
-          "Gemini verifies and revises script",
-          "Check findings and hand to Chief"
-        ]
+          "Read brief and exact revision",
+          "Verify changed claims and quotes",
+          "Apply justified wording fixes",
+          "Mark script and validate counts",
+          "Commit findings and hand to Chief"
+        ],
+        "note": "Read full routing history: PR 904 c66512ff is required, Gemini authored v06, early ask already present. Restored five-st"
       },
       "rerouted_from": {
         "needs": "mini",
