@@ -125,7 +125,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J7819 | mini | open (after J7818) | – | – | 039 script · facts · WW2 039 U-505: facts check of changed lines and script mark |  |
 | J7821 | mini | claimed | macbook | 2027-01-02T02:15Z | 040 script · for gemini · review · WW2 040 B-26: first score and script mark |  |
 | J7822 | mini | open (after J7803) | – | – | 034 vo · vo · WW2 034 TBF Avenger: record the one subscribe line on its own and join it in |  |
-| J7823 | mini | open | – | – | listing · Field Order History, next seven scheduled films: link the subscribe line in descriptions and pinned comments |  |
+| J7823 | mini | claimed | claudecode | 2027-01-02T02:15Z | listing · Field Order History, next seven scheduled films: link the subscribe line in descriptions and pinned comments |  |
 | J7824 | mini | open | – | – | thumb · Field Order History channel page: three banner designs that match the promise and the days |  |
 | J7825 | mini | open (after J7824) | – | – | studio · Field Order History channel page: set the chosen banner and the About text |  |
 
